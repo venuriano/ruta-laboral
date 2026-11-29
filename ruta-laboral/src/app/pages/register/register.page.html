@@ -1,0 +1,76 @@
+<ion-content
+  ><div class="auth-layout">
+    <section class="auth-intro">
+      <a class="brand" routerLink="/login"
+        ><span class="brand-icon">↗</span
+        ><span>ruta<span class="brand-light">laboral</span><small>TU PRÓXIMO PASO</small></span></a
+      >
+      <div>
+        <span class="eyebrow">TU HISTORIA MERECE UN LUGAR</span>
+        <h1>El primer paso<br />es empezar.</h1>
+        <p>Crea un espacio para tu experiencia, tus logros y tus próximos desafíos.</p>
+        <div class="hero-art" aria-hidden="true">
+          <span class="orb"></span><span class="arrow">↗</span>
+        </div>
+      </div>
+      <footer>CADA PASO CUENTA.</footer>
+    </section>
+    <section class="auth-side">
+      <div class="auth-card">
+        <span class="eyebrow">EMPIEZA TU RECORRIDO</span>
+        <h2>Crea tu cuenta.</h2>
+        <p>Tu perfil estará disponible incluso sin conexión.</p>
+        <form #form="ngForm" (ngSubmit)="submit()">
+          <label
+            >Usuario<ion-input
+              aria-label="Usuario"
+              name="user"
+              [(ngModel)]="user"
+              required
+              pattern="[a-zA-Z0-9]{3,8}"
+              minlength="3"
+              maxlength="8"
+              fill="outline"
+              autocomplete="username"
+            ></ion-input
+            ><small>3 a 8 letras o números.</small></label
+          ><label
+            >Contraseña<ion-input
+              aria-label="Contraseña"
+              name="pin"
+              [(ngModel)]="pin"
+              required
+              pattern="[0-9]{4}"
+              minlength="4"
+              maxlength="4"
+              type="password"
+              inputmode="numeric"
+              fill="outline"
+              autocomplete="new-password"
+            ></ion-input
+            ><small>4 dígitos numéricos. No uses una clave real.</small></label
+          ><label
+            >Repetir contraseña<ion-input
+              aria-label="Repetir contraseña"
+              name="confirm"
+              [(ngModel)]="confirm"
+              required
+              pattern="[0-9]{4}"
+              minlength="4"
+              maxlength="4"
+              type="password"
+              inputmode="numeric"
+              fill="outline"
+              autocomplete="new-password"
+            ></ion-input
+          ></label>
+          <p class="error" *ngIf="error" role="alert">{{ error }}</p>
+          <ion-button expand="block" type="submit" [disabled]="form.invalid || busy"
+            >{{ busy ? 'Creando cuenta…' : 'Crear cuenta y entrar ↗' }}</ion-button
+          >
+        </form>
+        <p class="auth-switch">¿Ya tienes cuenta? <a routerLink="/login">Inicia sesión</a></p>
+      </div>
+    </section>
+  </div></ion-content
+>

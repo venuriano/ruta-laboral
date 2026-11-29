@@ -1,0 +1,14 @@
+.npm-cache/
+.ionic-cli/
+**/node_modules/
+**/.angular/
+**/www/
+**/test-results/
+**/playwright-report/
+**/.gradle/
+**/local.properties
+**/build/
+*.zip
+.tools/
+.gradle-cache/
+entregables/

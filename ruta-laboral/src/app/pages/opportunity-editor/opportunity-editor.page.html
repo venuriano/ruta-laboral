@@ -1,0 +1,71 @@
+<app-header title="Editar oportunidad"></app-header
+><ion-content
+  ><main class="page-shell">
+    <a class="back-link" routerLink="/opportunities">← Volver al tablero</a>
+    <div class="details">
+      <span class="eyebrow">CONSTRUYE TU TABLERO</span>
+      <h1>{{ id ? 'Editar oportunidad.' : 'Una nueva oportunidad.' }}</h1>
+      <p>Agrega los detalles de una vacante de demostración.</p>
+      <p *ngIf="cached" class="notice">
+        Los datos provienen de una copia local. Reconecta antes de editar.
+      </p>
+      <form class="form-fields panel" #form="ngForm" (ngSubmit)="save()">
+        <label
+          >Cargo<ion-input
+            name="title"
+            [(ngModel)]="model.title"
+            required
+            maxlength="100"
+            fill="outline"
+          ></ion-input
+        ></label>
+        <div class="two-col">
+          <label
+            >Empresa<ion-input
+              name="company"
+              [(ngModel)]="model.company"
+              required
+              maxlength="100"
+              fill="outline"
+            ></ion-input></label
+          ><label
+            >Ciudad<ion-input
+              name="location"
+              [(ngModel)]="model.location"
+              required
+              maxlength="100"
+              fill="outline"
+            ></ion-input
+          ></label>
+        </div>
+        <label
+          >Modalidad<ion-select
+            name="modality"
+            [(ngModel)]="model.modality"
+            required
+            fill="outline"
+            interface="popover"
+            ><ion-select-option>Híbrido</ion-select-option
+            ><ion-select-option>Remoto</ion-select-option
+            ><ion-select-option>Presencial</ion-select-option></ion-select
+          ></label
+        ><label
+          >Descripción<ion-textarea
+            name="description"
+            [(ngModel)]="model.description"
+            required
+            maxlength="2500"
+            rows="6"
+            fill="outline"
+          ></ion-textarea
+        ></label>
+        <p class="error" *ngIf="error" role="alert">{{ error }}</p>
+        <div class="actions">
+          <ion-button type="submit" [disabled]="form.invalid || busy || cached"
+            >{{ busy ? 'Guardando…' : 'Guardar oportunidad ↗' }}</ion-button
+          ><a class="text-button" routerLink="/opportunities">Cancelar</a>
+        </div>
+      </form>
+    </div>
+  </main></ion-content
+>

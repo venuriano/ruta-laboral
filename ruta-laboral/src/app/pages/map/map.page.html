@@ -1,0 +1,52 @@
+<app-header title="Mi ubicación"></app-header
+><ion-content
+  ><main class="page-shell">
+    <div class="breadcrumb">MI ENTORNO <span>/</span> UBICACIÓN</div>
+    <div class="page-heading">
+      <div>
+        <span class="eyebrow">UBÍCATE PARA SEGUIR</span>
+        <h1>Tu punto de partida<span class="accent">.</span></h1>
+        <p>Consulta tu ubicación para planificar el traslado a una entrevista.</p>
+      </div>
+      <div class="actions">
+        <ion-button (click)="device.start()" [disabled]="device.tracking"
+          >Obtener ubicación</ion-button
+        ><ion-button fill="outline" (click)="device.stop()" [disabled]="!device.tracking"
+          >Detener</ion-button
+        >
+      </div>
+    </div>
+    <p class="error" *ngIf="device.error$ | async as error" role="alert">{{ error }}</p>
+    <p class="notice" *ngIf="stale">
+      Última ubicación guardada. No corresponde a una posición actual. El mapa necesita conexión a
+      Internet.
+    </p>
+    <iframe
+      *ngIf="mapUrl"
+      class="map-frame"
+      [src]="mapUrl"
+      title="Mapa de tu ubicación con marcador"
+      loading="lazy"
+      referrerpolicy="no-referrer"
+    ></iframe>
+    <div *ngIf="!last" class="empty-state">
+      <span>◎</span>
+      <h3>Encuentra tu ubicación</h3>
+      <p>
+        Presiona Obtener ubicación y autoriza el acceso. No compartiremos tus coordenadas con el
+        tablero.
+      </p>
+    </div>
+    <div class="coordinates" *ngIf="last">
+      <span>Latitud: <b>{{ last.latitude | number:'1.4-6' }}</b></span
+      ><span>Longitud: <b>{{ last.longitude | number:'1.4-6' }}</b></span
+      ><span>Precisión: {{ last.accuracy | number:'1.0-0' }} m</span
+      ><span>{{ last.timestamp | date:'dd/MM HH:mm:ss' }}</span>
+    </div>
+    <div class="notice">
+      Seguimiento: <b>{{ device.tracking ? 'Activo' : 'Detenido' }}</b> · Actualizaciones recibidas:
+      {{ device.updates }}. Se detiene automáticamente al salir de esta pantalla o pasar la app a
+      segundo plano.
+    </div>
+  </main></ion-content
+>

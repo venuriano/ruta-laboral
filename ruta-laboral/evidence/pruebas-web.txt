@@ -1,0 +1,17 @@
+
+> ruta-laboral@0.0.1 test
+> playwright test
+
+[WebServer] (node:20496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:4720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\app.spec.ts:11:1 › recorrido integrado: validaciones, SQLite, segmentos, CRUD HTTP, 404, sesión y offline tras reiniciar (42.2s)
+  ok 2 tests\app.spec.ts:147:1 › pantalla móvil, cámara por selección y ubicación liberada al salir (6.6s)
+  ok 3 tests\app.spec.ts:173:1 › API de usuarios y posts externos: consultar, crear, actualizar y eliminar (12.5s)
+  ok 4 tests\app.spec.ts:226:1 › CRUD local, campos condicionales, aislamiento entre cuentas y error sin caché (12.1s)
+
+  4 passed (1.3m)

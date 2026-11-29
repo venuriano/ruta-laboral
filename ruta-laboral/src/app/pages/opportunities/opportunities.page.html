@@ -1,0 +1,58 @@
+<app-header title="Oportunidades"></app-header
+><ion-content
+  ><main class="page-shell">
+    <div class="breadcrumb">EXPLORA <span>/</span> OPORTUNIDADES</div>
+    <div class="page-heading">
+      <div>
+        <span class="eyebrow">LO QUE VIENE PARA TI</span>
+        <h1>Abre una nueva puerta<span class="accent">.</span></h1>
+        <p>Explora y administra oportunidades de tu tablero.</p>
+      </div>
+      <ion-button routerLink="/opportunities/new" [disabled]="!!result?.cached"
+        >+ Nueva oportunidad</ion-button
+      >
+    </div>
+    <p class="notice">
+      Tablero académico con empresas y vacantes ficticias. La API local guarda las modificaciones;
+      no envía postulaciones.
+    </p>
+    <div class="notice" *ngIf="result?.cached" role="status">
+      Sin conexión con la API. Mostrando la copia guardada el {{ result?.savedAt | date:'dd/MM/yyyy
+      HH:mm' }}. Puedes consultar los datos; reconecta para modificarlos.
+    </div>
+    <div class="search-box">
+      <input
+        aria-label="Buscar oportunidades"
+        [(ngModel)]="query"
+        placeholder="Buscar por cargo, empresa o ciudad"
+      /><ion-button fill="outline" (click)="load()" [disabled]="busy">Actualizar</ion-button>
+    </div>
+    <p *ngIf="error" class="error" role="alert">
+      {{ error }} <a routerLink="/settings">Revisar conexión</a>
+    </p>
+    <div class="loading" *ngIf="busy"><ion-spinner></ion-spinner> Consultando oportunidades…</div>
+    <div class="card-grid" *ngIf="!busy">
+      <article class="opportunity-card" *ngFor="let item of filtered">
+        <div class="card-top">
+          <span class="company-logo">{{ item.company.slice(0,1) }}</span
+          ><span class="pill">{{ item.modality }}</span>
+        </div>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.company }}<br />{{ item.location }}</p>
+        <a [routerLink]="['/opportunities', item.id]">Ver oportunidad ↗</a>
+      </article>
+    </div>
+    <div class="empty-state" *ngIf="!busy && !error && !filtered.length">
+      <span>⌕</span>
+      <h3>No hay oportunidades para mostrar</h3>
+      <p>Prueba otra búsqueda o agrega una oportunidad.</p>
+    </div>
+    <footer class="page-footer">
+      <span>RUTA LABORAL</span
+      ><span
+        >{{ result?.data?.length || 0 }} oportunidades · {{ result?.cached ? 'Copia local' : 'Datos
+        del servidor' }}</span
+      >
+    </footer>
+  </main></ion-content
+>

@@ -1,0 +1,32 @@
+<app-header title="Detalle de oportunidad"></app-header
+><ion-content
+  ><main class="page-shell">
+    <a class="back-link" routerLink="/opportunities">← Volver a oportunidades</a>
+    <div class="loading" *ngIf="busy"><ion-spinner></ion-spinner> Cargando…</div>
+    <p class="error" *ngIf="error" role="alert">{{ error }}</p>
+    <article class="details panel" *ngIf="result">
+      <span class="eyebrow">UNA POSIBILIDAD PARA CRECER</span
+      ><span class="pill">{{ result.data.modality }}</span>
+      <h1>{{ result.data.title }}</h1>
+      <p>{{ result.data.company }} · {{ result.data.location }}</p>
+      <div class="notice" *ngIf="result.cached">
+        Copia local del {{ result.savedAt | date:'dd/MM/yyyy HH:mm' }}. Recuperada sin conexión.
+      </div>
+      <p class="description">{{ result.data.description }}</p>
+      <div class="actions">
+        <ion-button
+          [routerLink]="['/opportunities', result.data.id, 'edit']"
+          [disabled]="result.cached || busy"
+          >Editar oportunidad</ion-button
+        ><ion-button
+          color="danger"
+          fill="outline"
+          (click)="remove()"
+          [disabled]="result.cached || busy"
+          >Eliminar</ion-button
+        >
+      </div>
+      <p class="form-note">Ejemplo académico. No corresponde a una oferta real.</p>
+    </article>
+  </main></ion-content
+>

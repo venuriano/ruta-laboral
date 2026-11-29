@@ -1,0 +1,59 @@
+{
+  "opportunities": [
+    {
+      "id": "1",
+      "title": "Desarrollador/a Frontend Junior",
+      "company": "Bosque Digital (demo)",
+      "location": "Santiago, Chile",
+      "modality": "Híbrido",
+      "description": "Oportunidad ficticia para practicar el tablero.\n\nParticipa en interfaces web con HTML, CSS, TypeScript y Angular. Se valora trabajo en equipo y disposición para aprender.\n\nEsta publicación no recibe postulaciones reales."
+    },
+    {
+      "id": "2",
+      "title": "Práctica en Desarrollo Móvil",
+      "company": "Norte Studio (demo)",
+      "location": "Providencia, Chile",
+      "modality": "Presencial",
+      "description": "Ejemplo académico de práctica profesional.\n\nApoya el desarrollo de una aplicación híbrida con Ionic y Capacitor, integración de API y pruebas en Android.\n\nNo corresponde a una vacante real."
+    },
+    {
+      "id": "3",
+      "title": "Asistente de Soporte TI",
+      "company": "Conecta Sur (demo)",
+      "location": "Concepción, Chile",
+      "modality": "Remoto",
+      "description": "Vacante ficticia para demostrar consultas HTTP y persistencia.\n\nApoya la resolución de incidencias, documentación y atención de usuarios.\n\nNo corresponde a una oferta real."
+    },
+    {
+      "id": "4",
+      "title": "Analista QA Trainee",
+      "company": "Semilla Tech (demo)",
+      "location": "Valparaíso, Chile",
+      "modality": "Híbrido",
+      "description": "Ejemplo de oportunidad de entrada al área de calidad.\n\nDiseña casos de prueba, registra hallazgos y verifica correcciones en equipo.\n\nDatos de demostración para la evaluación académica."
+    },
+    {
+      "id": "5",
+      "title": "Diseñador/a de Interfaces Junior",
+      "company": "Estudio Raíz (demo)",
+      "location": "Santiago, Chile",
+      "modality": "Remoto",
+      "description": "Oportunidad ficticia orientada a interfaces accesibles y claras.\n\nColabora con el equipo de desarrollo en prototipos, pruebas de usabilidad y sistemas de diseño.\n\nNo envía postulaciones."
+    },
+    {
+      "id": "6",
+      "title": "Práctica en Análisis de Datos",
+      "company": "Horizonte Labs (demo)",
+      "location": "Temuco, Chile",
+      "modality": "Híbrido",
+      "description": "Ejemplo académico de práctica en análisis de datos.\n\nApoya la limpieza, visualización y documentación de datos de proyectos digitales.\n\nEsta publicación es ficticia."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Usuario de demostración",
+      "email": "demo@example.com"
+    }
+  ]
+}

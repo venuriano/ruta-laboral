@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ruta Laboral</string>
+    <string name="title_activity_main">Ruta Laboral</string>
+    <string name="package_name">cl.vicente.rutalaboral</string>
+    <string name="custom_url_scheme">cl.vicente.rutalaboral</string>
+</resources>

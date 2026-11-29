@@ -1,0 +1,15 @@
+RUTA LABORAL — DESARROLLO S6
+
+1. Abrir la carpeta proyecto con Visual Studio Code.
+2. Usar Node.js 24 y ejecutar: npm ci
+3. Primera terminal: npm run api
+4. Segunda terminal: npm run build y luego npm run preview
+5. Abrir http://localhost:4173 y crear una cuenta.
+6. Usuario: entre 3 y 8 letras/números. Contraseña: exactamente 4 dígitos.
+7. Para instalar en Android, usar RutaLaboral-debug.apk cuando esté disponible.
+8. En Android físico, Ajustes -> URL de API: http://IP_DEL_PC:3001
+9. Leer README.md, docs/CUMPLIMIENTO.md y docs/PRUEBAS.md.
+
+No se incluyen node_modules ni e2e. npm ci recupera las dependencias exactas.
+Los datos del tablero son ficticios. No hay una cuenta de acceso preconfigurada.
+PPT, video y publicación en GitHub corresponden a la etapa posterior solicitada.

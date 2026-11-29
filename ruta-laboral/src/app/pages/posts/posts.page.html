@@ -1,0 +1,86 @@
+<app-header title="Comunidad"></app-header
+><ion-content
+  ><main class="page-shell">
+    <div class="page-heading">
+      <div>
+        <span class="eyebrow">CONECTA CON OTRAS HISTORIAS</span>
+        <h1>Un espacio para compartir<span class="accent">.</span></h1>
+        <p>Laboratorio de publicaciones con JSONPlaceholder.</p>
+      </div>
+      <ion-button fill="outline" (click)="load()" [disabled]="busy"
+        >Actualizar publicaciones</ion-button
+      >
+    </div>
+    <p class="notice">
+      Contenido de muestra de JSONPlaceholder. Crear, editar y eliminar envían solicitudes HTTP
+      reales; esta API simula los cambios y no los conserva.
+    </p>
+    <p *ngIf="result?.cached" class="notice">
+      Sin conexión. Últimas publicaciones guardadas el {{ result?.savedAt | date:'dd/MM/yyyy HH:mm'
+      }}.
+    </p>
+    <p *ngIf="feedback" class="notice" role="status">{{ feedback }}</p>
+    <p *ngIf="error" class="error" role="alert">{{ error }}</p>
+    <div class="split-layout">
+      <section>
+        <form #form="ngForm" (ngSubmit)="save()" class="panel form-fields">
+          <h2>{{ editing ? 'Editar publicación #' + editing : 'Crear publicación' }}</h2>
+          <label
+            >Título<ion-input
+              name="title"
+              [(ngModel)]="model.title"
+              required
+              maxlength="150"
+              fill="outline"
+            ></ion-input></label
+          ><label
+            >Contenido<ion-textarea
+              name="body"
+              [(ngModel)]="model.body"
+              required
+              maxlength="2500"
+              rows="5"
+              fill="outline"
+            ></ion-textarea
+          ></label>
+          <div class="actions">
+            <ion-button type="submit" [disabled]="form.invalid || busy || !!result?.cached"
+              >Enviar {{ editing ? 'PUT' : 'POST' }}</ion-button
+            ><button *ngIf="editing" class="text-button" type="button" (click)="reset()">
+              Cancelar
+            </button>
+          </div>
+        </form>
+        <article *ngIf="selected" class="panel" style="margin-top: 20px">
+          <span class="eyebrow">CONSULTA POR ID / {{ selected.id }}</span>
+          <h3>{{ selected.title }}</h3>
+          <p class="post-body">{{ selected.body }}</p>
+          <button class="text-button" (click)="selected = undefined">Cerrar detalle</button>
+        </article>
+      </section>
+      <section>
+        <div class="loading" *ngIf="busy"><ion-spinner></ion-spinner> Consultando…</div>
+        <article *ngFor="let post of result?.data" class="record-card">
+          <span class="record-icon">{{ post.id }}</span>
+          <div>
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.body | slice:0:100 }}…</p>
+            <div class="actions">
+              <button class="text-button" (click)="detail(post.id)" [disabled]="busy">
+                Ver por ID</button
+              ><button class="text-button" (click)="edit(post)" [disabled]="busy || result?.cached">
+                Editar</button
+              ><button
+                class="text-button danger"
+                (click)="remove(post.id)"
+                [disabled]="busy || result?.cached"
+              >
+                Eliminar
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main></ion-content
+>

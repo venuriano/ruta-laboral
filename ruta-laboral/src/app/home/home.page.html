@@ -1,0 +1,36 @@
+<app-header title="Mi perfil"></app-header>
+<ion-content
+  ><main class="page-shell">
+    <div class="breadcrumb">MI ESPACIO <span>/</span> PERFIL PROFESIONAL</div>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">EL FUTURO SE CONSTRUYE HOY</span>
+        <h1 #title>
+          Hola, {{ user }}<span class="accent">.</span><br />Tu próximo paso empieza aquí.
+        </h1>
+        <p>Tu historia, tus logros y lo que viene. Todo en un solo lugar.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-grid"></div>
+        <span class="orb"></span><span class="arrow">↗</span
+        ><span class="art-label">SIGUE AVANZANDO</span>
+      </div>
+    </section>
+    <div class="profile-navigation">
+      <ion-segment [value]="segment" (ionChange)="navigate($event.detail.value)"
+        ><ion-segment-button value="mis-datos"
+          ><ion-label>01 · Mis datos</ion-label></ion-segment-button
+        ><ion-segment-button value="experiencia"
+          ><ion-label>02 · Experiencia laboral</ion-label></ion-segment-button
+        ><ion-segment-button value="certificaciones"
+          ><ion-label>03 · Certificaciones</ion-label></ion-segment-button
+        ></ion-segment
+      ><span class="username">@{{ user }}</span>
+    </div>
+    <section class="content-panel"><router-outlet></router-outlet></section>
+    <footer class="page-footer">
+      <span>RUTA LABORAL</span><span>Pequeños pasos. Grandes oportunidades.</span
+      ><a routerLink="/opportunities">Explorar oportunidades ↗</a>
+    </footer>
+  </main></ion-content
+>
