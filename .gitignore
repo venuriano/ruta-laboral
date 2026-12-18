@@ -12,3 +12,8 @@
 .tools/
 .gradle-cache/
 entregables/
+material-evaluacion3/
+**/.signing/
+*.jks
+*.keystore
+**/signing.properties

@@ -17,18 +17,31 @@
       </div>
     </div>
     <p class="error" *ngIf="device.error$ | async as error" role="alert">{{ error }}</p>
+    <p class="notice" *ngIf="device.locating" role="status">
+      <ion-spinner name="crescent"></ion-spinner> Buscando una posición nueva…
+    </p>
     <p class="notice" *ngIf="stale">
       Última ubicación guardada. No corresponde a una posición actual. El mapa necesita conexión a
       Internet.
     </p>
     <iframe
-      *ngIf="mapUrl"
+      *ngIf="mapUrl && online"
       class="map-frame"
       [src]="mapUrl"
       title="Mapa de tu ubicación con marcador"
       loading="lazy"
       referrerpolicy="no-referrer"
     ></iframe>
+    <div class="map-links" *ngIf="last">
+      <a [href]="externalMapUrl" target="_blank" rel="noopener noreferrer"
+        >Abrir mapa en OpenStreetMap</a
+      >
+      <small>El mapa requiere Internet. Si no aparece, puedes abrirlo en otra ventana.</small>
+    </div>
+    <p class="notice" *ngIf="last && !online">
+      Sin conexión: puedes consultar las coordenadas guardadas. El mapa volverá a cargar al
+      recuperar Internet.
+    </p>
     <div *ngIf="!last" class="empty-state">
       <span>◎</span>
       <h3>Encuentra tu ubicación</h3>

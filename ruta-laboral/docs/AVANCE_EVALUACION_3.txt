@@ -1,0 +1,85 @@
+RUTA LABORAL — COMPARACIÓN Y PLAN DE LA EVALUACIÓN 3
+Vicente Sanhueza Mella / Profesor Miguel Puebla Cuero / PGY4221
+Revisión: 13 de diciembre de 2026
+
+FUENTES
+Curso AVA https://ava.duoc.cl/ultra/courses/_5492_1/outline
+Actividad https://ava.duoc.cl/ultra/courses/_5492_1/assessment/_644389_1/overview?courseId=_5492_1
+Instrucciones específicas S8, rúbrica S8 y guías de aprendizaje S7 y S8,
+descargadas desde la sesión de Edge del estudiante. Copias originales en
+material-evaluacion3 del workspace, excluidas de Git.
+Fecha límite observada: 14/12/2026 a las 23:59, UTC-3.
+Actividad individual, 35% de las experiencias, 100 puntos, un intento.
+
+1. QUÉ SE HABÍA HECHO DESDE LA EVALUACIÓN 2
+Antes de iniciar esta revisión no había commits funcionales posteriores al
+239a895 (29/11/2026), tanto en la copia local como en HEAD de GitHub.
+La app S6 ya incluía 10 Pages, formularios, navegación protegida, SQLite,
+Ionic Storage, CRUD HTTP, recuperación offline, cámara y geolocalización.
+Existían cuatro recorridos E2E en tests/app.spec.ts y APK de debug 1.0.
+Después se crearon PPT, guion PDF/TXT y video recortado a 6:47.
+Los cambios locales previos eran la preferencia de analytics de Angular
+y la guía de demostración S6. No son nuevas funciones de la evaluación 3.
+Las pruebas de hardware Android seguían sin evidencia verificable.
+
+2. QUÉ PIDE AHORA LA EVALUACIÓN 3
+15 puntos: PPT de testeo, firma y publicación.
+15 puntos: configuración de componentes y condiciones de distribución.
+15 puntos: pruebas unitarias y E2E, con archivos en e2e/src.
+15 puntos: APK sin firmar y Android App Bundle.
+15 puntos: ID, nombre, versión, email, minSDK y targetSDK en config.xml.
+15 puntos: generación de clave con Keytool y proceso de firma.
+10 puntos: validaciones de la ficha de publicación.
+
+También pide configuración para Android, iOS y web, y adaptar el módulo
+principal por plataforma. PPT: portada, ruta, versión 2, pruebas, proceso
+de publicación, reflexión. La plantilla S8 agrega una lámina de desventajas.
+Video MP4 con máximo siete minutos. El ZIP debe contener el proyecto
+excluyendo node_modules y e2e, junto a PPT y video.
+Las guías indican que no es necesario publicar realmente una app en Play
+Store para estas evaluaciones. Se prepara y explica la ficha académica.
+
+3. TRABAJO INICIADO Y COMPROBADO
+Rama evaluacion-3. Versión 2.0.0, código Android 2.
+Se preserva el identificador cl.vicente.rutalaboral.
+Pruebas: 30 unitarias aprobadas en cuatro archivos de src/app/core.
+Recorridos E2E: cuatro aprobados desde e2e/src/app.e2e-spec.ts.
+La prueba de extremo a extremo usa Edge, SQLite web real y los servicios
+HTTP. Las unitarias aíslan dependencias con mocks de Vitest y TestBed.
+La configuración visual usa convenciones iOS o Material según plataforma.
+config.xml declara los metadatos exigidos. verify:distribution comprueba
+los valores efectivos de Capacitor, Gradle, package.json y manifest web.
+La ficha HTML tiene campos completos, contadores, validación obligatoria,
+correo y URL, descarga JSON e impresión. No envía ni publica información.
+Se preparó gráfico de funciones de 1024x500 y borrador de privacidad.
+
+4. VERIFICACIÓN FINAL DE RELEASE
+Compilación Gradle: BUILD SUCCESSFUL. APK firmado verificado por apksigner
+con esquema v2 válido. AAB firmado verificado por jarsigner y validado con
+la distribución completa oficial de Bundletool 1.18.1.
+Metadatos leídos con aapt: cl.vicente.rutalaboral, versión 2.0.0, código 2,
+minSDK 24 y targetSDK 36. Se conservan APK/AAB sin firmar y firmados.
+Consultar evidence/evaluacion3/release.txt, certificado-release.pem y los
+binarios en entregables/evaluacion3/android. Un archivo presente no acredita
+por sí solo una firma válida: comprobar apksigner, jarsigner y bundletool.
+La clave privada queda en .signing y no forma parte de Git ni de la entrega.
+
+5. QUÉ DEBE MOSTRAR EL VIDEO NUEVO
+Ejemplos de specs y resultados unitarios/E2E.
+config.xml, Capacitor y Gradle con ID/versión/SDK coherentes.
+APK/AAB de release y sus versiones sin firmar.
+Comando de generación Keytool, certificado público y verificación de firma.
+Ficha de Play Store: nombre, descripciones, contacto, recursos y permisos.
+Validación de un dato incorrecto y corrección.
+Reflexión y límites del prototipo. No reutilizar el video S6 como si
+demostrara las pruebas y la firma añadidas en S8.
+
+6. LÍMITES Y PENDIENTES DEL ESTUDIANTE
+Grabar el MP4 nuevo y revisar que dure menos de siete minutos.
+Comprobar instalación, cámara, GPS y permisos en un Android físico.
+iOS: configuración declarada, sin compilación ni ejecución nativa.
+La API y autenticación son de práctica, no un servicio de producción.
+La ficha es local y la política de privacidad todavía no tiene URL pública.
+Antes de una publicación real se deben revisar seguridad, formularios de
+Play Console y acceso para revisión. No se afirma una publicación realizada.
+El envío a AVA no se ejecuta como parte de la preparación local.

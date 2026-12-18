@@ -1,5 +1,7 @@
 # Registro de comprobaciones
 
+Registro histórico de la evaluación 2. La evaluación 3 tiene sus resultados del 13/12/2026 en `evidence/evaluacion3/` y su comparación en `docs/AVANCE_EVALUACION_3.txt`. El código E2E se movió de `tests/app.spec.ts` a `e2e/src/app.e2e-spec.ts`.
+
 Fecha: 29 de noviembre de 2026. Datos y cuentas creados para las pruebas son ficticios.
 
 ## Aplicación web

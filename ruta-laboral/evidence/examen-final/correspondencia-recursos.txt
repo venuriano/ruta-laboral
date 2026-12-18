@@ -1,0 +1,2 @@
+PASS: 1473 recursos de www coinciden byte a byte con el APK y AAB firmados 2.1.0.
+La correspondencia no sustituye la prueba física.

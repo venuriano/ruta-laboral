@@ -1,0 +1,17 @@
+
+> ruta-laboral@2.1.0 test:unit
+> ng test --watch=false
+
+> Building...
+√ Building...
+Application bundle generation complete. [10.920 seconds] - 2026-12-18T19:30:07.873Z
+
+
+ RUN  v5.1.2 C:/Users/Vicen/OneDrive/Documentos/ChatGPT/programación de aplicaciones móviles/ruta-laboral
+
+
+ Test Files  5 passed (5)
+      Tests  40 passed (40)
+   Start at  16:30:11
+   Duration  24.88s (environment 62%, setup 31%, transform 3%, tests 2%, import 1%, worker 1%)
+

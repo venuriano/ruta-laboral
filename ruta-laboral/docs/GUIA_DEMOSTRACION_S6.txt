@@ -1,0 +1,25 @@
+RUTA LABORAL — GUIA DE DEMOSTRACION S6
+
+Estudiante: Vicente Sanhueza Mella
+Profesor: Miguel Puebla Cuero
+Asignatura: Programacion de Aplicaciones Moviles PGY4221
+Repositorio: https://github.com/venuriano/ruta-laboral
+
+Secuencia de evidencia para un video de maximo siete minutos:
+
+1. Explicar problema, solucion, ventajas, limitaciones e interfaces.
+2. Mostrar Login y Home, datos guardados, formularios y segmentos.
+3. Diferenciar estado de la app de los datos que persisten en SQLite.
+4. Mostrar CRUD de oportunidades mediante la API REST json-server.
+5. Consultar con conexion, quitar la red y recuperar la copia en Ionic Storage.
+6. Mostrar foto y/o geolocalizacion con un resultado visible.
+7. Salir del mapa y comprobar que el seguimiento queda detenido.
+8. Cerrar sesion e intentar abrir una ruta privada para demostrar el Guard.
+9. Mostrar codigo, historial de Git y version remota.
+
+La API usa datos ficticios. JSONPlaceholder simula las escrituras.
+Las pruebas web, la compilacion y el APK se registran en evidence/.
+La comprobacion fisica de camara, GPS y permisos se debe efectuar en el
+telefono antes de presentar el video como una demostracion nativa.
+
+La PPT, el guion hablado y el plan detallado se prepararon por separado.

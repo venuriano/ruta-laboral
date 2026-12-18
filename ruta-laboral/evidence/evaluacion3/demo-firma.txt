@@ -1,0 +1,50 @@
+1. Certificado público generado con Keytool
+Propietario: CN=Vicente Sanhueza Mella, OU=Proyecto academico, O=Ruta Laboral, C=CL
+Emisor: CN=Vicente Sanhueza Mella, OU=Proyecto academico, O=Ruta Laboral, C=CL
+N�mero de serie: 67bc71ea43609f54
+V�lido desde: Sun Dec 13 15:07:17 CLST 2026 hasta: Thu Apr 30 14:07:17 CLT 2054
+Huellas digitales del certificado:
+	 SHA1: ED:F7:63:75:F0:5A:EA:7C:0C:56:B3:89:92:0E:0B:15:5D:79:0E:08
+	 SHA256: 93:36:64:FB:1F:3D:A1:F0:F0:4C:01:9E:AD:28:6E:93:95:A3:91:57:92:E5:CD:2E:B0:B5:2F:59:F8:64:FC:8B
+Nombre del algoritmo de firma: SHA384withRSA
+Algoritmo de clave p�blica de asunto: Clave RSA de 3072 bits
+Versi�n: 3
+
+Extensiones: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 26 FC CC 9C 84 DB 6F BB   64 23 68 1E 15 34 05 3E  &.....o.d#h..4.>
+0010: CB CA F7 B3                                        ....
+]
+]
+
+2. apksigner verify --verbose --print-certs
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Vicente Sanhueza Mella, OU=Proyecto academico, O=Ruta Laboral, C=CL
+Signer #1 certificate SHA-256 digest: 933664fb1f3da1f0f04c019ead286e9395a3915792e5cd2eb0b52f59f864fc8b
+Signer #1 certificate SHA-1 digest: edf76375f05aea7c0c56b389920e0b155d790e08
+Signer #1 certificate MD5 digest: 8568dcdd738050e3d78c72f6122dc18e
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 9972549433311f6d6381c6659e23d8b506bc2c4e0ba55067c37cd0e80d781123
+Signer #1 public key SHA-1 digest: 332df0c9fdd93745020a90ca819dd22f59240a84
+Signer #1 public key MD5 digest: 5b4749cddd1325b7bbbe40733d53bd79
+3. jarsigner -verify
+
+jar verified.
+
+Warning: 
+This jar contains entries whose certificate chain is invalid. Reason: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+This jar contains entries whose signer certificate is self-signed.
+This jar contains signatures that do not include a timestamp. Without a timestamp, users may not be able to validate this jar after any of the signer certificates expire (as early as 2054-04-30).
+
+Re-run with the -verbose and -certs options for more details.

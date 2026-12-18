@@ -166,8 +166,23 @@ test('pantalla móvil, cámara por selección y ubicación liberada al salir', a
   await page.getByRole('button', { name: 'Obtener ubicación' }).click();
   await expect(page.locator('.coordinates')).toContainText('-33,4489');
   await expect(page.locator('.notice').last()).toContainText('Activo');
+  await expect(page.getByRole('link', { name: 'Abrir mapa en OpenStreetMap' })).toHaveAttribute(
+    'href',
+    /openstreetmap\.org.*mlat=-33\.4489/,
+  );
+  await page.screenshot({
+    path: 'evidence/examen-final/mapa-mobile.png',
+    fullPage: true,
+    animations: 'disabled',
+  });
   await page.getByRole('link', { name: 'Ajustes', exact: true }).click();
   await expect(page.locator('ion-list')).toContainText('Sin seguimiento');
+  await expect(page.locator('ion-list')).toContainText('2.1.0');
+  await page.screenshot({
+    path: 'evidence/examen-final/ajustes-mobile.png',
+    fullPage: true,
+    animations: 'disabled',
+  });
 });
 
 test('API de usuarios y posts externos: consultar, crear, actualizar y eliminar', async ({

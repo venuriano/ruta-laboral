@@ -15,12 +15,13 @@ import { IonicModule, IonicRouteStrategy } from '@ionic/angular/lazy';
 
 import { AppComponent } from './app.component';
 import { AppRoutingModule } from './app-routing.module';
+import { ionicPlatformConfig } from './core/platform-config';
 
 @NgModule({
   declarations: [AppComponent],
   imports: [
     BrowserModule,
-    IonicModule.forRoot(),
+    IonicModule.forRoot(ionicPlatformConfig()),
     IonicStorageModule.forRoot({ name: 'rutalaboral_store' }),
     AppRoutingModule,
     ServiceWorkerModule.register('ngsw-worker.js', {

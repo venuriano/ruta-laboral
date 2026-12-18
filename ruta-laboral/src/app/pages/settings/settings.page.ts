@@ -6,6 +6,8 @@ import { DBTask } from '../../core/dbtask.service';
 import { AuthService } from '../../core/auth.service';
 import { Device } from '../../core/device';
 import { UiService } from '../../core/ui.service';
+import { APP_INFO } from '../../core/app-info';
+import { Capacitor } from '@capacitor/core';
 @Component({
   changeDetection: ChangeDetectionStrategy.Default,
   selector: 'app-settings',
@@ -13,6 +15,8 @@ import { UiService } from '../../core/ui.service';
   standalone: false,
 })
 export class SettingsPage {
+  readonly app = APP_INFO;
+  readonly platform = Capacitor.getPlatform();
   url = '';
   error = '';
   busy = false;

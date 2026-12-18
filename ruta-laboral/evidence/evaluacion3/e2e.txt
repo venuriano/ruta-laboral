@@ -1,0 +1,19 @@
+
+> ruta-laboral@2.0.0 test:e2e
+> playwright test
+
+[WebServer] (node:14372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:4340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:12152) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 e2e\src\app.e2e-spec.ts:11:1 › recorrido integrado: validaciones, SQLite, segmentos, CRUD HTTP, 404, sesión y offline tras reiniciar (43.1s)
+  ok 2 e2e\src\app.e2e-spec.ts:147:1 › pantalla móvil, cámara por selección y ubicación liberada al salir (10.1s)
+  ok 3 e2e\src\app.e2e-spec.ts:173:1 › API de usuarios y posts externos: consultar, crear, actualizar y eliminar (18.0s)
+  ok 4 e2e\src\app.e2e-spec.ts:226:1 › CRUD local, campos condicionales, aislamiento entre cuentas y error sin caché (21.1s)
+
+  4 passed (1.7m)

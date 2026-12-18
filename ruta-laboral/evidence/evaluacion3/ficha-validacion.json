@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-13T17:55:15.633Z",
+  "checks": [
+    "ficha completa válida",
+    "nombre vacío rechazado",
+    "email inválido rechazado",
+    "límites 30, 80 y 4000"
+  ],
+  "result": "PASS"
+}

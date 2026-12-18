@@ -1,21 +1,27 @@
 {
   "name": "ruta-laboral",
-  "version": "0.0.1",
-  "author": "Ionic Framework",
-  "homepage": "https://ionicframework.com/",
+  "version": "2.1.0",
+  "author": "Vicente Sanhueza Mella",
+  "homepage": "https://github.com/venuriano/ruta-laboral",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "playwright test",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "ng test --watch=false",
+    "test:e2e": "node scripts/prepare-e2e.mjs && playwright test",
+    "verify:distribution": "node scripts/verify-distribution.mjs",
+    "android:release": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-release.ps1",
     "lint": "ng lint",
     "api": "json-server api/db.json --host 0.0.0.0 --port 3001",
     "preview": "node scripts/serve.mjs",
     "postinstall": "node scripts/prepare-assets.mjs",
     "android:sync": "npm run build && cap sync android",
-    "format": "prettier --write \"src/**/*.{ts,html,scss,json}\" \"tests/**/*.ts\" \"scripts/*.mjs\" *.ts *.json *.md docs/*.md",
-    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1"
+    "format": "prettier --write \"src/**/*.{ts,html,scss,json}\" \"e2e/src/**/*.ts\" \"scripts/*.mjs\" *.ts *.json *.md docs/*.md",
+    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1",
+    "api:telefono": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-api.ps1",
+    "package:final": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-final.ps1"
   },
   "private": true,
   "dependencies": {
@@ -64,5 +70,5 @@
     "typescript-eslint": "^8.61.0",
     "vitest": "^5.1.0"
   },
-  "description": "An Ionic project"
+  "description": "Perfil laboral y oportunidades: proyecto académico Ionic Angular, examen final PGY4221"
 }

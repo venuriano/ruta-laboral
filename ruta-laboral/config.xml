@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contrato académico de distribución S9. Capacitor no lee config.xml:
+     sus valores se verifican contra capacitor.config.ts y Android Gradle. -->
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0"
+        id="cl.vicente.rutalaboral" version="2.1.0" android-versionCode="3">
+  <name>Ruta Laboral</name>
+  <description>Prototipo académico para organizar perfil laboral y oportunidades ficticias.</description>
+  <author email="vic.sanhuezam@duocuc.cl" href="https://github.com/venuriano/ruta-laboral">Vicente Sanhueza Mella</author>
+  <content src="index.html" />
+  <preference name="android-minSdkVersion" value="24" />
+  <preference name="android-targetSdkVersion" value="36" />
+  <preference name="android-compileSdkVersion" value="36" />
+  <platform name="android">
+    <preference name="AndroidXEnabled" value="true" />
+  </platform>
+  <platform name="ios">
+    <preference name="deployment-target" value="15.0" />
+    <preference name="StatusBarStyle" value="default" />
+  </platform>
+  <platform name="browser">
+    <preference name="Orientation" value="default" />
+  </platform>
+</widget>

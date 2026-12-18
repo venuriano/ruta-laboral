@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-18T19:39:25.551Z",
+  "id": "cl.vicente.rutalaboral",
+  "name": "Ruta Laboral",
+  "version": "2.1.0",
+  "versionCode": 3,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "compileSdk": 36,
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "result": "PASS",
+  "note": "iOS: configuración declarada; sin compilación ni prueba nativa en Windows. config.xml es un contrato académico, no el motor de Capacitor."
+}

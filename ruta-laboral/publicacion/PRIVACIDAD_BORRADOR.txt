@@ -1,0 +1,39 @@
+RUTA LABORAL 2.1.0 — BORRADOR ACADÉMICO DE PRIVACIDAD
+18 de diciembre de 2026
+Responsable del prototipo: Vicente Sanhueza Mella.
+Contacto de desarrollo: vic.sanhuezam@duocuc.cl.
+
+Propósito
+Prototipo de curso para organizar un perfil laboral y consultar oportunidades
+ficticias. No presta un servicio real de intermediación ni envía postulaciones.
+Utilizar datos ficticios en las demostraciones.
+
+Datos en el dispositivo
+SQLite conserva la cuenta local, el PIN de demostración, el perfil, la foto,
+la experiencia y las certificaciones. Ionic Storage conserva sesión,
+configuración de la API, respuestas consultadas y última posición.
+El PIN de este ejercicio no está cifrado. Cerrar sesión no elimina el perfil.
+La desinstalación o la limpieza del almacenamiento de la app elimina la copia
+local, sin eliminar los datos escritos previamente en el servidor de práctica.
+
+Servicios externos
+El servidor json-server configurado recibe las oportunidades y contactos que
+se ingresan en sus formularios. Su administrador controla el archivo db.json.
+Comunidad consulta y envía publicaciones de práctica a JSONPlaceholder.
+Sus escrituras son simuladas. Al cargar el mapa de OpenStreetMap se envían las
+coordenadas incluidas en la URL y datos de conexión al proveedor del mapa.
+Los proveedores también pueden tratar datos de conexión de acuerdo con sus
+propias condiciones. No se debe declarar "sin datos compartidos" sin revisar
+estos flujos en los formularios de seguridad de datos de Play Console.
+
+Permisos
+La foto se obtiene cuando el usuario elige tomarla o seleccionarla.
+La ubicación se obtiene con autorización y se detiene al salir del mapa o
+pasar la app a segundo plano. La última posición guardada se identifica como
+anterior. El usuario puede revocar los permisos desde los ajustes del sistema.
+
+Publicación
+Este texto aún no está alojado en una URL pública ni constituye una ficha
+aprobada por Google Play. Antes de publicar, revisar su exactitud, implementar
+seguridad y autenticación de servidor y completar las declaraciones reales
+de Play Console conforme a la aplicación y los servicios finales.

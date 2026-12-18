@@ -27,7 +27,7 @@ export class ApiService {
       parsed.hash
     )
       throw new Error('Usa una URL HTTP o HTTPS sin credenciales ni parámetros.');
-    await this.storage.set('apiUrl', url.replace(/\/$/, ''));
+    await this.storage.set('apiUrl', parsed.origin + parsed.pathname.replace(/\/+$/, ''));
   }
   private request<T>(method: string, url: string, body?: unknown): Promise<T> {
     return firstValueFrom(
@@ -67,6 +67,8 @@ export class ApiService {
     } catch (error) {
       if (error instanceof HttpErrorResponse && error.status === 404)
         throw new Error('La oportunidad solicitada no existe (HTTP 404).');
+      if (error instanceof HttpErrorResponse && error.status >= 400 && error.status < 500)
+        throw error;
       const list = await this.storage.get<ApiResult<Opportunity[]>>(`opportunities:${base}`);
       const item = list?.data.find((row) => String(row.id) === id);
       if (item && list) return { data: item, cached: true, savedAt: list.savedAt };

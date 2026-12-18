@@ -1,0 +1,3243 @@
+{
+  "checkedAt": "2026-12-13T18:01:00.587Z",
+  "id": "cl.vicente.rutalaboral",
+  "name": "Ruta Laboral",
+  "version": "2.0.0",
+  "versionCode": 2,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "compileSdk": 36,
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "result": "PASS",
+  "note": "iOS: configuración declarada; sin compilación ni prueba nativa en Windows. config.xml es un contrato académico, no el motor de Capacitor."
+}
+√ Copying web assets from www to android\app\src\main\assets\public in 3.00s
+√ Creating capacitor.config.json in android\app\src\main\assets in 3.25ms
+√ copy android in 3.12s
+√ Updating Android plugins in 34.49ms
+[info] Found 7 Capacitor plugins for android:
+       @capacitor-community/sqlite@8.1.1
+       @capacitor/app@8.1.2
+       @capacitor/camera@8.2.7
+       @capacitor/geolocation@8.2.6
+       @capacitor/haptics@8.0.2
+       @capacitor/keyboard@8.0.6
+       @capacitor/status-bar@8.0.4
+√ update android in 380.19ms
+[info] Sync finished in 3.704s
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :capacitor-cordova-android-plugins
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-android:preBuild UP-TO-DATE
+> Task :capacitor-android:preReleaseBuild UP-TO-DATE
+> Task :capacitor-android:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-android:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-app:preBuild UP-TO-DATE
+> Task :capacitor-app:preReleaseBuild UP-TO-DATE
+> Task :capacitor-app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-app:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-app:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-camera:preBuild UP-TO-DATE
+> Task :capacitor-camera:preReleaseBuild UP-TO-DATE
+> Task :capacitor-camera:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-camera:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-camera:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-community-sqlite:preBuild UP-TO-DATE
+> Task :capacitor-community-sqlite:preReleaseBuild UP-TO-DATE
+> Task :capacitor-community-sqlite:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-community-sqlite:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-community-sqlite:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:preBuild UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:preReleaseBuild UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:mergeReleaseJniLibFolders
+> Task :capacitor-cordova-android-plugins:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-geolocation:preBuild UP-TO-DATE
+> Task :capacitor-geolocation:preReleaseBuild UP-TO-DATE
+> Task :capacitor-geolocation:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:copyReleaseJniLibsProjectOnly
+> Task :capacitor-geolocation:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-geolocation:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-haptics:preBuild UP-TO-DATE
+> Task :capacitor-haptics:preReleaseBuild UP-TO-DATE
+> Task :capacitor-haptics:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-haptics:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-haptics:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-keyboard:preBuild UP-TO-DATE
+> Task :capacitor-keyboard:preReleaseBuild UP-TO-DATE
+> Task :capacitor-keyboard:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-keyboard:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-keyboard:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :capacitor-status-bar:preBuild UP-TO-DATE
+> Task :capacitor-status-bar:preReleaseBuild UP-TO-DATE
+> Task :capacitor-status-bar:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :capacitor-status-bar:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-status-bar:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs UP-TO-DATE
+> Task :app:stripReleaseDebugSymbols UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables UP-TO-DATE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :capacitor-android:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-android:generateReleaseResources UP-TO-DATE
+> Task :capacitor-android:packageReleaseResources UP-TO-DATE
+> Task :capacitor-android:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-android:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-android:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-android:javaPreCompileRelease UP-TO-DATE
+
+> Task :capacitor-android:compileReleaseJavaWithJavac
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+
+
+> Task :capacitor-android:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-android:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-community-sqlite:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-community-sqlite:generateReleaseResources UP-TO-DATE
+> Task :capacitor-community-sqlite:packageReleaseResources UP-TO-DATE
+> Task :capacitor-community-sqlite:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-community-sqlite:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-community-sqlite:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-community-sqlite:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-community-sqlite:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-community-sqlite:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-app:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-app:generateReleaseResources UP-TO-DATE
+> Task :capacitor-app:packageReleaseResources UP-TO-DATE
+> Task :capacitor-app:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-app:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-app:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-app:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-app:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-camera:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :capacitor-camera:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-camera:generateReleaseResources UP-TO-DATE
+> Task :capacitor-camera:packageReleaseResources UP-TO-DATE
+> Task :capacitor-camera:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-camera:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-camera:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-camera:compileReleaseKotlin UP-TO-DATE
+> Task :capacitor-camera:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-camera:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-camera:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-geolocation:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :capacitor-geolocation:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-geolocation:generateReleaseResources UP-TO-DATE
+> Task :capacitor-geolocation:packageReleaseResources UP-TO-DATE
+> Task :capacitor-geolocation:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-geolocation:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-geolocation:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-geolocation:compileReleaseKotlin UP-TO-DATE
+> Task :capacitor-geolocation:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-geolocation:compileReleaseJavaWithJavac NO-SOURCE
+> Task :capacitor-geolocation:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-haptics:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-haptics:generateReleaseResources UP-TO-DATE
+> Task :capacitor-haptics:packageReleaseResources UP-TO-DATE
+> Task :capacitor-haptics:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-haptics:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-haptics:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-haptics:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-haptics:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-haptics:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-keyboard:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-keyboard:generateReleaseResources UP-TO-DATE
+> Task :capacitor-keyboard:packageReleaseResources UP-TO-DATE
+> Task :capacitor-keyboard:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-keyboard:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-keyboard:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-keyboard:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-keyboard:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-keyboard:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-status-bar:generateReleaseResValues UP-TO-DATE
+> Task :capacitor-status-bar:generateReleaseResources UP-TO-DATE
+> Task :capacitor-status-bar:packageReleaseResources UP-TO-DATE
+> Task :capacitor-status-bar:processReleaseNavigationResources UP-TO-DATE
+> Task :capacitor-status-bar:parseReleaseLocalResources UP-TO-DATE
+> Task :capacitor-status-bar:generateReleaseRFile UP-TO-DATE
+> Task :capacitor-status-bar:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-status-bar:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :capacitor-status-bar:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-android:bundleLibRuntimeToDirRelease UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:generateReleaseResValues
+> Task :capacitor-cordova-android-plugins:generateReleaseResources
+> Task :capacitor-cordova-android-plugins:packageReleaseResources
+> Task :capacitor-cordova-android-plugins:processReleaseNavigationResources
+> Task :capacitor-cordova-android-plugins:javaPreCompileRelease
+> Task :capacitor-cordova-android-plugins:parseReleaseLocalResources
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :capacitor-android:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-app:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-camera:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-community-sqlite:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-geolocation:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-haptics:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:writeReleaseAarMetadata
+> Task :capacitor-keyboard:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-status-bar:writeReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:generateReleaseRFile
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:compileReleaseJavaWithJavac NO-SOURCE
+> Task :capacitor-cordova-android-plugins:bundleLibRuntimeToDirRelease
+> Task :app:processReleaseNavigationResources UP-TO-DATE
+> Task :app:compileReleaseNavigationResources UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:packageReleaseResources UP-TO-DATE
+> Task :app:parseReleaseLocalResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-android:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-android:processReleaseManifest UP-TO-DATE
+> Task :capacitor-app:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-app:processReleaseManifest UP-TO-DATE
+> Task :capacitor-camera:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-camera:processReleaseManifest UP-TO-DATE
+> Task :capacitor-community-sqlite:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-community-sqlite:processReleaseManifest UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:extractDeepLinksRelease
+> Task :capacitor-geolocation:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-geolocation:processReleaseManifest UP-TO-DATE
+> Task :capacitor-haptics:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-haptics:processReleaseManifest UP-TO-DATE
+> Task :capacitor-keyboard:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-keyboard:processReleaseManifest UP-TO-DATE
+> Task :capacitor-status-bar:extractDeepLinksRelease UP-TO-DATE
+> Task :capacitor-status-bar:processReleaseManifest UP-TO-DATE
+> Task :capacitor-android:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-app:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-camera:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-community-sqlite:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:processReleaseManifest
+> Task :capacitor-cordova-android-plugins:compileReleaseLibraryResources
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :capacitor-geolocation:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-haptics:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-keyboard:compileReleaseLibraryResources UP-TO-DATE
+> Task :capacitor-status-bar:compileReleaseLibraryResources UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :capacitor-app:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-camera:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-community-sqlite:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-geolocation:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-haptics:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:bundleLibCompileToJarRelease
+> Task :capacitor-keyboard:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :capacitor-status-bar:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderRelease UP-TO-DATE
+> Task :app:desugarReleaseFileDependencies UP-TO-DATE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeExtDexRelease
+> Task :app:mergeExtDexRelease UP-TO-DATE
+> Task :app:mergeDexRelease UP-TO-DATE
+> Task :capacitor-android:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-app:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-camera:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-community-sqlite:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-geolocation:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-haptics:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-keyboard:prepareReleaseArtProfile UP-TO-DATE
+> Task :capacitor-status-bar:prepareReleaseArtProfile UP-TO-DATE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :capacitor-community-sqlite:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-app:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-camera:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-geolocation:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-haptics:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-keyboard:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-status-bar:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :capacitor-android:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:bundleLibRuntimeToJarRelease
+> Task :capacitor-android:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-android:compileReleaseShaders NO-SOURCE
+> Task :capacitor-android:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-android:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-app:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-app:compileReleaseShaders NO-SOURCE
+> Task :capacitor-app:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-app:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-camera:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-camera:compileReleaseShaders NO-SOURCE
+> Task :capacitor-camera:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-camera:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-community-sqlite:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-community-sqlite:compileReleaseShaders NO-SOURCE
+> Task :capacitor-community-sqlite:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseGlobalSynthetics UP-TO-DATE
+> Task :app:compileReleaseArtProfile UP-TO-DATE
+> Task :capacitor-community-sqlite:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:mergeReleaseShaders
+> Task :capacitor-cordova-android-plugins:compileReleaseShaders NO-SOURCE
+> Task :capacitor-cordova-android-plugins:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:mergeReleaseAssets
+> Task :capacitor-geolocation:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-geolocation:compileReleaseShaders NO-SOURCE
+> Task :capacitor-geolocation:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-geolocation:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-haptics:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-haptics:compileReleaseShaders NO-SOURCE
+> Task :capacitor-haptics:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-haptics:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-keyboard:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-keyboard:compileReleaseShaders NO-SOURCE
+> Task :capacitor-keyboard:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-keyboard:mergeReleaseAssets UP-TO-DATE
+> Task :capacitor-status-bar:mergeReleaseShaders UP-TO-DATE
+> Task :capacitor-status-bar:compileReleaseShaders NO-SOURCE
+> Task :capacitor-status-bar:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-status-bar:mergeReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :capacitor-android:processReleaseJavaRes UP-TO-DATE
+> Task :capacitor-android:createFullJarRelease UP-TO-DATE
+> Task :capacitor-android:extractProguardFiles UP-TO-DATE
+> Task :capacitor-android:generateReleaseLintModel UP-TO-DATE
+> Task :capacitor-android:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-app:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-app:createFullJarRelease UP-TO-DATE
+> Task :capacitor-app:extractProguardFiles UP-TO-DATE
+> Task :capacitor-app:generateReleaseLintModel UP-TO-DATE
+> Task :capacitor-app:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-camera:processReleaseJavaRes UP-TO-DATE
+> Task :capacitor-camera:createFullJarRelease UP-TO-DATE
+> Task :capacitor-camera:extractProguardFiles UP-TO-DATE
+> Task :capacitor-camera:generateReleaseLintModel UP-TO-DATE
+> Task :capacitor-camera:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-community-sqlite:processReleaseJavaRes UP-TO-DATE
+> Task :capacitor-community-sqlite:createFullJarRelease UP-TO-DATE
+> Task :capacitor-community-sqlite:extractProguardFiles UP-TO-DATE
+> Task :capacitor-community-sqlite:generateReleaseLintModel UP-TO-DATE
+> Task :capacitor-community-sqlite:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-cordova-android-plugins:createFullJarRelease
+> Task :capacitor-cordova-android-plugins:extractProguardFiles
+> Task :capacitor-cordova-android-plugins:generateReleaseLintModel
+> Task :capacitor-cordova-android-plugins:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-geolocation:processReleaseJavaRes
+> Task :capacitor-geolocation:createFullJarRelease
+> Task :capacitor-geolocation:extractProguardFiles
+> Task :capacitor-geolocation:generateReleaseLintModel
+> Task :capacitor-geolocation:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-haptics:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-haptics:createFullJarRelease
+> Task :capacitor-haptics:extractProguardFiles
+> Task :capacitor-haptics:generateReleaseLintModel
+> Task :capacitor-haptics:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-keyboard:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-keyboard:createFullJarRelease
+> Task :capacitor-keyboard:extractProguardFiles
+> Task :capacitor-keyboard:generateReleaseLintModel
+> Task :capacitor-keyboard:prepareLintJarForPublish UP-TO-DATE
+> Task :capacitor-status-bar:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-status-bar:createFullJarRelease
+> Task :capacitor-status-bar:extractProguardFiles
+> Task :capacitor-status-bar:generateReleaseLintModel
+> Task :capacitor-status-bar:prepareLintJarForPublish UP-TO-DATE
+> Task :app:generateReleaseLintVitalReportModel
+> Task :capacitor-community-sqlite:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-community-sqlite:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-community-sqlite:extractDeepLinksForAarRelease
+> Task :capacitor-community-sqlite:checkReleaseAarMetadata
+> Task :capacitor-community-sqlite:extractReleaseAnnotations
+> Task :capacitor-community-sqlite:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-community-sqlite:mergeReleaseConsumerProguardFiles
+> Task :capacitor-app:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-app:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-app:checkReleaseAarMetadata
+> Task :capacitor-app:extractDeepLinksForAarRelease
+> Task :capacitor-app:extractReleaseAnnotations
+> Task :capacitor-app:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-app:mergeReleaseConsumerProguardFiles
+> Task :capacitor-camera:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-camera:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-camera:checkReleaseAarMetadata
+> Task :capacitor-camera:extractDeepLinksForAarRelease
+> Task :capacitor-app:mergeReleaseJavaResource
+> Task :capacitor-community-sqlite:mergeReleaseJavaResource
+> Task :capacitor-camera:extractReleaseAnnotations
+> Task :capacitor-community-sqlite:syncReleaseLibJars
+> Task :capacitor-community-sqlite:bundleReleaseLocalLintAar
+> Task :capacitor-app:syncReleaseLibJars
+> Task :capacitor-app:bundleReleaseLocalLintAar
+> Task :capacitor-camera:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-camera:mergeReleaseConsumerProguardFiles
+> Task :capacitor-geolocation:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-geolocation:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-geolocation:checkReleaseAarMetadata
+> Task :capacitor-geolocation:extractDeepLinksForAarRelease
+> Task :capacitor-camera:mergeReleaseJavaResource
+> Task :capacitor-geolocation:extractReleaseAnnotations
+> Task :capacitor-camera:syncReleaseLibJars
+> Task :capacitor-camera:bundleReleaseLocalLintAar
+> Task :capacitor-geolocation:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-geolocation:mergeReleaseConsumerProguardFiles
+> Task :capacitor-haptics:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-haptics:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-haptics:checkReleaseAarMetadata
+> Task :capacitor-haptics:extractDeepLinksForAarRelease
+> Task :capacitor-geolocation:mergeReleaseJavaResource
+> Task :capacitor-haptics:extractReleaseAnnotations
+> Task :capacitor-geolocation:syncReleaseLibJars
+> Task :capacitor-geolocation:bundleReleaseLocalLintAar
+> Task :capacitor-haptics:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-haptics:mergeReleaseConsumerProguardFiles
+> Task :capacitor-haptics:mergeReleaseJavaResource
+> Task :capacitor-keyboard:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-keyboard:checkReleaseAarMetadata
+> Task :capacitor-haptics:syncReleaseLibJars
+> Task :capacitor-haptics:bundleReleaseLocalLintAar
+> Task :capacitor-keyboard:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-keyboard:extractDeepLinksForAarRelease
+> Task :capacitor-keyboard:extractReleaseAnnotations
+> Task :capacitor-keyboard:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-keyboard:mergeReleaseConsumerProguardFiles
+> Task :capacitor-status-bar:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-keyboard:mergeReleaseJavaResource
+> Task :capacitor-status-bar:checkReleaseAarMetadata
+> Task :capacitor-status-bar:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-keyboard:syncReleaseLibJars
+> Task :capacitor-keyboard:bundleReleaseLocalLintAar
+> Task :capacitor-status-bar:extractDeepLinksForAarRelease
+> Task :capacitor-status-bar:extractReleaseAnnotations
+> Task :capacitor-status-bar:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-status-bar:mergeReleaseConsumerProguardFiles
+> Task :capacitor-status-bar:mergeReleaseJavaResource
+> Task :capacitor-android:checkReleaseAarMetadata
+> Task :capacitor-status-bar:syncReleaseLibJars
+> Task :capacitor-status-bar:bundleReleaseLocalLintAar
+> Task :capacitor-android:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-android:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-android:extractDeepLinksForAarRelease
+> Task :capacitor-android:extractReleaseAnnotations
+> Task :capacitor-android:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-android:mergeReleaseConsumerProguardFiles
+> Task :capacitor-android:mergeReleaseJavaResource
+> Task :capacitor-cordova-android-plugins:checkReleaseAarMetadata
+> Task :capacitor-android:syncReleaseLibJars
+> Task :capacitor-android:bundleReleaseLocalLintAar
+> Task :capacitor-cordova-android-plugins:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-cordova-android-plugins:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-cordova-android-plugins:extractDeepLinksForAarRelease
+> Task :capacitor-cordova-android-plugins:extractReleaseAnnotations
+> Task :capacitor-cordova-android-plugins:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-cordova-android-plugins:mergeReleaseConsumerProguardFiles
+> Task :capacitor-cordova-android-plugins:mergeReleaseJavaResource
+> Task :capacitor-cordova-android-plugins:syncReleaseLibJars
+> Task :capacitor-cordova-android-plugins:bundleReleaseLocalLintAar
+> Task :capacitor-android:writeReleaseLintModelMetadata
+> Task :capacitor-app:writeReleaseLintModelMetadata
+> Task :capacitor-camera:writeReleaseLintModelMetadata
+> Task :capacitor-community-sqlite:writeReleaseLintModelMetadata
+> Task :capacitor-cordova-android-plugins:writeReleaseLintModelMetadata
+> Task :capacitor-geolocation:writeReleaseLintModelMetadata
+> Task :capacitor-haptics:writeReleaseLintModelMetadata
+> Task :capacitor-keyboard:writeReleaseLintModelMetadata
+> Task :capacitor-status-bar:writeReleaseLintModelMetadata
+> Task :capacitor-android:generateReleaseLintVitalModel
+> Task :capacitor-app:generateReleaseLintVitalModel
+> Task :capacitor-camera:generateReleaseLintVitalModel
+> Task :capacitor-community-sqlite:generateReleaseLintVitalModel
+> Task :capacitor-cordova-android-plugins:generateReleaseLintVitalModel
+> Task :capacitor-geolocation:generateReleaseLintVitalModel
+> Task :capacitor-haptics:generateReleaseLintVitalModel
+> Task :capacitor-keyboard:generateReleaseLintVitalModel
+> Task :capacitor-status-bar:generateReleaseLintVitalModel
+> Task :app:processReleaseJavaRes NO-SOURCE
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:processApplicationManifestReleaseForBundle
+> Task :app:configureReleaseDependencies
+> Task :app:parseReleaseIntegrityConfig
+> Task :app:optimizeReleaseResources
+> Task :app:mergeReleaseJavaResource
+> Task :app:bundleReleaseResources
+> Task :capacitor-app:lintVitalAnalyzeRelease
+> Task :capacitor-android:lintVitalAnalyzeRelease
+> Task :app:buildReleasePreBundle
+> Task :capacitor-community-sqlite:lintVitalAnalyzeRelease
+> Task :capacitor-cordova-android-plugins:lintVitalAnalyzeRelease
+> Task :capacitor-geolocation:lintVitalAnalyzeRelease
+> Task :capacitor-camera:lintVitalAnalyzeRelease
+> Task :capacitor-haptics:lintVitalAnalyzeRelease
+> Task :capacitor-keyboard:lintVitalAnalyzeRelease
+> Task :capacitor-status-bar:lintVitalAnalyzeRelease
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:packageReleaseBundle
+> Task :app:signReleaseBundle
+> Task :app:produceReleaseBundleIdeListingFile
+> Task :app:createReleaseBundleListingFileRedirect
+> Task :app:bundleRelease
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+
+BUILD SUCCESSFUL in 6m 2s
+384 actionable tasks: 163 executed, 221 up-to-date
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Generando par de claves RSA de 3.072 bits para certificado autofirmado (SHA384withRSA) con una validez de 10.000 d�as
+	para: CN=Vicente Sanhueza Mella, OU=Proyecto academico, O=Ruta Laboral, C=CL
+[Almacenando C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\ruta-laboral\.signing\ruta-laboral-release.p12]
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Vicente Sanhueza Mella, OU=Proyecto academico, O=Ruta Laboral, C=CL
+Signer #1 certificate SHA-256 digest: 933664fb1f3da1f0f04c019ead286e9395a3915792e5cd2eb0b52f59f864fc8b
+Signer #1 certificate SHA-1 digest: edf76375f05aea7c0c56b389920e0b155d790e08
+Signer #1 certificate MD5 digest: 8568dcdd738050e3d78c72f6122dc18e
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 9972549433311f6d6381c6659e23d8b506bc2c4e0ba55067c37cd0e80d781123
+Signer #1 public key SHA-1 digest: 332df0c9fdd93745020a90ca819dd22f59240a84
+Signer #1 public key MD5 digest: 5b4749cddd1325b7bbbe40733d53bd79
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+jar signed.
+
+Warning: 
+The signer's certificate is self-signed.
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+
+jar verified.
+
+Warning: 
+This jar contains entries whose certificate chain is invalid. Reason: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+This jar contains entries whose signer certificate is self-signed.
+This jar contains signatures that do not include a timestamp. Without a timestamp, users may not be able to validate this jar after any of the signer certificates expire (as early as 2054-04-30).
+
+Re-run with the -verbose and -certs options for more details.
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Certificado almacenado en el archivo <C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\ruta-laboral\evidence\evaluacion3\certificado-release.pem>
+
+VERIFICACION FINAL DE DISTRIBUCION
+{
+  "checkedAt": "2026-12-13T18:09:56.624Z",
+  "id": "cl.vicente.rutalaboral",
+  "name": "Ruta Laboral",
+  "version": "2.0.0",
+  "versionCode": 2,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "compileSdk": 36,
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "result": "PASS",
+  "note": "iOS: configuración declarada; sin compilación ni prueba nativa en Windows. config.xml es un contrato académico, no el motor de Capacitor."
+}
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Vicente Sanhueza Mella, OU=Proyecto academico, O=Ruta Laboral, C=CL
+Signer #1 certificate SHA-256 digest: 933664fb1f3da1f0f04c019ead286e9395a3915792e5cd2eb0b52f59f864fc8b
+Signer #1 certificate SHA-1 digest: edf76375f05aea7c0c56b389920e0b155d790e08
+Signer #1 certificate MD5 digest: 8568dcdd738050e3d78c72f6122dc18e
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 9972549433311f6d6381c6659e23d8b506bc2c4e0ba55067c37cd0e80d781123
+Signer #1 public key SHA-1 digest: 332df0c9fdd93745020a90ca819dd22f59240a84
+Signer #1 public key MD5 digest: 5b4749cddd1325b7bbbe40733d53bd79
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+jar signed.
+
+Warning: 
+The signer's certificate is self-signed.
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+
+jar verified.
+
+Warning: 
+This jar contains entries whose certificate chain is invalid. Reason: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+This jar contains entries whose signer certificate is self-signed.
+This jar contains signatures that do not include a timestamp. Without a timestamp, users may not be able to validate this jar after any of the signer certificates expire (as early as 2054-04-30).
+
+Re-run with the -verbose and -certs options for more details.
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+Certificado almacenado en el archivo <C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\ruta-laboral\evidence\evaluacion3\certificado-release.pem>
+package: name='cl.vicente.rutalaboral' versionCode='2' versionName='2.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='android.permission.USE_BIOMETRIC'
+uses-permission: name='android.permission.USE_FINGERPRINT'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='cl.vicente.rutalaboral.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'Ruta Laboral'
+application-label-af:'Ruta Laboral'
+application-label-am:'Ruta Laboral'
+application-label-ar:'Ruta Laboral'
+application-label-as:'Ruta Laboral'
+application-label-az:'Ruta Laboral'
+application-label-be:'Ruta Laboral'
+application-label-bg:'Ruta Laboral'
+application-label-bn:'Ruta Laboral'
+application-label-bs:'Ruta Laboral'
+application-label-ca:'Ruta Laboral'
+application-label-cs:'Ruta Laboral'
+application-label-da:'Ruta Laboral'
+application-label-de:'Ruta Laboral'
+application-label-el:'Ruta Laboral'
+application-label-en-AU:'Ruta Laboral'
+application-label-en-CA:'Ruta Laboral'
+application-label-en-GB:'Ruta Laboral'
+application-label-en-IN:'Ruta Laboral'
+application-label-en-XC:'Ruta Laboral'
+application-label-es:'Ruta Laboral'
+application-label-es-419:'Ruta Laboral'
+application-label-es-US:'Ruta Laboral'
+application-label-et:'Ruta Laboral'
+application-label-eu:'Ruta Laboral'
+application-label-fa:'Ruta Laboral'
+application-label-fi:'Ruta Laboral'
+application-label-fr:'Ruta Laboral'
+application-label-fr-CA:'Ruta Laboral'
+application-label-gl:'Ruta Laboral'
+application-label-gu:'Ruta Laboral'
+application-label-hi:'Ruta Laboral'
+application-label-hr:'Ruta Laboral'
+application-label-hu:'Ruta Laboral'
+application-label-hy:'Ruta Laboral'
+application-label-in:'Ruta Laboral'
+application-label-is:'Ruta Laboral'
+application-label-it:'Ruta Laboral'
+application-label-iw:'Ruta Laboral'
+application-label-ja:'Ruta Laboral'
+application-label-ka:'Ruta Laboral'
+application-label-kk:'Ruta Laboral'
+application-label-km:'Ruta Laboral'
+application-label-kn:'Ruta Laboral'
+application-label-ko:'Ruta Laboral'
+application-label-ky:'Ruta Laboral'
+application-label-lo:'Ruta Laboral'
+application-label-lt:'Ruta Laboral'
+application-label-lv:'Ruta Laboral'
+application-label-mk:'Ruta Laboral'
+application-label-ml:'Ruta Laboral'
+application-label-mn:'Ruta Laboral'
+application-label-mr:'Ruta Laboral'
+application-label-ms:'Ruta Laboral'
+application-label-my:'Ruta Laboral'
+application-label-nb:'Ruta Laboral'
+application-label-ne:'Ruta Laboral'
+application-label-nl:'Ruta Laboral'
+application-label-or:'Ruta Laboral'
+application-label-pa:'Ruta Laboral'
+application-label-pl:'Ruta Laboral'
+application-label-pt:'Ruta Laboral'
+application-label-pt-BR:'Ruta Laboral'
+application-label-pt-PT:'Ruta Laboral'
+application-label-ro:'Ruta Laboral'
+application-label-ru:'Ruta Laboral'
+application-label-si:'Ruta Laboral'
+application-label-sk:'Ruta Laboral'
+application-label-sl:'Ruta Laboral'
+application-label-sq:'Ruta Laboral'
+application-label-sr:'Ruta Laboral'
+application-label-sr-Latn:'Ruta Laboral'
+application-label-sv:'Ruta Laboral'
+application-label-sw:'Ruta Laboral'
+application-label-ta:'Ruta Laboral'
+application-label-te:'Ruta Laboral'
+application-label-th:'Ruta Laboral'
+application-label-tl:'Ruta Laboral'
+application-label-tr:'Ruta Laboral'
+application-label-uk:'Ruta Laboral'
+application-label-ur:'Ruta Laboral'
+application-label-uz:'Ruta Laboral'
+application-label-vi:'Ruta Laboral'
+application-label-zh-CN:'Ruta Laboral'
+application-label-zh-HK:'Ruta Laboral'
+application-label-zh-TW:'Ruta Laboral'
+application-label-zu:'Ruta Laboral'
+application-icon-120:'res/BW.xml'
+application-icon-160:'res/BW.xml'
+application-icon-240:'res/BW.xml'
+application-icon-320:'res/BW.xml'
+application-icon-480:'res/BW.xml'
+application-icon-640:'res/BW.xml'
+application-icon-65534:'res/BW.xml'
+application: label='Ruta Laboral' icon='res/BW.xml'
+launchable-activity: name='cl.vicente.rutalaboral.MainActivity'  label='Ruta Laboral' icon=''
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.location.gps'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+  uses-feature: name='android.hardware.location'
+  uses-implied-feature: name='android.hardware.location' reason='requested android.permission.ACCESS_COARSE_LOCATION permission, and requested android.permission.ACCESS_FINE_LOCATION permission'
+main
+other-activities
+other-receivers
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-419' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '120' '160' '240' '320' '480' '640' '65534'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+Picked up JAVA_TOOL_OPTIONS: -Duser.home="C:\Users\Vicen\OneDrive\Documentos\ChatGPT\programaci�n de aplicaciones m�viles\.tools\java-home"
+App Bundle information
+------------
+Feature modules:
+	Feature module: base
+		File: assets/capacitor.config.json
+		File: assets/capacitor.plugins.json
+		File: assets/native-bridge.js
+		File: assets/public/3rdpartylicenses.txt
+		File: assets/public/assets/icon/app-icon.png
+		File: assets/public/assets/icon/favicon.png
+		File: assets/public/assets/icon/route.svg
+		File: assets/public/assets/shapes.svg
+		File: assets/public/assets/sql-wasm.wasm
+		File: assets/public/chunk-0HCN-zwU.js
+		File: assets/public/chunk-0dnUgLe7.js
+		File: assets/public/chunk-2TLVN3Sy.js
+		File: assets/public/chunk-3u9Syx8a.js
+		File: assets/public/chunk-4nqgiRbT.js
+		File: assets/public/chunk-69C_gQvX.js
+		File: assets/public/chunk-8aJA21ge.js
+		File: assets/public/chunk-AXlmCP5a.js
+		File: assets/public/chunk-B2SsEXj5.js
+		File: assets/public/chunk-B3U-Ov7M.js
+		File: assets/public/chunk-B43exz1M.js
+		File: assets/public/chunk-B7Dp-HTL.js
+		File: assets/public/chunk-B9mgR9Pt.js
+		File: assets/public/chunk-BAEAvtmS.js
+		File: assets/public/chunk-BDMNJi7c.js
+		File: assets/public/chunk-BEWtIWak.js
+		File: assets/public/chunk-BHZj9FsZ.js
+		File: assets/public/chunk-BI6-Wyda.js
+		File: assets/public/chunk-BL9e1EkU.js
+		File: assets/public/chunk-BLpM79Bl.js
+		File: assets/public/chunk-BMf1FvIj.js
+		File: assets/public/chunk-BT6wss6U.js
+		File: assets/public/chunk-BU4901Ax.js
+		File: assets/public/chunk-BUK4Y8r4.js
+		File: assets/public/chunk-B_19oYxg.js
+		File: assets/public/chunk-Bj8lCWxJ.js
+		File: assets/public/chunk-BjsfPBzv.js
+		File: assets/public/chunk-BmzBoL2d.js
+		File: assets/public/chunk-BnNUnjrV.js
+		File: assets/public/chunk-BngPBCJe.js
+		File: assets/public/chunk-BpDeGGiH.js
+		File: assets/public/chunk-BprNmk2n.js
+		File: assets/public/chunk-BrDcolOm.js
+		File: assets/public/chunk-Bs4H_arz.js
+		File: assets/public/chunk-Bu07oDBW.js
+		File: assets/public/chunk-Bvl_W9JB.js
+		File: assets/public/chunk-By-Z8jtp.js
+		File: assets/public/chunk-Bz6wAjd0.js
+		File: assets/public/chunk-BzAHGYp0.js
+		File: assets/public/chunk-C0v0gWZ1.js
+		File: assets/public/chunk-C8JlqN-M.js
+		File: assets/public/chunk-C9aGCF4b.js
+		File: assets/public/chunk-CKD58E2c.js
+		File: assets/public/chunk-CMtcv8h-.js
+		File: assets/public/chunk-CPyu4QBQ.js
+		File: assets/public/chunk-CVSoPD96.js
+		File: assets/public/chunk-CbEzYXY3.js
+		File: assets/public/chunk-CeS3d_r8.js
+		File: assets/public/chunk-CgrS28fV.js
+		File: assets/public/chunk-CkzWq4-l.js
+		File: assets/public/chunk-Cl_CJPU_.js
+		File: assets/public/chunk-Co6Eokfh.js
+		File: assets/public/chunk-CvXcNDuT.js
+		File: assets/public/chunk-D-zRiL2P.js
+		File: assets/public/chunk-D1FX9loD.js
+		File: assets/public/chunk-D2wQVHKb.js
+		File: assets/public/chunk-D8lZ9F7C.js
+		File: assets/public/chunk-D8r4surw.js
+		File: assets/public/chunk-D8rwfozs.js
+		File: assets/public/chunk-D9fYSWzj.js
+		File: assets/public/chunk-DCHzZWP9.js
+		File: assets/public/chunk-DCw25AdZ.js
+		File: assets/public/chunk-DDkBCuDK.js
+		File: assets/public/chunk-DDtnKThY.js
+		File: assets/public/chunk-DFhAXpde.js
+		File: assets/public/chunk-DIM67iHo.js
+		File: assets/public/chunk-DKp-lmAG.js
+		File: assets/public/chunk-DOKTU_nc.js
+		File: assets/public/chunk-DTlDgnPf.js
+		File: assets/public/chunk-DXriHbsA.js
+		File: assets/public/chunk-DXsrokwq.js
+		File: assets/public/chunk-DYD-xeJZ.js
+		File: assets/public/chunk-DbJF_aLn.js
+		File: assets/public/chunk-DlE7OUgl.js
+		File: assets/public/chunk-Dqn6JrgE.js
+		File: assets/public/chunk-Dr2zejjf.js
+		File: assets/public/chunk-Dx-NKbji.js
+		File: assets/public/chunk-DxK2s-0H.js
+		File: assets/public/chunk-EWLd3WvX.js
+		File: assets/public/chunk-H2JRlXUu.js
+		File: assets/public/chunk-JNxxsUTL.js
+		File: assets/public/chunk-RHGQE6RZ.js
+		File: assets/public/chunk-UMRZaOo1.js
+		File: assets/public/chunk-UfjDzbrA.js
+		File: assets/public/chunk-V4FwWdsC.js
+		File: assets/public/chunk-VjlgYxzG.js
+		File: assets/public/chunk-XBGM3V6T.js
+		File: assets/public/chunk-XpG_V_gQ.js
+		File: assets/public/chunk-ZeFBwWRC.js
+		File: assets/public/chunk-csxcCkyf.js
+		File: assets/public/chunk-foszshPk.js
+		File: assets/public/chunk-g_iliE_L.js
+		File: assets/public/chunk-htycPS9C.js
+		File: assets/public/chunk-kmuxQBwj.js
+		File: assets/public/chunk-mHhqTw_f.js
+		File: assets/public/chunk-nTqNONIz.js
+		File: assets/public/chunk-oSa9boY3.js
+		File: assets/public/chunk-p1G9SuYe.js
+		File: assets/public/chunk-rQ3i3ptE.js
+		File: assets/public/chunk-reR3Jivj.js
+		File: assets/public/chunk-wiWfXFuj.js
+		File: assets/public/chunk-y9A_iZ3h.js
+		File: assets/public/cordova.js
+		File: assets/public/cordova_plugins.js
+		File: assets/public/index.html
+		File: assets/public/main-CP7Q2ZIS.js
+		File: assets/public/manifest.webmanifest
+		File: assets/public/ngsw-worker.js
+		File: assets/public/ngsw.json
+		File: assets/public/safety-worker.js
+		File: assets/public/styles-WCS5K74W.css
+		File: assets/public/svg/accessibility-outline.svg
+		File: assets/public/svg/accessibility-sharp.svg
+		File: assets/public/svg/accessibility.svg
+		File: assets/public/svg/add-circle-outline.svg
+		File: assets/public/svg/add-circle-sharp.svg
+		File: assets/public/svg/add-circle.svg
+		File: assets/public/svg/add-outline.svg
+		File: assets/public/svg/add-sharp.svg
+		File: assets/public/svg/add.svg
+		File: assets/public/svg/airplane-outline.svg
+		File: assets/public/svg/airplane-sharp.svg
+		File: assets/public/svg/airplane.svg
+		File: assets/public/svg/alarm-outline.svg
+		File: assets/public/svg/alarm-sharp.svg
+		File: assets/public/svg/alarm.svg
+		File: assets/public/svg/albums-outline.svg
+		File: assets/public/svg/albums-sharp.svg
+		File: assets/public/svg/albums.svg
+		File: assets/public/svg/alert-circle-outline.svg
+		File: assets/public/svg/alert-circle-sharp.svg
+		File: assets/public/svg/alert-circle.svg
+		File: assets/public/svg/alert-outline.svg
+		File: assets/public/svg/alert-sharp.svg
+		File: assets/public/svg/alert.svg
+		File: assets/public/svg/american-football-outline.svg
+		File: assets/public/svg/american-football-sharp.svg
+		File: assets/public/svg/american-football.svg
+		File: assets/public/svg/analytics-outline.svg
+		File: assets/public/svg/analytics-sharp.svg
+		File: assets/public/svg/analytics.svg
+		File: assets/public/svg/aperture-outline.svg
+		File: assets/public/svg/aperture-sharp.svg
+		File: assets/public/svg/aperture.svg
+		File: assets/public/svg/apps-outline.svg
+		File: assets/public/svg/apps-sharp.svg
+		File: assets/public/svg/apps.svg
+		File: assets/public/svg/archive-outline.svg
+		File: assets/public/svg/archive-sharp.svg
+		File: assets/public/svg/archive.svg
+		File: assets/public/svg/arrow-back-circle-outline.svg
+		File: assets/public/svg/arrow-back-circle-sharp.svg
+		File: assets/public/svg/arrow-back-circle.svg
+		File: assets/public/svg/arrow-back-outline.svg
+		File: assets/public/svg/arrow-back-sharp.svg
+		File: assets/public/svg/arrow-back.svg
+		File: assets/public/svg/arrow-down-circle-outline.svg
+		File: assets/public/svg/arrow-down-circle-sharp.svg
+		File: assets/public/svg/arrow-down-circle.svg
+		File: assets/public/svg/arrow-down-left-box-outline.svg
+		File: assets/public/svg/arrow-down-left-box-sharp.svg
+		File: assets/public/svg/arrow-down-left-box.svg
+		File: assets/public/svg/arrow-down-outline.svg
+		File: assets/public/svg/arrow-down-right-box-outline.svg
+		File: assets/public/svg/arrow-down-right-box-sharp.svg
+		File: assets/public/svg/arrow-down-right-box.svg
+		File: assets/public/svg/arrow-down-sharp.svg
+		File: assets/public/svg/arrow-down.svg
+		File: assets/public/svg/arrow-forward-circle-outline.svg
+		File: assets/public/svg/arrow-forward-circle-sharp.svg
+		File: assets/public/svg/arrow-forward-circle.svg
+		File: assets/public/svg/arrow-forward-outline.svg
+		File: assets/public/svg/arrow-forward-sharp.svg
+		File: assets/public/svg/arrow-forward.svg
+		File: assets/public/svg/arrow-redo-circle-outline.svg
+		File: assets/public/svg/arrow-redo-circle-sharp.svg
+		File: assets/public/svg/arrow-redo-circle.svg
+		File: assets/public/svg/arrow-redo-outline.svg
+		File: assets/public/svg/arrow-redo-sharp.svg
+		File: assets/public/svg/arrow-redo.svg
+		File: assets/public/svg/arrow-undo-circle-outline.svg
+		File: assets/public/svg/arrow-undo-circle-sharp.svg
+		File: assets/public/svg/arrow-undo-circle.svg
+		File: assets/public/svg/arrow-undo-outline.svg
+		File: assets/public/svg/arrow-undo-sharp.svg
+		File: assets/public/svg/arrow-undo.svg
+		File: assets/public/svg/arrow-up-circle-outline.svg
+		File: assets/public/svg/arrow-up-circle-sharp.svg
+		File: assets/public/svg/arrow-up-circle.svg
+		File: assets/public/svg/arrow-up-left-box-outline.svg
+		File: assets/public/svg/arrow-up-left-box-sharp.svg
+		File: assets/public/svg/arrow-up-left-box.svg
+		File: assets/public/svg/arrow-up-outline.svg
+		File: assets/public/svg/arrow-up-right-box-outline.svg
+		File: assets/public/svg/arrow-up-right-box-sharp.svg
+		File: assets/public/svg/arrow-up-right-box.svg
+		File: assets/public/svg/arrow-up-sharp.svg
+		File: assets/public/svg/arrow-up.svg
+		File: assets/public/svg/at-circle-outline.svg
+		File: assets/public/svg/at-circle-sharp.svg
+		File: assets/public/svg/at-circle.svg
+		File: assets/public/svg/at-outline.svg
+		File: assets/public/svg/at-sharp.svg
+		File: assets/public/svg/at.svg
+		File: assets/public/svg/attach-outline.svg
+		File: assets/public/svg/attach-sharp.svg
+		File: assets/public/svg/attach.svg
+		File: assets/public/svg/backspace-outline.svg
+		File: assets/public/svg/backspace-sharp.svg
+		File: assets/public/svg/backspace.svg
+		File: assets/public/svg/bag-add-outline.svg
+		File: assets/public/svg/bag-add-sharp.svg
+		File: assets/public/svg/bag-add.svg
+		File: assets/public/svg/bag-check-outline.svg
+		File: assets/public/svg/bag-check-sharp.svg
+		File: assets/public/svg/bag-check.svg
+		File: assets/public/svg/bag-handle-outline.svg
+		File: assets/public/svg/bag-handle-sharp.svg
+		File: assets/public/svg/bag-handle.svg
+		File: assets/public/svg/bag-outline.svg
+		File: assets/public/svg/bag-remove-outline.svg
+		File: assets/public/svg/bag-remove-sharp.svg
+		File: assets/public/svg/bag-remove.svg
+		File: assets/public/svg/bag-sharp.svg
+		File: assets/public/svg/bag.svg
+		File: assets/public/svg/balloon-outline.svg
+		File: assets/public/svg/balloon-sharp.svg
+		File: assets/public/svg/balloon.svg
+		File: assets/public/svg/ban-outline.svg
+		File: assets/public/svg/ban-sharp.svg
+		File: assets/public/svg/ban.svg
+		File: assets/public/svg/bandage-outline.svg
+		File: assets/public/svg/bandage-sharp.svg
+		File: assets/public/svg/bandage.svg
+		File: assets/public/svg/bar-chart-outline.svg
+		File: assets/public/svg/bar-chart-sharp.svg
+		File: assets/public/svg/bar-chart.svg
+		File: assets/public/svg/barbell-outline.svg
+		File: assets/public/svg/barbell-sharp.svg
+		File: assets/public/svg/barbell.svg
+		File: assets/public/svg/barcode-outline.svg
+		File: assets/public/svg/barcode-sharp.svg
+		File: assets/public/svg/barcode.svg
+		File: assets/public/svg/baseball-outline.svg
+		File: assets/public/svg/baseball-sharp.svg
+		File: assets/public/svg/baseball.svg
+		File: assets/public/svg/basket-outline.svg
+		File: assets/public/svg/basket-sharp.svg
+		File: assets/public/svg/basket.svg
+		File: assets/public/svg/basketball-outline.svg
+		File: assets/public/svg/basketball-sharp.svg
+		File: assets/public/svg/basketball.svg
+		File: assets/public/svg/battery-charging-outline.svg
+		File: assets/public/svg/battery-charging-sharp.svg
+		File: assets/public/svg/battery-charging.svg
+		File: assets/public/svg/battery-dead-outline.svg
+		File: assets/public/svg/battery-dead-sharp.svg
+		File: assets/public/svg/battery-dead.svg
+		File: assets/public/svg/battery-full-outline.svg
+		File: assets/public/svg/battery-full-sharp.svg
+		File: assets/public/svg/battery-full.svg
+		File: assets/public/svg/battery-half-outline.svg
+		File: assets/public/svg/battery-half-sharp.svg
+		File: assets/public/svg/battery-half.svg
+		File: assets/public/svg/beaker-outline.svg
+		File: assets/public/svg/beaker-sharp.svg
+		File: assets/public/svg/beaker.svg
+		File: assets/public/svg/bed-outline.svg
+		File: assets/public/svg/bed-sharp.svg
+		File: assets/public/svg/bed.svg
+		File: assets/public/svg/beer-outline.svg
+		File: assets/public/svg/beer-sharp.svg
+		File: assets/public/svg/beer.svg
+		File: assets/public/svg/bicycle-outline.svg
+		File: assets/public/svg/bicycle-sharp.svg
+		File: assets/public/svg/bicycle.svg
+		File: assets/public/svg/binoculars-outline.svg
+		File: assets/public/svg/binoculars-sharp.svg
+		File: assets/public/svg/binoculars.svg
+		File: assets/public/svg/bluetooth-outline.svg
+		File: assets/public/svg/bluetooth-sharp.svg
+		File: assets/public/svg/bluetooth.svg
+		File: assets/public/svg/boat-outline.svg
+		File: assets/public/svg/boat-sharp.svg
+		File: assets/public/svg/boat.svg
+		File: assets/public/svg/body-outline.svg
+		File: assets/public/svg/body-sharp.svg
+		File: assets/public/svg/body.svg
+		File: assets/public/svg/bonfire-outline.svg
+		File: assets/public/svg/bonfire-sharp.svg
+		File: assets/public/svg/bonfire.svg
+		File: assets/public/svg/book-outline.svg
+		File: assets/public/svg/book-sharp.svg
+		File: assets/public/svg/book.svg
+		File: assets/public/svg/bookmark-outline.svg
+		File: assets/public/svg/bookmark-sharp.svg
+		File: assets/public/svg/bookmark.svg
+		File: assets/public/svg/bookmarks-outline.svg
+		File: assets/public/svg/bookmarks-sharp.svg
+		File: assets/public/svg/bookmarks.svg
+		File: assets/public/svg/bowling-ball-outline.svg
+		File: assets/public/svg/bowling-ball-sharp.svg
+		File: assets/public/svg/bowling-ball.svg
+		File: assets/public/svg/briefcase-outline.svg
+		File: assets/public/svg/briefcase-sharp.svg
+		File: assets/public/svg/briefcase.svg
+		File: assets/public/svg/browsers-outline.svg
+		File: assets/public/svg/browsers-sharp.svg
+		File: assets/public/svg/browsers.svg
+		File: assets/public/svg/brush-outline.svg
+		File: assets/public/svg/brush-sharp.svg
+		File: assets/public/svg/brush.svg
+		File: assets/public/svg/bug-outline.svg
+		File: assets/public/svg/bug-sharp.svg
+		File: assets/public/svg/bug.svg
+		File: assets/public/svg/build-outline.svg
+		File: assets/public/svg/build-sharp.svg
+		File: assets/public/svg/build.svg
+		File: assets/public/svg/bulb-outline.svg
+		File: assets/public/svg/bulb-sharp.svg
+		File: assets/public/svg/bulb.svg
+		File: assets/public/svg/bus-outline.svg
+		File: assets/public/svg/bus-sharp.svg
+		File: assets/public/svg/bus.svg
+		File: assets/public/svg/business-outline.svg
+		File: assets/public/svg/business-sharp.svg
+		File: assets/public/svg/business.svg
+		File: assets/public/svg/cafe-outline.svg
+		File: assets/public/svg/cafe-sharp.svg
+		File: assets/public/svg/cafe.svg
+		File: assets/public/svg/calculator-outline.svg
+		File: assets/public/svg/calculator-sharp.svg
+		File: assets/public/svg/calculator.svg
+		File: assets/public/svg/calendar-clear-outline.svg
+		File: assets/public/svg/calendar-clear-sharp.svg
+		File: assets/public/svg/calendar-clear.svg
+		File: assets/public/svg/calendar-number-outline.svg
+		File: assets/public/svg/calendar-number-sharp.svg
+		File: assets/public/svg/calendar-number.svg
+		File: assets/public/svg/calendar-outline.svg
+		File: assets/public/svg/calendar-sharp.svg
+		File: assets/public/svg/calendar.svg
+		File: assets/public/svg/call-outline.svg
+		File: assets/public/svg/call-sharp.svg
+		File: assets/public/svg/call.svg
+		File: assets/public/svg/camera-outline.svg
+		File: assets/public/svg/camera-reverse-outline.svg
+		File: assets/public/svg/camera-reverse-sharp.svg
+		File: assets/public/svg/camera-reverse.svg
+		File: assets/public/svg/camera-sharp.svg
+		File: assets/public/svg/camera.svg
+		File: assets/public/svg/car-outline.svg
+		File: assets/public/svg/car-sharp.svg
+		File: assets/public/svg/car-sport-outline.svg
+		File: assets/public/svg/car-sport-sharp.svg
+		File: assets/public/svg/car-sport.svg
+		File: assets/public/svg/car.svg
+		File: assets/public/svg/card-outline.svg
+		File: assets/public/svg/card-sharp.svg
+		File: assets/public/svg/card.svg
+		File: assets/public/svg/caret-back-circle-outline.svg
+		File: assets/public/svg/caret-back-circle-sharp.svg
+		File: assets/public/svg/caret-back-circle.svg
+		File: assets/public/svg/caret-back-outline.svg
+		File: assets/public/svg/caret-back-sharp.svg
+		File: assets/public/svg/caret-back.svg
+		File: assets/public/svg/caret-down-circle-outline.svg
+		File: assets/public/svg/caret-down-circle-sharp.svg
+		File: assets/public/svg/caret-down-circle.svg
+		File: assets/public/svg/caret-down-outline.svg
+		File: assets/public/svg/caret-down-sharp.svg
+		File: assets/public/svg/caret-down.svg
+		File: assets/public/svg/caret-forward-circle-outline.svg
+		File: assets/public/svg/caret-forward-circle-sharp.svg
+		File: assets/public/svg/caret-forward-circle.svg
+		File: assets/public/svg/caret-forward-outline.svg
+		File: assets/public/svg/caret-forward-sharp.svg
+		File: assets/public/svg/caret-forward.svg
+		File: assets/public/svg/caret-up-circle-outline.svg
+		File: assets/public/svg/caret-up-circle-sharp.svg
+		File: assets/public/svg/caret-up-circle.svg
+		File: assets/public/svg/caret-up-outline.svg
+		File: assets/public/svg/caret-up-sharp.svg
+		File: assets/public/svg/caret-up.svg
+		File: assets/public/svg/cart-outline.svg
+		File: assets/public/svg/cart-sharp.svg
+		File: assets/public/svg/cart.svg
+		File: assets/public/svg/cash-outline.svg
+		File: assets/public/svg/cash-sharp.svg
+		File: assets/public/svg/cash.svg
+		File: assets/public/svg/cellular-outline.svg
+		File: assets/public/svg/cellular-sharp.svg
+		File: assets/public/svg/cellular.svg
+		File: assets/public/svg/chatbox-ellipses-outline.svg
+		File: assets/public/svg/chatbox-ellipses-sharp.svg
+		File: assets/public/svg/chatbox-ellipses.svg
+		File: assets/public/svg/chatbox-outline.svg
+		File: assets/public/svg/chatbox-sharp.svg
+		File: assets/public/svg/chatbox.svg
+		File: assets/public/svg/chatbubble-ellipses-outline.svg
+		File: assets/public/svg/chatbubble-ellipses-sharp.svg
+		File: assets/public/svg/chatbubble-ellipses.svg
+		File: assets/public/svg/chatbubble-outline.svg
+		File: assets/public/svg/chatbubble-sharp.svg
+		File: assets/public/svg/chatbubble.svg
+		File: assets/public/svg/chatbubbles-outline.svg
+		File: assets/public/svg/chatbubbles-sharp.svg
+		File: assets/public/svg/chatbubbles.svg
+		File: assets/public/svg/checkbox-outline.svg
+		File: assets/public/svg/checkbox-sharp.svg
+		File: assets/public/svg/checkbox.svg
+		File: assets/public/svg/checkmark-circle-outline.svg
+		File: assets/public/svg/checkmark-circle-sharp.svg
+		File: assets/public/svg/checkmark-circle.svg
+		File: assets/public/svg/checkmark-done-circle-outline.svg
+		File: assets/public/svg/checkmark-done-circle-sharp.svg
+		File: assets/public/svg/checkmark-done-circle.svg
+		File: assets/public/svg/checkmark-done-outline.svg
+		File: assets/public/svg/checkmark-done-sharp.svg
+		File: assets/public/svg/checkmark-done.svg
+		File: assets/public/svg/checkmark-outline.svg
+		File: assets/public/svg/checkmark-sharp.svg
+		File: assets/public/svg/checkmark.svg
+		File: assets/public/svg/chevron-back-circle-outline.svg
+		File: assets/public/svg/chevron-back-circle-sharp.svg
+		File: assets/public/svg/chevron-back-circle.svg
+		File: assets/public/svg/chevron-back-outline.svg
+		File: assets/public/svg/chevron-back-sharp.svg
+		File: assets/public/svg/chevron-back.svg
+		File: assets/public/svg/chevron-collapse-outline.svg
+		File: assets/public/svg/chevron-collapse-sharp.svg
+		File: assets/public/svg/chevron-collapse.svg
+		File: assets/public/svg/chevron-down-circle-outline.svg
+		File: assets/public/svg/chevron-down-circle-sharp.svg
+		File: assets/public/svg/chevron-down-circle.svg
+		File: assets/public/svg/chevron-down-outline.svg
+		File: assets/public/svg/chevron-down-sharp.svg
+		File: assets/public/svg/chevron-down.svg
+		File: assets/public/svg/chevron-expand-outline.svg
+		File: assets/public/svg/chevron-expand-sharp.svg
+		File: assets/public/svg/chevron-expand.svg
+		File: assets/public/svg/chevron-forward-circle-outline.svg
+		File: assets/public/svg/chevron-forward-circle-sharp.svg
+		File: assets/public/svg/chevron-forward-circle.svg
+		File: assets/public/svg/chevron-forward-outline.svg
+		File: assets/public/svg/chevron-forward-sharp.svg
+		File: assets/public/svg/chevron-forward.svg
+		File: assets/public/svg/chevron-up-circle-outline.svg
+		File: assets/public/svg/chevron-up-circle-sharp.svg
+		File: assets/public/svg/chevron-up-circle.svg
+		File: assets/public/svg/chevron-up-outline.svg
+		File: assets/public/svg/chevron-up-sharp.svg
+		File: assets/public/svg/chevron-up.svg
+		File: assets/public/svg/clipboard-outline.svg
+		File: assets/public/svg/clipboard-sharp.svg
+		File: assets/public/svg/clipboard.svg
+		File: assets/public/svg/close-circle-outline.svg
+		File: assets/public/svg/close-circle-sharp.svg
+		File: assets/public/svg/close-circle.svg
+		File: assets/public/svg/close-outline.svg
+		File: assets/public/svg/close-sharp.svg
+		File: assets/public/svg/close.svg
+		File: assets/public/svg/cloud-circle-outline.svg
+		File: assets/public/svg/cloud-circle-sharp.svg
+		File: assets/public/svg/cloud-circle.svg
+		File: assets/public/svg/cloud-done-outline.svg
+		File: assets/public/svg/cloud-done-sharp.svg
+		File: assets/public/svg/cloud-done.svg
+		File: assets/public/svg/cloud-download-outline.svg
+		File: assets/public/svg/cloud-download-sharp.svg
+		File: assets/public/svg/cloud-download.svg
+		File: assets/public/svg/cloud-offline-outline.svg
+		File: assets/public/svg/cloud-offline-sharp.svg
+		File: assets/public/svg/cloud-offline.svg
+		File: assets/public/svg/cloud-outline.svg
+		File: assets/public/svg/cloud-sharp.svg
+		File: assets/public/svg/cloud-upload-outline.svg
+		File: assets/public/svg/cloud-upload-sharp.svg
+		File: assets/public/svg/cloud-upload.svg
+		File: assets/public/svg/cloud.svg
+		File: assets/public/svg/cloudy-night-outline.svg
+		File: assets/public/svg/cloudy-night-sharp.svg
+		File: assets/public/svg/cloudy-night.svg
+		File: assets/public/svg/cloudy-outline.svg
+		File: assets/public/svg/cloudy-sharp.svg
+		File: assets/public/svg/cloudy.svg
+		File: assets/public/svg/code-download-outline.svg
+		File: assets/public/svg/code-download-sharp.svg
+		File: assets/public/svg/code-download.svg
+		File: assets/public/svg/code-outline.svg
+		File: assets/public/svg/code-sharp.svg
+		File: assets/public/svg/code-slash-outline.svg
+		File: assets/public/svg/code-slash-sharp.svg
+		File: assets/public/svg/code-slash.svg
+		File: assets/public/svg/code-working-outline.svg
+		File: assets/public/svg/code-working-sharp.svg
+		File: assets/public/svg/code-working.svg
+		File: assets/public/svg/code.svg
+		File: assets/public/svg/cog-outline.svg
+		File: assets/public/svg/cog-sharp.svg
+		File: assets/public/svg/cog.svg
+		File: assets/public/svg/color-fill-outline.svg
+		File: assets/public/svg/color-fill-sharp.svg
+		File: assets/public/svg/color-fill.svg
+		File: assets/public/svg/color-filter-outline.svg
+		File: assets/public/svg/color-filter-sharp.svg
+		File: assets/public/svg/color-filter.svg
+		File: assets/public/svg/color-palette-outline.svg
+		File: assets/public/svg/color-palette-sharp.svg
+		File: assets/public/svg/color-palette.svg
+		File: assets/public/svg/color-wand-outline.svg
+		File: assets/public/svg/color-wand-sharp.svg
+		File: assets/public/svg/color-wand.svg
+		File: assets/public/svg/compass-outline.svg
+		File: assets/public/svg/compass-sharp.svg
+		File: assets/public/svg/compass.svg
+		File: assets/public/svg/construct-outline.svg
+		File: assets/public/svg/construct-sharp.svg
+		File: assets/public/svg/construct.svg
+		File: assets/public/svg/contract-outline.svg
+		File: assets/public/svg/contract-sharp.svg
+		File: assets/public/svg/contract.svg
+		File: assets/public/svg/contrast-outline.svg
+		File: assets/public/svg/contrast-sharp.svg
+		File: assets/public/svg/contrast.svg
+		File: assets/public/svg/copy-outline.svg
+		File: assets/public/svg/copy-sharp.svg
+		File: assets/public/svg/copy.svg
+		File: assets/public/svg/create-outline.svg
+		File: assets/public/svg/create-sharp.svg
+		File: assets/public/svg/create.svg
+		File: assets/public/svg/crop-outline.svg
+		File: assets/public/svg/crop-sharp.svg
+		File: assets/public/svg/crop.svg
+		File: assets/public/svg/cube-outline.svg
+		File: assets/public/svg/cube-sharp.svg
+		File: assets/public/svg/cube.svg
+		File: assets/public/svg/cut-outline.svg
+		File: assets/public/svg/cut-sharp.svg
+		File: assets/public/svg/cut.svg
+		File: assets/public/svg/desktop-outline.svg
+		File: assets/public/svg/desktop-sharp.svg
+		File: assets/public/svg/desktop.svg
+		File: assets/public/svg/diamond-outline.svg
+		File: assets/public/svg/diamond-sharp.svg
+		File: assets/public/svg/diamond.svg
+		File: assets/public/svg/dice-outline.svg
+		File: assets/public/svg/dice-sharp.svg
+		File: assets/public/svg/dice.svg
+		File: assets/public/svg/disc-outline.svg
+		File: assets/public/svg/disc-sharp.svg
+		File: assets/public/svg/disc.svg
+		File: assets/public/svg/document-attach-outline.svg
+		File: assets/public/svg/document-attach-sharp.svg
+		File: assets/public/svg/document-attach.svg
+		File: assets/public/svg/document-lock-outline.svg
+		File: assets/public/svg/document-lock-sharp.svg
+		File: assets/public/svg/document-lock.svg
+		File: assets/public/svg/document-outline.svg
+		File: assets/public/svg/document-sharp.svg
+		File: assets/public/svg/document-text-outline.svg
+		File: assets/public/svg/document-text-sharp.svg
+		File: assets/public/svg/document-text.svg
+		File: assets/public/svg/document.svg
+		File: assets/public/svg/documents-outline.svg
+		File: assets/public/svg/documents-sharp.svg
+		File: assets/public/svg/documents.svg
+		File: assets/public/svg/download-outline.svg
+		File: assets/public/svg/download-sharp.svg
+		File: assets/public/svg/download.svg
+		File: assets/public/svg/duplicate-outline.svg
+		File: assets/public/svg/duplicate-sharp.svg
+		File: assets/public/svg/duplicate.svg
+		File: assets/public/svg/ear-outline.svg
+		File: assets/public/svg/ear-sharp.svg
+		File: assets/public/svg/ear.svg
+		File: assets/public/svg/earth-outline.svg
+		File: assets/public/svg/earth-sharp.svg
+		File: assets/public/svg/earth.svg
+		File: assets/public/svg/easel-outline.svg
+		File: assets/public/svg/easel-sharp.svg
+		File: assets/public/svg/easel.svg
+		File: assets/public/svg/egg-outline.svg
+		File: assets/public/svg/egg-sharp.svg
+		File: assets/public/svg/egg.svg
+		File: assets/public/svg/ellipse-outline.svg
+		File: assets/public/svg/ellipse-sharp.svg
+		File: assets/public/svg/ellipse.svg
+		File: assets/public/svg/ellipsis-horizontal-circle-outline.svg
+		File: assets/public/svg/ellipsis-horizontal-circle-sharp.svg
+		File: assets/public/svg/ellipsis-horizontal-circle.svg
+		File: assets/public/svg/ellipsis-horizontal-outline.svg
+		File: assets/public/svg/ellipsis-horizontal-sharp.svg
+		File: assets/public/svg/ellipsis-horizontal.svg
+		File: assets/public/svg/ellipsis-vertical-circle-outline.svg
+		File: assets/public/svg/ellipsis-vertical-circle-sharp.svg
+		File: assets/public/svg/ellipsis-vertical-circle.svg
+		File: assets/public/svg/ellipsis-vertical-outline.svg
+		File: assets/public/svg/ellipsis-vertical-sharp.svg
+		File: assets/public/svg/ellipsis-vertical.svg
+		File: assets/public/svg/enter-outline.svg
+		File: assets/public/svg/enter-sharp.svg
+		File: assets/public/svg/enter.svg
+		File: assets/public/svg/exit-outline.svg
+		File: assets/public/svg/exit-sharp.svg
+		File: assets/public/svg/exit.svg
+		File: assets/public/svg/expand-outline.svg
+		File: assets/public/svg/expand-sharp.svg
+		File: assets/public/svg/expand.svg
+		File: assets/public/svg/extension-puzzle-outline.svg
+		File: assets/public/svg/extension-puzzle-sharp.svg
+		File: assets/public/svg/extension-puzzle.svg
+		File: assets/public/svg/eye-off-outline.svg
+		File: assets/public/svg/eye-off-sharp.svg
+		File: assets/public/svg/eye-off.svg
+		File: assets/public/svg/eye-outline.svg
+		File: assets/public/svg/eye-sharp.svg
+		File: assets/public/svg/eye.svg
+		File: assets/public/svg/eyedrop-outline.svg
+		File: assets/public/svg/eyedrop-sharp.svg
+		File: assets/public/svg/eyedrop.svg
+		File: assets/public/svg/fast-food-outline.svg
+		File: assets/public/svg/fast-food-sharp.svg
+		File: assets/public/svg/fast-food.svg
+		File: assets/public/svg/female-outline.svg
+		File: assets/public/svg/female-sharp.svg
+		File: assets/public/svg/female.svg
+		File: assets/public/svg/file-tray-full-outline.svg
+		File: assets/public/svg/file-tray-full-sharp.svg
+		File: assets/public/svg/file-tray-full.svg
+		File: assets/public/svg/file-tray-outline.svg
+		File: assets/public/svg/file-tray-sharp.svg
+		File: assets/public/svg/file-tray-stacked-outline.svg
+		File: assets/public/svg/file-tray-stacked-sharp.svg
+		File: assets/public/svg/file-tray-stacked.svg
+		File: assets/public/svg/file-tray.svg
+		File: assets/public/svg/film-outline.svg
+		File: assets/public/svg/film-sharp.svg
+		File: assets/public/svg/film.svg
+		File: assets/public/svg/filter-circle-outline.svg
+		File: assets/public/svg/filter-circle-sharp.svg
+		File: assets/public/svg/filter-circle.svg
+		File: assets/public/svg/filter-outline.svg
+		File: assets/public/svg/filter-sharp.svg
+		File: assets/public/svg/filter.svg
+		File: assets/public/svg/finger-print-outline.svg
+		File: assets/public/svg/finger-print-sharp.svg
+		File: assets/public/svg/finger-print.svg
+		File: assets/public/svg/fish-outline.svg
+		File: assets/public/svg/fish-sharp.svg
+		File: assets/public/svg/fish.svg
+		File: assets/public/svg/fitness-outline.svg
+		File: assets/public/svg/fitness-sharp.svg
+		File: assets/public/svg/fitness.svg
+		File: assets/public/svg/flag-outline.svg
+		File: assets/public/svg/flag-sharp.svg
+		File: assets/public/svg/flag.svg
+		File: assets/public/svg/flame-outline.svg
+		File: assets/public/svg/flame-sharp.svg
+		File: assets/public/svg/flame.svg
+		File: assets/public/svg/flash-off-outline.svg
+		File: assets/public/svg/flash-off-sharp.svg
+		File: assets/public/svg/flash-off.svg
+		File: assets/public/svg/flash-outline.svg
+		File: assets/public/svg/flash-sharp.svg
+		File: assets/public/svg/flash.svg
+		File: assets/public/svg/flashlight-outline.svg
+		File: assets/public/svg/flashlight-sharp.svg
+		File: assets/public/svg/flashlight.svg
+		File: assets/public/svg/flask-outline.svg
+		File: assets/public/svg/flask-sharp.svg
+		File: assets/public/svg/flask.svg
+		File: assets/public/svg/flower-outline.svg
+		File: assets/public/svg/flower-sharp.svg
+		File: assets/public/svg/flower.svg
+		File: assets/public/svg/folder-open-outline.svg
+		File: assets/public/svg/folder-open-sharp.svg
+		File: assets/public/svg/folder-open.svg
+		File: assets/public/svg/folder-outline.svg
+		File: assets/public/svg/folder-sharp.svg
+		File: assets/public/svg/folder.svg
+		File: assets/public/svg/football-outline.svg
+		File: assets/public/svg/football-sharp.svg
+		File: assets/public/svg/football.svg
+		File: assets/public/svg/footsteps-outline.svg
+		File: assets/public/svg/footsteps-sharp.svg
+		File: assets/public/svg/footsteps.svg
+		File: assets/public/svg/funnel-outline.svg
+		File: assets/public/svg/funnel-sharp.svg
+		File: assets/public/svg/funnel.svg
+		File: assets/public/svg/game-controller-outline.svg
+		File: assets/public/svg/game-controller-sharp.svg
+		File: assets/public/svg/game-controller.svg
+		File: assets/public/svg/gift-outline.svg
+		File: assets/public/svg/gift-sharp.svg
+		File: assets/public/svg/gift.svg
+		File: assets/public/svg/git-branch-outline.svg
+		File: assets/public/svg/git-branch-sharp.svg
+		File: assets/public/svg/git-branch.svg
+		File: assets/public/svg/git-commit-outline.svg
+		File: assets/public/svg/git-commit-sharp.svg
+		File: assets/public/svg/git-commit.svg
+		File: assets/public/svg/git-compare-outline.svg
+		File: assets/public/svg/git-compare-sharp.svg
+		File: assets/public/svg/git-compare.svg
+		File: assets/public/svg/git-merge-outline.svg
+		File: assets/public/svg/git-merge-sharp.svg
+		File: assets/public/svg/git-merge.svg
+		File: assets/public/svg/git-network-outline.svg
+		File: assets/public/svg/git-network-sharp.svg
+		File: assets/public/svg/git-network.svg
+		File: assets/public/svg/git-pull-request-outline.svg
+		File: assets/public/svg/git-pull-request-sharp.svg
+		File: assets/public/svg/git-pull-request.svg
+		File: assets/public/svg/glasses-outline.svg
+		File: assets/public/svg/glasses-sharp.svg
+		File: assets/public/svg/glasses.svg
+		File: assets/public/svg/globe-outline.svg
+		File: assets/public/svg/globe-sharp.svg
+		File: assets/public/svg/globe.svg
+		File: assets/public/svg/golf-outline.svg
+		File: assets/public/svg/golf-sharp.svg
+		File: assets/public/svg/golf.svg
+		File: assets/public/svg/grid-outline.svg
+		File: assets/public/svg/grid-sharp.svg
+		File: assets/public/svg/grid.svg
+		File: assets/public/svg/hammer-outline.svg
+		File: assets/public/svg/hammer-sharp.svg
+		File: assets/public/svg/hammer.svg
+		File: assets/public/svg/hand-left-outline.svg
+		File: assets/public/svg/hand-left-sharp.svg
+		File: assets/public/svg/hand-left.svg
+		File: assets/public/svg/hand-right-outline.svg
+		File: assets/public/svg/hand-right-sharp.svg
+		File: assets/public/svg/hand-right.svg
+		File: assets/public/svg/happy-outline.svg
+		File: assets/public/svg/happy-sharp.svg
+		File: assets/public/svg/happy.svg
+		File: assets/public/svg/hardware-chip-outline.svg
+		File: assets/public/svg/hardware-chip-sharp.svg
+		File: assets/public/svg/hardware-chip.svg
+		File: assets/public/svg/headset-outline.svg
+		File: assets/public/svg/headset-sharp.svg
+		File: assets/public/svg/headset.svg
+		File: assets/public/svg/heart-circle-outline.svg
+		File: assets/public/svg/heart-circle-sharp.svg
+		File: assets/public/svg/heart-circle.svg
+		File: assets/public/svg/heart-dislike-circle-outline.svg
+		File: assets/public/svg/heart-dislike-circle-sharp.svg
+		File: assets/public/svg/heart-dislike-circle.svg
+		File: assets/public/svg/heart-dislike-outline.svg
+		File: assets/public/svg/heart-dislike-sharp.svg
+		File: assets/public/svg/heart-dislike.svg
+		File: assets/public/svg/heart-half-outline.svg
+		File: assets/public/svg/heart-half-sharp.svg
+		File: assets/public/svg/heart-half.svg
+		File: assets/public/svg/heart-outline.svg
+		File: assets/public/svg/heart-sharp.svg
+		File: assets/public/svg/heart.svg
+		File: assets/public/svg/help-buoy-outline.svg
+		File: assets/public/svg/help-buoy-sharp.svg
+		File: assets/public/svg/help-buoy.svg
+		File: assets/public/svg/help-circle-outline.svg
+		File: assets/public/svg/help-circle-sharp.svg
+		File: assets/public/svg/help-circle.svg
+		File: assets/public/svg/help-outline.svg
+		File: assets/public/svg/help-sharp.svg
+		File: assets/public/svg/help.svg
+		File: assets/public/svg/home-outline.svg
+		File: assets/public/svg/home-sharp.svg
+		File: assets/public/svg/home.svg
+		File: assets/public/svg/hourglass-outline.svg
+		File: assets/public/svg/hourglass-sharp.svg
+		File: assets/public/svg/hourglass.svg
+		File: assets/public/svg/ice-cream-outline.svg
+		File: assets/public/svg/ice-cream-sharp.svg
+		File: assets/public/svg/ice-cream.svg
+		File: assets/public/svg/id-card-outline.svg
+		File: assets/public/svg/id-card-sharp.svg
+		File: assets/public/svg/id-card.svg
+		File: assets/public/svg/image-outline.svg
+		File: assets/public/svg/image-sharp.svg
+		File: assets/public/svg/image.svg
+		File: assets/public/svg/images-outline.svg
+		File: assets/public/svg/images-sharp.svg
+		File: assets/public/svg/images.svg
+		File: assets/public/svg/infinite-outline.svg
+		File: assets/public/svg/infinite-sharp.svg
+		File: assets/public/svg/infinite.svg
+		File: assets/public/svg/information-circle-outline.svg
+		File: assets/public/svg/information-circle-sharp.svg
+		File: assets/public/svg/information-circle.svg
+		File: assets/public/svg/information-outline.svg
+		File: assets/public/svg/information-sharp.svg
+		File: assets/public/svg/information.svg
+		File: assets/public/svg/invert-mode-outline.svg
+		File: assets/public/svg/invert-mode-sharp.svg
+		File: assets/public/svg/invert-mode.svg
+		File: assets/public/svg/journal-outline.svg
+		File: assets/public/svg/journal-sharp.svg
+		File: assets/public/svg/journal.svg
+		File: assets/public/svg/key-outline.svg
+		File: assets/public/svg/key-sharp.svg
+		File: assets/public/svg/key.svg
+		File: assets/public/svg/keypad-outline.svg
+		File: assets/public/svg/keypad-sharp.svg
+		File: assets/public/svg/keypad.svg
+		File: assets/public/svg/language-outline.svg
+		File: assets/public/svg/language-sharp.svg
+		File: assets/public/svg/language.svg
+		File: assets/public/svg/laptop-outline.svg
+		File: assets/public/svg/laptop-sharp.svg
+		File: assets/public/svg/laptop.svg
+		File: assets/public/svg/layers-outline.svg
+		File: assets/public/svg/layers-sharp.svg
+		File: assets/public/svg/layers.svg
+		File: assets/public/svg/leaf-outline.svg
+		File: assets/public/svg/leaf-sharp.svg
+		File: assets/public/svg/leaf.svg
+		File: assets/public/svg/library-outline.svg
+		File: assets/public/svg/library-sharp.svg
+		File: assets/public/svg/library.svg
+		File: assets/public/svg/link-outline.svg
+		File: assets/public/svg/link-sharp.svg
+		File: assets/public/svg/link.svg
+		File: assets/public/svg/list-circle-outline.svg
+		File: assets/public/svg/list-circle-sharp.svg
+		File: assets/public/svg/list-circle.svg
+		File: assets/public/svg/list-outline.svg
+		File: assets/public/svg/list-sharp.svg
+		File: assets/public/svg/list.svg
+		File: assets/public/svg/locate-outline.svg
+		File: assets/public/svg/locate-sharp.svg
+		File: assets/public/svg/locate.svg
+		File: assets/public/svg/location-outline.svg
+		File: assets/public/svg/location-sharp.svg
+		File: assets/public/svg/location.svg
+		File: assets/public/svg/lock-closed-outline.svg
+		File: assets/public/svg/lock-closed-sharp.svg
+		File: assets/public/svg/lock-closed.svg
+		File: assets/public/svg/lock-open-outline.svg
+		File: assets/public/svg/lock-open-sharp.svg
+		File: assets/public/svg/lock-open.svg
+		File: assets/public/svg/log-in-outline.svg
+		File: assets/public/svg/log-in-sharp.svg
+		File: assets/public/svg/log-in.svg
+		File: assets/public/svg/log-out-outline.svg
+		File: assets/public/svg/log-out-sharp.svg
+		File: assets/public/svg/log-out.svg
+		File: assets/public/svg/logo-alipay.svg
+		File: assets/public/svg/logo-amazon.svg
+		File: assets/public/svg/logo-amplify.svg
+		File: assets/public/svg/logo-android.svg
+		File: assets/public/svg/logo-angular.svg
+		File: assets/public/svg/logo-appflow.svg
+		File: assets/public/svg/logo-apple-appstore.svg
+		File: assets/public/svg/logo-apple-ar.svg
+		File: assets/public/svg/logo-apple.svg
+		File: assets/public/svg/logo-behance.svg
+		File: assets/public/svg/logo-bitbucket.svg
+		File: assets/public/svg/logo-bitcoin.svg
+		File: assets/public/svg/logo-buffer.svg
+		File: assets/public/svg/logo-capacitor.svg
+		File: assets/public/svg/logo-chrome.svg
+		File: assets/public/svg/logo-closed-captioning.svg
+		File: assets/public/svg/logo-codepen.svg
+		File: assets/public/svg/logo-css3.svg
+		File: assets/public/svg/logo-designernews.svg
+		File: assets/public/svg/logo-deviantart.svg
+		File: assets/public/svg/logo-discord.svg
+		File: assets/public/svg/logo-docker.svg
+		File: assets/public/svg/logo-dribbble.svg
+		File: assets/public/svg/logo-dropbox.svg
+		File: assets/public/svg/logo-edge.svg
+		File: assets/public/svg/logo-electron.svg
+		File: assets/public/svg/logo-euro.svg
+		File: assets/public/svg/logo-facebook.svg
+		File: assets/public/svg/logo-figma.svg
+		File: assets/public/svg/logo-firebase.svg
+		File: assets/public/svg/logo-firefox.svg
+		File: assets/public/svg/logo-flickr.svg
+		File: assets/public/svg/logo-foursquare.svg
+		File: assets/public/svg/logo-github.svg
+		File: assets/public/svg/logo-gitlab.svg
+		File: assets/public/svg/logo-google-playstore.svg
+		File: assets/public/svg/logo-google.svg
+		File: assets/public/svg/logo-hackernews.svg
+		File: assets/public/svg/logo-html5.svg
+		File: assets/public/svg/logo-instagram.svg
+		File: assets/public/svg/logo-ionic.svg
+		File: assets/public/svg/logo-ionitron.svg
+		File: assets/public/svg/logo-javascript.svg
+		File: assets/public/svg/logo-laravel.svg
+		File: assets/public/svg/logo-linkedin.svg
+		File: assets/public/svg/logo-markdown.svg
+		File: assets/public/svg/logo-mastodon.svg
+		File: assets/public/svg/logo-medium.svg
+		File: assets/public/svg/logo-microsoft.svg
+		File: assets/public/svg/logo-no-smoking.svg
+		File: assets/public/svg/logo-nodejs.svg
+		File: assets/public/svg/logo-npm.svg
+		File: assets/public/svg/logo-octocat.svg
+		File: assets/public/svg/logo-paypal.svg
+		File: assets/public/svg/logo-pinterest.svg
+		File: assets/public/svg/logo-playstation.svg
+		File: assets/public/svg/logo-pwa.svg
+		File: assets/public/svg/logo-python.svg
+		File: assets/public/svg/logo-react.svg
+		File: assets/public/svg/logo-reddit.svg
+		File: assets/public/svg/logo-rss.svg
+		File: assets/public/svg/logo-sass.svg
+		File: assets/public/svg/logo-skype.svg
+		File: assets/public/svg/logo-slack.svg
+		File: assets/public/svg/logo-snapchat.svg
+		File: assets/public/svg/logo-soundcloud.svg
+		File: assets/public/svg/logo-stackoverflow.svg
+		File: assets/public/svg/logo-steam.svg
+		File: assets/public/svg/logo-stencil.svg
+		File: assets/public/svg/logo-tableau.svg
+		File: assets/public/svg/logo-threads.svg
+		File: assets/public/svg/logo-tiktok.svg
+		File: assets/public/svg/logo-trapeze.svg
+		File: assets/public/svg/logo-tumblr.svg
+		File: assets/public/svg/logo-tux.svg
+		File: assets/public/svg/logo-twitch.svg
+		File: assets/public/svg/logo-twitter.svg
+		File: assets/public/svg/logo-usd.svg
+		File: assets/public/svg/logo-venmo.svg
+		File: assets/public/svg/logo-vercel.svg
+		File: assets/public/svg/logo-vimeo.svg
+		File: assets/public/svg/logo-vk.svg
+		File: assets/public/svg/logo-vue.svg
+		File: assets/public/svg/logo-web-component.svg
+		File: assets/public/svg/logo-wechat.svg
+		File: assets/public/svg/logo-whatsapp.svg
+		File: assets/public/svg/logo-windows.svg
+		File: assets/public/svg/logo-wordpress.svg
+		File: assets/public/svg/logo-x.svg
+		File: assets/public/svg/logo-xbox.svg
+		File: assets/public/svg/logo-xing.svg
+		File: assets/public/svg/logo-yahoo.svg
+		File: assets/public/svg/logo-yen.svg
+		File: assets/public/svg/logo-youtube.svg
+		File: assets/public/svg/magnet-outline.svg
+		File: assets/public/svg/magnet-sharp.svg
+		File: assets/public/svg/magnet.svg
+		File: assets/public/svg/mail-open-outline.svg
+		File: assets/public/svg/mail-open-sharp.svg
+		File: assets/public/svg/mail-open.svg
+		File: assets/public/svg/mail-outline.svg
+		File: assets/public/svg/mail-sharp.svg
+		File: assets/public/svg/mail-unread-outline.svg
+		File: assets/public/svg/mail-unread-sharp.svg
+		File: assets/public/svg/mail-unread.svg
+		File: assets/public/svg/mail.svg
+		File: assets/public/svg/male-female-outline.svg
+		File: assets/public/svg/male-female-sharp.svg
+		File: assets/public/svg/male-female.svg
+		File: assets/public/svg/male-outline.svg
+		File: assets/public/svg/male-sharp.svg
+		File: assets/public/svg/male.svg
+		File: assets/public/svg/man-outline.svg
+		File: assets/public/svg/man-sharp.svg
+		File: assets/public/svg/man.svg
+		File: assets/public/svg/map-outline.svg
+		File: assets/public/svg/map-sharp.svg
+		File: assets/public/svg/map.svg
+		File: assets/public/svg/medal-outline.svg
+		File: assets/public/svg/medal-sharp.svg
+		File: assets/public/svg/medal.svg
+		File: assets/public/svg/medical-outline.svg
+		File: assets/public/svg/medical-sharp.svg
+		File: assets/public/svg/medical.svg
+		File: assets/public/svg/medkit-outline.svg
+		File: assets/public/svg/medkit-sharp.svg
+		File: assets/public/svg/medkit.svg
+		File: assets/public/svg/megaphone-outline.svg
+		File: assets/public/svg/megaphone-sharp.svg
+		File: assets/public/svg/megaphone.svg
+		File: assets/public/svg/menu-outline.svg
+		File: assets/public/svg/menu-sharp.svg
+		File: assets/public/svg/menu.svg
+		File: assets/public/svg/mic-circle-outline.svg
+		File: assets/public/svg/mic-circle-sharp.svg
+		File: assets/public/svg/mic-circle.svg
+		File: assets/public/svg/mic-off-circle-outline.svg
+		File: assets/public/svg/mic-off-circle-sharp.svg
+		File: assets/public/svg/mic-off-circle.svg
+		File: assets/public/svg/mic-off-outline.svg
+		File: assets/public/svg/mic-off-sharp.svg
+		File: assets/public/svg/mic-off.svg
+		File: assets/public/svg/mic-outline.svg
+		File: assets/public/svg/mic-sharp.svg
+		File: assets/public/svg/mic.svg
+		File: assets/public/svg/moon-outline.svg
+		File: assets/public/svg/moon-sharp.svg
+		File: assets/public/svg/moon.svg
+		File: assets/public/svg/move-outline.svg
+		File: assets/public/svg/move-sharp.svg
+		File: assets/public/svg/move.svg
+		File: assets/public/svg/musical-note-outline.svg
+		File: assets/public/svg/musical-note-sharp.svg
+		File: assets/public/svg/musical-note.svg
+		File: assets/public/svg/musical-notes-outline.svg
+		File: assets/public/svg/musical-notes-sharp.svg
+		File: assets/public/svg/musical-notes.svg
+		File: assets/public/svg/navigate-circle-outline.svg
+		File: assets/public/svg/navigate-circle-sharp.svg
+		File: assets/public/svg/navigate-circle.svg
+		File: assets/public/svg/navigate-outline.svg
+		File: assets/public/svg/navigate-sharp.svg
+		File: assets/public/svg/navigate.svg
+		File: assets/public/svg/newspaper-outline.svg
+		File: assets/public/svg/newspaper-sharp.svg
+		File: assets/public/svg/newspaper.svg
+		File: assets/public/svg/notifications-circle-outline.svg
+		File: assets/public/svg/notifications-circle-sharp.svg
+		File: assets/public/svg/notifications-circle.svg
+		File: assets/public/svg/notifications-off-circle-outline.svg
+		File: assets/public/svg/notifications-off-circle-sharp.svg
+		File: assets/public/svg/notifications-off-circle.svg
+		File: assets/public/svg/notifications-off-outline.svg
+		File: assets/public/svg/notifications-off-sharp.svg
+		File: assets/public/svg/notifications-off.svg
+		File: assets/public/svg/notifications-outline.svg
+		File: assets/public/svg/notifications-sharp.svg
+		File: assets/public/svg/notifications.svg
+		File: assets/public/svg/nuclear-outline.svg
+		File: assets/public/svg/nuclear-sharp.svg
+		File: assets/public/svg/nuclear.svg
+		File: assets/public/svg/nutrition-outline.svg
+		File: assets/public/svg/nutrition-sharp.svg
+		File: assets/public/svg/nutrition.svg
+		File: assets/public/svg/open-outline.svg
+		File: assets/public/svg/open-sharp.svg
+		File: assets/public/svg/open.svg
+		File: assets/public/svg/options-outline.svg
+		File: assets/public/svg/options-sharp.svg
+		File: assets/public/svg/options.svg
+		File: assets/public/svg/paper-plane-outline.svg
+		File: assets/public/svg/paper-plane-sharp.svg
+		File: assets/public/svg/paper-plane.svg
+		File: assets/public/svg/partly-sunny-outline.svg
+		File: assets/public/svg/partly-sunny-sharp.svg
+		File: assets/public/svg/partly-sunny.svg
+		File: assets/public/svg/pause-circle-outline.svg
+		File: assets/public/svg/pause-circle-sharp.svg
+		File: assets/public/svg/pause-circle.svg
+		File: assets/public/svg/pause-outline.svg
+		File: assets/public/svg/pause-sharp.svg
+		File: assets/public/svg/pause.svg
+		File: assets/public/svg/paw-outline.svg
+		File: assets/public/svg/paw-sharp.svg
+		File: assets/public/svg/paw.svg
+		File: assets/public/svg/pencil-outline.svg
+		File: assets/public/svg/pencil-sharp.svg
+		File: assets/public/svg/pencil.svg
+		File: assets/public/svg/people-circle-outline.svg
+		File: assets/public/svg/people-circle-sharp.svg
+		File: assets/public/svg/people-circle.svg
+		File: assets/public/svg/people-outline.svg
+		File: assets/public/svg/people-sharp.svg
+		File: assets/public/svg/people.svg
+		File: assets/public/svg/person-add-outline.svg
+		File: assets/public/svg/person-add-sharp.svg
+		File: assets/public/svg/person-add.svg
+		File: assets/public/svg/person-circle-outline.svg
+		File: assets/public/svg/person-circle-sharp.svg
+		File: assets/public/svg/person-circle.svg
+		File: assets/public/svg/person-outline.svg
+		File: assets/public/svg/person-remove-outline.svg
+		File: assets/public/svg/person-remove-sharp.svg
+		File: assets/public/svg/person-remove.svg
+		File: assets/public/svg/person-sharp.svg
+		File: assets/public/svg/person.svg
+		File: assets/public/svg/phone-landscape-outline.svg
+		File: assets/public/svg/phone-landscape-sharp.svg
+		File: assets/public/svg/phone-landscape.svg
+		File: assets/public/svg/phone-portrait-outline.svg
+		File: assets/public/svg/phone-portrait-sharp.svg
+		File: assets/public/svg/phone-portrait.svg
+		File: assets/public/svg/pie-chart-outline.svg
+		File: assets/public/svg/pie-chart-sharp.svg
+		File: assets/public/svg/pie-chart.svg
+		File: assets/public/svg/pin-outline.svg
+		File: assets/public/svg/pin-sharp.svg
+		File: assets/public/svg/pin.svg
+		File: assets/public/svg/pint-outline.svg
+		File: assets/public/svg/pint-sharp.svg
+		File: assets/public/svg/pint.svg
+		File: assets/public/svg/pizza-outline.svg
+		File: assets/public/svg/pizza-sharp.svg
+		File: assets/public/svg/pizza.svg
+		File: assets/public/svg/planet-outline.svg
+		File: assets/public/svg/planet-sharp.svg
+		File: assets/public/svg/planet.svg
+		File: assets/public/svg/play-back-circle-outline.svg
+		File: assets/public/svg/play-back-circle-sharp.svg
+		File: assets/public/svg/play-back-circle.svg
+		File: assets/public/svg/play-back-outline.svg
+		File: assets/public/svg/play-back-sharp.svg
+		File: assets/public/svg/play-back.svg
+		File: assets/public/svg/play-circle-outline.svg
+		File: assets/public/svg/play-circle-sharp.svg
+		File: assets/public/svg/play-circle.svg
+		File: assets/public/svg/play-forward-circle-outline.svg
+		File: assets/public/svg/play-forward-circle-sharp.svg
+		File: assets/public/svg/play-forward-circle.svg
+		File: assets/public/svg/play-forward-outline.svg
+		File: assets/public/svg/play-forward-sharp.svg
+		File: assets/public/svg/play-forward.svg
+		File: assets/public/svg/play-outline.svg
+		File: assets/public/svg/play-sharp.svg
+		File: assets/public/svg/play-skip-back-circle-outline.svg
+		File: assets/public/svg/play-skip-back-circle-sharp.svg
+		File: assets/public/svg/play-skip-back-circle.svg
+		File: assets/public/svg/play-skip-back-outline.svg
+		File: assets/public/svg/play-skip-back-sharp.svg
+		File: assets/public/svg/play-skip-back.svg
+		File: assets/public/svg/play-skip-forward-circle-outline.svg
+		File: assets/public/svg/play-skip-forward-circle-sharp.svg
+		File: assets/public/svg/play-skip-forward-circle.svg
+		File: assets/public/svg/play-skip-forward-outline.svg
+		File: assets/public/svg/play-skip-forward-sharp.svg
+		File: assets/public/svg/play-skip-forward.svg
+		File: assets/public/svg/play.svg
+		File: assets/public/svg/podium-outline.svg
+		File: assets/public/svg/podium-sharp.svg
+		File: assets/public/svg/podium.svg
+		File: assets/public/svg/power-outline.svg
+		File: assets/public/svg/power-sharp.svg
+		File: assets/public/svg/power.svg
+		File: assets/public/svg/pricetag-outline.svg
+		File: assets/public/svg/pricetag-sharp.svg
+		File: assets/public/svg/pricetag.svg
+		File: assets/public/svg/pricetags-outline.svg
+		File: assets/public/svg/pricetags-sharp.svg
+		File: assets/public/svg/pricetags.svg
+		File: assets/public/svg/print-outline.svg
+		File: assets/public/svg/print-sharp.svg
+		File: assets/public/svg/print.svg
+		File: assets/public/svg/prism-outline.svg
+		File: assets/public/svg/prism-sharp.svg
+		File: assets/public/svg/prism.svg
+		File: assets/public/svg/pulse-outline.svg
+		File: assets/public/svg/pulse-sharp.svg
+		File: assets/public/svg/pulse.svg
+		File: assets/public/svg/push-outline.svg
+		File: assets/public/svg/push-sharp.svg
+		File: assets/public/svg/push.svg
+		File: assets/public/svg/qr-code-outline.svg
+		File: assets/public/svg/qr-code-sharp.svg
+		File: assets/public/svg/qr-code.svg
+		File: assets/public/svg/radio-button-off-outline.svg
+		File: assets/public/svg/radio-button-off-sharp.svg
+		File: assets/public/svg/radio-button-off.svg
+		File: assets/public/svg/radio-button-on-outline.svg
+		File: assets/public/svg/radio-button-on-sharp.svg
+		File: assets/public/svg/radio-button-on.svg
+		File: assets/public/svg/radio-outline.svg
+		File: assets/public/svg/radio-sharp.svg
+		File: assets/public/svg/radio.svg
+		File: assets/public/svg/rainy-outline.svg
+		File: assets/public/svg/rainy-sharp.svg
+		File: assets/public/svg/rainy.svg
+		File: assets/public/svg/reader-outline.svg
+		File: assets/public/svg/reader-sharp.svg
+		File: assets/public/svg/reader.svg
+		File: assets/public/svg/receipt-outline.svg
+		File: assets/public/svg/receipt-sharp.svg
+		File: assets/public/svg/receipt.svg
+		File: assets/public/svg/recording-outline.svg
+		File: assets/public/svg/recording-sharp.svg
+		File: assets/public/svg/recording.svg
+		File: assets/public/svg/refresh-circle-outline.svg
+		File: assets/public/svg/refresh-circle-sharp.svg
+		File: assets/public/svg/refresh-circle.svg
+		File: assets/public/svg/refresh-outline.svg
+		File: assets/public/svg/refresh-sharp.svg
+		File: assets/public/svg/refresh.svg
+		File: assets/public/svg/reload-circle-outline.svg
+		File: assets/public/svg/reload-circle-sharp.svg
+		File: assets/public/svg/reload-circle.svg
+		File: assets/public/svg/reload-outline.svg
+		File: assets/public/svg/reload-sharp.svg
+		File: assets/public/svg/reload.svg
+		File: assets/public/svg/remove-circle-outline.svg
+		File: assets/public/svg/remove-circle-sharp.svg
+		File: assets/public/svg/remove-circle.svg
+		File: assets/public/svg/remove-outline.svg
+		File: assets/public/svg/remove-sharp.svg
+		File: assets/public/svg/remove.svg
+		File: assets/public/svg/reorder-four-outline.svg
+		File: assets/public/svg/reorder-four-sharp.svg
+		File: assets/public/svg/reorder-four.svg
+		File: assets/public/svg/reorder-three-outline.svg
+		File: assets/public/svg/reorder-three-sharp.svg
+		File: assets/public/svg/reorder-three.svg
+		File: assets/public/svg/reorder-two-outline.svg
+		File: assets/public/svg/reorder-two-sharp.svg
+		File: assets/public/svg/reorder-two.svg
+		File: assets/public/svg/repeat-outline.svg
+		File: assets/public/svg/repeat-sharp.svg
+		File: assets/public/svg/repeat.svg
+		File: assets/public/svg/resize-outline.svg
+		File: assets/public/svg/resize-sharp.svg
+		File: assets/public/svg/resize.svg
+		File: assets/public/svg/restaurant-outline.svg
+		File: assets/public/svg/restaurant-sharp.svg
+		File: assets/public/svg/restaurant.svg
+		File: assets/public/svg/return-down-back-outline.svg
+		File: assets/public/svg/return-down-back-sharp.svg
+		File: assets/public/svg/return-down-back.svg
+		File: assets/public/svg/return-down-forward-outline.svg
+		File: assets/public/svg/return-down-forward-sharp.svg
+		File: assets/public/svg/return-down-forward.svg
+		File: assets/public/svg/return-up-back-outline.svg
+		File: assets/public/svg/return-up-back-sharp.svg
+		File: assets/public/svg/return-up-back.svg
+		File: assets/public/svg/return-up-forward-outline.svg
+		File: assets/public/svg/return-up-forward-sharp.svg
+		File: assets/public/svg/return-up-forward.svg
+		File: assets/public/svg/ribbon-outline.svg
+		File: assets/public/svg/ribbon-sharp.svg
+		File: assets/public/svg/ribbon.svg
+		File: assets/public/svg/rocket-outline.svg
+		File: assets/public/svg/rocket-sharp.svg
+		File: assets/public/svg/rocket.svg
+		File: assets/public/svg/rose-outline.svg
+		File: assets/public/svg/rose-sharp.svg
+		File: assets/public/svg/rose.svg
+		File: assets/public/svg/sad-outline.svg
+		File: assets/public/svg/sad-sharp.svg
+		File: assets/public/svg/sad.svg
+		File: assets/public/svg/save-outline.svg
+		File: assets/public/svg/save-sharp.svg
+		File: assets/public/svg/save.svg
+		File: assets/public/svg/scale-outline.svg
+		File: assets/public/svg/scale-sharp.svg
+		File: assets/public/svg/scale.svg
+		File: assets/public/svg/scan-circle-outline.svg
+		File: assets/public/svg/scan-circle-sharp.svg
+		File: assets/public/svg/scan-circle.svg
+		File: assets/public/svg/scan-outline.svg
+		File: assets/public/svg/scan-sharp.svg
+		File: assets/public/svg/scan.svg
+		File: assets/public/svg/school-outline.svg
+		File: assets/public/svg/school-sharp.svg
+		File: assets/public/svg/school.svg
+		File: assets/public/svg/search-circle-outline.svg
+		File: assets/public/svg/search-circle-sharp.svg
+		File: assets/public/svg/search-circle.svg
+		File: assets/public/svg/search-outline.svg
+		File: assets/public/svg/search-sharp.svg
+		File: assets/public/svg/search.svg
+		File: assets/public/svg/send-outline.svg
+		File: assets/public/svg/send-sharp.svg
+		File: assets/public/svg/send.svg
+		File: assets/public/svg/server-outline.svg
+		File: assets/public/svg/server-sharp.svg
+		File: assets/public/svg/server.svg
+		File: assets/public/svg/settings-outline.svg
+		File: assets/public/svg/settings-sharp.svg
+		File: assets/public/svg/settings.svg
+		File: assets/public/svg/shapes-outline.svg
+		File: assets/public/svg/shapes-sharp.svg
+		File: assets/public/svg/shapes.svg
+		File: assets/public/svg/share-outline.svg
+		File: assets/public/svg/share-sharp.svg
+		File: assets/public/svg/share-social-outline.svg
+		File: assets/public/svg/share-social-sharp.svg
+		File: assets/public/svg/share-social.svg
+		File: assets/public/svg/share.svg
+		File: assets/public/svg/shield-checkmark-outline.svg
+		File: assets/public/svg/shield-checkmark-sharp.svg
+		File: assets/public/svg/shield-checkmark.svg
+		File: assets/public/svg/shield-half-outline.svg
+		File: assets/public/svg/shield-half-sharp.svg
+		File: assets/public/svg/shield-half.svg
+		File: assets/public/svg/shield-outline.svg
+		File: assets/public/svg/shield-sharp.svg
+		File: assets/public/svg/shield.svg
+		File: assets/public/svg/shirt-outline.svg
+		File: assets/public/svg/shirt-sharp.svg
+		File: assets/public/svg/shirt.svg
+		File: assets/public/svg/shuffle-outline.svg
+		File: assets/public/svg/shuffle-sharp.svg
+		File: assets/public/svg/shuffle.svg
+		File: assets/public/svg/skull-outline.svg
+		File: assets/public/svg/skull-sharp.svg
+		File: assets/public/svg/skull.svg
+		File: assets/public/svg/snow-outline.svg
+		File: assets/public/svg/snow-sharp.svg
+		File: assets/public/svg/snow.svg
+		File: assets/public/svg/sparkles-outline.svg
+		File: assets/public/svg/sparkles-sharp.svg
+		File: assets/public/svg/sparkles.svg
+		File: assets/public/svg/speedometer-outline.svg
+		File: assets/public/svg/speedometer-sharp.svg
+		File: assets/public/svg/speedometer.svg
+		File: assets/public/svg/square-outline.svg
+		File: assets/public/svg/square-sharp.svg
+		File: assets/public/svg/square.svg
+		File: assets/public/svg/star-half-outline.svg
+		File: assets/public/svg/star-half-sharp.svg
+		File: assets/public/svg/star-half.svg
+		File: assets/public/svg/star-outline.svg
+		File: assets/public/svg/star-sharp.svg
+		File: assets/public/svg/star.svg
+		File: assets/public/svg/stats-chart-outline.svg
+		File: assets/public/svg/stats-chart-sharp.svg
+		File: assets/public/svg/stats-chart.svg
+		File: assets/public/svg/stop-circle-outline.svg
+		File: assets/public/svg/stop-circle-sharp.svg
+		File: assets/public/svg/stop-circle.svg
+		File: assets/public/svg/stop-outline.svg
+		File: assets/public/svg/stop-sharp.svg
+		File: assets/public/svg/stop.svg
+		File: assets/public/svg/stopwatch-outline.svg
+		File: assets/public/svg/stopwatch-sharp.svg
+		File: assets/public/svg/stopwatch.svg
+		File: assets/public/svg/storefront-outline.svg
+		File: assets/public/svg/storefront-sharp.svg
+		File: assets/public/svg/storefront.svg
+		File: assets/public/svg/subway-outline.svg
+		File: assets/public/svg/subway-sharp.svg
+		File: assets/public/svg/subway.svg
+		File: assets/public/svg/sunny-outline.svg
+		File: assets/public/svg/sunny-sharp.svg
+		File: assets/public/svg/sunny.svg
+		File: assets/public/svg/swap-horizontal-outline.svg
+		File: assets/public/svg/swap-horizontal-sharp.svg
+		File: assets/public/svg/swap-horizontal.svg
+		File: assets/public/svg/swap-vertical-outline.svg
+		File: assets/public/svg/swap-vertical-sharp.svg
+		File: assets/public/svg/swap-vertical.svg
+		File: assets/public/svg/sync-circle-outline.svg
+		File: assets/public/svg/sync-circle-sharp.svg
+		File: assets/public/svg/sync-circle.svg
+		File: assets/public/svg/sync-outline.svg
+		File: assets/public/svg/sync-sharp.svg
+		File: assets/public/svg/sync.svg
+		File: assets/public/svg/tablet-landscape-outline.svg
+		File: assets/public/svg/tablet-landscape-sharp.svg
+		File: assets/public/svg/tablet-landscape.svg
+		File: assets/public/svg/tablet-portrait-outline.svg
+		File: assets/public/svg/tablet-portrait-sharp.svg
+		File: assets/public/svg/tablet-portrait.svg
+		File: assets/public/svg/telescope-outline.svg
+		File: assets/public/svg/telescope-sharp.svg
+		File: assets/public/svg/telescope.svg
+		File: assets/public/svg/tennisball-outline.svg
+		File: assets/public/svg/tennisball-sharp.svg
+		File: assets/public/svg/tennisball.svg
+		File: assets/public/svg/terminal-outline.svg
+		File: assets/public/svg/terminal-sharp.svg
+		File: assets/public/svg/terminal.svg
+		File: assets/public/svg/text-outline.svg
+		File: assets/public/svg/text-sharp.svg
+		File: assets/public/svg/text.svg
+		File: assets/public/svg/thermometer-outline.svg
+		File: assets/public/svg/thermometer-sharp.svg
+		File: assets/public/svg/thermometer.svg
+		File: assets/public/svg/thumbs-down-outline.svg
+		File: assets/public/svg/thumbs-down-sharp.svg
+		File: assets/public/svg/thumbs-down.svg
+		File: assets/public/svg/thumbs-up-outline.svg
+		File: assets/public/svg/thumbs-up-sharp.svg
+		File: assets/public/svg/thumbs-up.svg
+		File: assets/public/svg/thunderstorm-outline.svg
+		File: assets/public/svg/thunderstorm-sharp.svg
+		File: assets/public/svg/thunderstorm.svg
+		File: assets/public/svg/ticket-outline.svg
+		File: assets/public/svg/ticket-sharp.svg
+		File: assets/public/svg/ticket.svg
+		File: assets/public/svg/time-outline.svg
+		File: assets/public/svg/time-sharp.svg
+		File: assets/public/svg/time.svg
+		File: assets/public/svg/timer-outline.svg
+		File: assets/public/svg/timer-sharp.svg
+		File: assets/public/svg/timer.svg
+		File: assets/public/svg/today-outline.svg
+		File: assets/public/svg/today-sharp.svg
+		File: assets/public/svg/today.svg
+		File: assets/public/svg/toggle-outline.svg
+		File: assets/public/svg/toggle-sharp.svg
+		File: assets/public/svg/toggle.svg
+		File: assets/public/svg/trail-sign-outline.svg
+		File: assets/public/svg/trail-sign-sharp.svg
+		File: assets/public/svg/trail-sign.svg
+		File: assets/public/svg/train-outline.svg
+		File: assets/public/svg/train-sharp.svg
+		File: assets/public/svg/train.svg
+		File: assets/public/svg/transgender-outline.svg
+		File: assets/public/svg/transgender-sharp.svg
+		File: assets/public/svg/transgender.svg
+		File: assets/public/svg/trash-bin-outline.svg
+		File: assets/public/svg/trash-bin-sharp.svg
+		File: assets/public/svg/trash-bin.svg
+		File: assets/public/svg/trash-outline.svg
+		File: assets/public/svg/trash-sharp.svg
+		File: assets/public/svg/trash.svg
+		File: assets/public/svg/trending-down-outline.svg
+		File: assets/public/svg/trending-down-sharp.svg
+		File: assets/public/svg/trending-down.svg
+		File: assets/public/svg/trending-up-outline.svg
+		File: assets/public/svg/trending-up-sharp.svg
+		File: assets/public/svg/trending-up.svg
+		File: assets/public/svg/triangle-outline.svg
+		File: assets/public/svg/triangle-sharp.svg
+		File: assets/public/svg/triangle.svg
+		File: assets/public/svg/trophy-outline.svg
+		File: assets/public/svg/trophy-sharp.svg
+		File: assets/public/svg/trophy.svg
+		File: assets/public/svg/tv-outline.svg
+		File: assets/public/svg/tv-sharp.svg
+		File: assets/public/svg/tv.svg
+		File: assets/public/svg/umbrella-outline.svg
+		File: assets/public/svg/umbrella-sharp.svg
+		File: assets/public/svg/umbrella.svg
+		File: assets/public/svg/unlink-outline.svg
+		File: assets/public/svg/unlink-sharp.svg
+		File: assets/public/svg/unlink.svg
+		File: assets/public/svg/videocam-off-outline.svg
+		File: assets/public/svg/videocam-off-sharp.svg
+		File: assets/public/svg/videocam-off.svg
+		File: assets/public/svg/videocam-outline.svg
+		File: assets/public/svg/videocam-sharp.svg
+		File: assets/public/svg/videocam.svg
+		File: assets/public/svg/volume-high-outline.svg
+		File: assets/public/svg/volume-high-sharp.svg
+		File: assets/public/svg/volume-high.svg
+		File: assets/public/svg/volume-low-outline.svg
+		File: assets/public/svg/volume-low-sharp.svg
+		File: assets/public/svg/volume-low.svg
+		File: assets/public/svg/volume-medium-outline.svg
+		File: assets/public/svg/volume-medium-sharp.svg
+		File: assets/public/svg/volume-medium.svg
+		File: assets/public/svg/volume-mute-outline.svg
+		File: assets/public/svg/volume-mute-sharp.svg
+		File: assets/public/svg/volume-mute.svg
+		File: assets/public/svg/volume-off-outline.svg
+		File: assets/public/svg/volume-off-sharp.svg
+		File: assets/public/svg/volume-off.svg
+		File: assets/public/svg/walk-outline.svg
+		File: assets/public/svg/walk-sharp.svg
+		File: assets/public/svg/walk.svg
+		File: assets/public/svg/wallet-outline.svg
+		File: assets/public/svg/wallet-sharp.svg
+		File: assets/public/svg/wallet.svg
+		File: assets/public/svg/warning-outline.svg
+		File: assets/public/svg/warning-sharp.svg
+		File: assets/public/svg/warning.svg
+		File: assets/public/svg/watch-outline.svg
+		File: assets/public/svg/watch-sharp.svg
+		File: assets/public/svg/watch.svg
+		File: assets/public/svg/water-outline.svg
+		File: assets/public/svg/water-sharp.svg
+		File: assets/public/svg/water.svg
+		File: assets/public/svg/wifi-outline.svg
+		File: assets/public/svg/wifi-sharp.svg
+		File: assets/public/svg/wifi.svg
+		File: assets/public/svg/wine-outline.svg
+		File: assets/public/svg/wine-sharp.svg
+		File: assets/public/svg/wine.svg
+		File: assets/public/svg/woman-outline.svg
+		File: assets/public/svg/woman-sharp.svg
+		File: assets/public/svg/woman.svg
+		File: assets/public/worker-basic.min.js
+		File: dex/classes.dex
+		File: dex/classes2.dex
+		File: root/DebugProbesKt.bin
+		File: root/LICENSE-junit.txt
+		File: root/META-INF/androidx.activity_activity-ktx.version
+		File: root/META-INF/androidx.activity_activity.version
+		File: root/META-INF/androidx.annotation_annotation-experimental.version
+		File: root/META-INF/androidx.appcompat_appcompat-resources.version
+		File: root/META-INF/androidx.appcompat_appcompat.version
+		File: root/META-INF/androidx.arch.core_core-runtime.version
+		File: root/META-INF/androidx.biometric_biometric.version
+		File: root/META-INF/androidx.camera_camera-core.version
+		File: root/META-INF/androidx.cardview_cardview.version
+		File: root/META-INF/androidx.constraintlayout_constraintlayout.version
+		File: root/META-INF/androidx.coordinatorlayout_coordinatorlayout.version
+		File: root/META-INF/androidx.core_core-ktx.version
+		File: root/META-INF/androidx.core_core-splashscreen.version
+		File: root/META-INF/androidx.core_core-viewtree.version
+		File: root/META-INF/androidx.core_core.version
+		File: root/META-INF/androidx.cursoradapter_cursoradapter.version
+		File: root/META-INF/androidx.customview_customview.version
+		File: root/META-INF/androidx.drawerlayout_drawerlayout.version
+		File: root/META-INF/androidx.dynamicanimation_dynamicanimation.version
+		File: root/META-INF/androidx.emoji2_emoji2-views-helper.version
+		File: root/META-INF/androidx.emoji2_emoji2.version
+		File: root/META-INF/androidx.exifinterface_exifinterface.version
+		File: root/META-INF/androidx.fragment_fragment.version
+		File: root/META-INF/androidx.graphics_graphics-shapes.version
+		File: root/META-INF/androidx.interpolator_interpolator.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-livedata.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-process.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-runtime.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version
+		File: root/META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+		File: root/META-INF/androidx.loader_loader.version
+		File: root/META-INF/androidx.profileinstaller_profileinstaller.version
+		File: root/META-INF/androidx.recyclerview_recyclerview.version
+		File: root/META-INF/androidx.room_room-runtime.version
+		File: root/META-INF/androidx.savedstate_savedstate-ktx.version
+		File: root/META-INF/androidx.savedstate_savedstate.version
+		File: root/META-INF/androidx.security_security-crypto.version
+		File: root/META-INF/androidx.sqlite_sqlite-framework.version
+		File: root/META-INF/androidx.sqlite_sqlite.version
+		File: root/META-INF/androidx.startup_startup-runtime.version
+		File: root/META-INF/androidx.tracing_tracing.version
+		File: root/META-INF/androidx.transition_transition.version
+		File: root/META-INF/androidx.vectordrawable_vectordrawable-animated.version
+		File: root/META-INF/androidx.vectordrawable_vectordrawable.version
+		File: root/META-INF/androidx.versionedparcelable_versionedparcelable.version
+		File: root/META-INF/androidx.viewpager2_viewpager2.version
+		File: root/META-INF/androidx.viewpager_viewpager.version
+		File: root/META-INF/androidx.webkit_webkit.version
+		File: root/META-INF/androidx/constraintlayout/constraintlayout-core/LICENSE.txt
+		File: root/META-INF/com.google.android.material_material.version
+		File: root/META-INF/com/capacitorjs/core/verification.properties
+		File: root/META-INF/kotlinx_coroutines_android.version
+		File: root/META-INF/kotlinx_coroutines_core.version
+		File: root/META-INF/kotlinx_coroutines_play_services.version
+		File: root/META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
+		File: root/META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory
+		File: root/junit/runner/logo.gif
+		File: root/junit/runner/smalllogo.gif
+		File: root/kotlin/annotation/annotation.kotlin_builtins
+		File: root/kotlin/collections/collections.kotlin_builtins
+		File: root/kotlin/concurrent/atomics/atomics.kotlin_builtins
+		File: root/kotlin/coroutines/coroutines.kotlin_builtins
+		File: root/kotlin/internal/internal.kotlin_builtins
+		File: root/kotlin/kotlin.kotlin_builtins
+		File: root/kotlin/ranges/ranges.kotlin_builtins
+		File: root/kotlin/reflect/reflect.kotlin_builtins
+		File: root/org/apache/cordova/allowlist/index.html
+		File: root/org/apache/cordova/allowlist/index2.html
+		File: root/play-services-base.properties
+		File: root/play-services-basement.properties
+		File: root/play-services-location.properties
+		File: root/play-services-tasks.properties
+		File: res/anim/abc_fade_in.xml
+		File: res/anim/abc_fade_out.xml
+		File: res/anim/abc_grow_fade_in_from_bottom.xml
+		File: res/anim/abc_popup_enter.xml
+		File: res/anim/abc_popup_exit.xml
+		File: res/anim/abc_shrink_fade_out_from_bottom.xml
+		File: res/anim/abc_slide_in_bottom.xml
+		File: res/anim/abc_slide_in_top.xml
+		File: res/anim/abc_slide_out_bottom.xml
+		File: res/anim/abc_slide_out_top.xml
+		File: res/anim/abc_tooltip_enter.xml
+		File: res/anim/abc_tooltip_exit.xml
+		File: res/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml
+		File: res/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml
+		File: res/anim/btn_checkbox_to_checked_icon_null_animation.xml
+		File: res/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml
+		File: res/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml
+		File: res/anim/btn_checkbox_to_unchecked_icon_null_animation.xml
+		File: res/anim/btn_radio_to_off_mtrl_dot_group_animation.xml
+		File: res/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml
+		File: res/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml
+		File: res/anim/btn_radio_to_on_mtrl_dot_group_animation.xml
+		File: res/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml
+		File: res/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml
+		File: res/anim/design_bottom_sheet_slide_in.xml
+		File: res/anim/design_bottom_sheet_slide_out.xml
+		File: res/anim/design_snackbar_in.xml
+		File: res/anim/design_snackbar_out.xml
+		File: res/anim-v21/fragment_fast_out_extra_slow_in.xml
+		File: res/anim/linear_indeterminate_line1_head_interpolator.xml
+		File: res/anim/linear_indeterminate_line1_tail_interpolator.xml
+		File: res/anim/linear_indeterminate_line2_head_interpolator.xml
+		File: res/anim/linear_indeterminate_line2_tail_interpolator.xml
+		File: res/anim/m3_bottom_sheet_slide_in.xml
+		File: res/anim/m3_bottom_sheet_slide_out.xml
+		File: res/anim/m3_motion_fade_enter.xml
+		File: res/anim/m3_motion_fade_exit.xml
+		File: res/anim/m3_side_sheet_enter_from_left.xml
+		File: res/anim/m3_side_sheet_enter_from_right.xml
+		File: res/anim/m3_side_sheet_exit_to_left.xml
+		File: res/anim/m3_side_sheet_exit_to_right.xml
+		File: res/anim/mtrl_bottom_sheet_slide_in.xml
+		File: res/anim/mtrl_bottom_sheet_slide_out.xml
+		File: res/anim/mtrl_card_lowers_interpolator.xml
+		File: res/animator/chevron_checked_unchecked.xml
+		File: res/animator/chevron_unchecked_checked.xml
+		File: res/animator/design_appbar_state_list_animator.xml
+		File: res/animator/design_fab_hide_motion_spec.xml
+		File: res/animator/design_fab_show_motion_spec.xml
+		File: res/animator/fragment_close_enter.xml
+		File: res/animator/fragment_close_exit.xml
+		File: res/animator/fragment_fade_enter.xml
+		File: res/animator/fragment_fade_exit.xml
+		File: res/animator/fragment_open_enter.xml
+		File: res/animator/fragment_open_exit.xml
+		File: res/animator/m3_appbar_state_list_animator.xml
+		File: res/animator/m3_btn_elevated_btn_state_list_anim.xml
+		File: res/animator/m3_btn_state_list_anim.xml
+		File: res/animator/m3_card_elevated_state_list_anim.xml
+		File: res/animator/m3_card_state_list_anim.xml
+		File: res/animator/m3_chip_state_list_anim.xml
+		File: res/animator/m3_elevated_chip_state_list_anim.xml
+		File: res/animator/m3_extended_fab_change_size_collapse_motion_spec.xml
+		File: res/animator/m3_extended_fab_change_size_expand_motion_spec.xml
+		File: res/animator/m3_extended_fab_hide_motion_spec.xml
+		File: res/animator/m3_extended_fab_show_motion_spec.xml
+		File: res/animator/m3_extended_fab_state_list_animator.xml
+		File: res/animator/m3_fab_state_list_animator.xml
+		File: res/animator/m3_split_button_chevron_overshoot_interpolator.xml
+		File: res/animator/m3_split_button_chevron_reverse_rotation.xml
+		File: res/animator/m3_split_button_chevron_rotation.xml
+		File: res/animator/mtrl_btn_state_list_anim.xml
+		File: res/animator/mtrl_btn_unelevated_state_list_anim.xml
+		File: res/animator/mtrl_card_state_list_anim.xml
+		File: res/animator/mtrl_chip_state_list_anim.xml
+		File: res/animator/mtrl_extended_fab_change_size_collapse_motion_spec.xml
+		File: res/animator/mtrl_extended_fab_change_size_expand_motion_spec.xml
+		File: res/animator/mtrl_extended_fab_hide_motion_spec.xml
+		File: res/animator/mtrl_extended_fab_show_motion_spec.xml
+		File: res/animator/mtrl_extended_fab_state_list_animator.xml
+		File: res/animator/mtrl_fab_hide_motion_spec.xml
+		File: res/animator/mtrl_fab_show_motion_spec.xml
+		File: res/animator/mtrl_fab_transformation_sheet_collapse_spec.xml
+		File: res/animator/mtrl_fab_transformation_sheet_expand_spec.xml
+		File: res/color/abc_background_cache_hint_selector_material_dark.xml
+		File: res/color/abc_background_cache_hint_selector_material_light.xml
+		File: res/color-v23/abc_btn_colored_borderless_text_material.xml
+		File: res/color-v23/abc_btn_colored_text_material.xml
+		File: res/color-v23/abc_color_highlight_material.xml
+		File: res/color/abc_hint_foreground_material_dark.xml
+		File: res/color/abc_hint_foreground_material_light.xml
+		File: res/color/abc_primary_text_disable_only_material_dark.xml
+		File: res/color/abc_primary_text_disable_only_material_light.xml
+		File: res/color/abc_primary_text_material_dark.xml
+		File: res/color/abc_primary_text_material_light.xml
+		File: res/color/abc_search_url_text.xml
+		File: res/color/abc_secondary_text_material_dark.xml
+		File: res/color/abc_secondary_text_material_light.xml
+		File: res/color-v23/abc_tint_btn_checkable.xml
+		File: res/color-v23/abc_tint_default.xml
+		File: res/color-v23/abc_tint_edittext.xml
+		File: res/color-v23/abc_tint_seek_thumb.xml
+		File: res/color-v23/abc_tint_spinner.xml
+		File: res/color-v23/abc_tint_switch_track.xml
+		File: res/color/common_google_signin_btn_text_dark.xml
+		File: res/color/common_google_signin_btn_text_light.xml
+		File: res/color/common_google_signin_btn_tint.xml
+		File: res/color/design_box_stroke_color.xml
+		File: res/color/design_error.xml
+		File: res/color/design_icon_tint.xml
+		File: res/color/m3_appbar_overlay_color.xml
+		File: res/color/m3_assist_chip_icon_tint_color.xml
+		File: res/color/m3_assist_chip_stroke_color.xml
+		File: res/color/m3_bottom_sheet_drag_handle_color.xml
+		File: res/color/m3_button_background_color_selector.xml
+		File: res/color/m3_button_foreground_color_selector.xml
+		File: res/color/m3_button_outline_color_selector.xml
+		File: res/color/m3_button_ripple_color.xml
+		File: res/color/m3_button_ripple_color_selector.xml
+		File: res/color/m3_calendar_item_disabled_text.xml
+		File: res/color/m3_calendar_item_stroke_color.xml
+		File: res/color/m3_card_foreground_color.xml
+		File: res/color/m3_card_ripple_color.xml
+		File: res/color/m3_card_stroke_color.xml
+		File: res/color/m3_checkbox_button_icon_tint.xml
+		File: res/color/m3_checkbox_button_tint.xml
+		File: res/color/m3_chip_assist_text_color.xml
+		File: res/color/m3_chip_background_color.xml
+		File: res/color/m3_chip_ripple_color.xml
+		File: res/color/m3_chip_stroke_color.xml
+		File: res/color/m3_chip_text_color.xml
+		File: res/color/m3_dark_default_color_primary_text.xml
+		File: res/color/m3_dark_default_color_secondary_text.xml
+		File: res/color/m3_dark_highlighted_text.xml
+		File: res/color/m3_dark_hint_foreground.xml
+		File: res/color/m3_dark_primary_text_disable_only.xml
+		File: res/color/m3_default_color_primary_text.xml
+		File: res/color/m3_default_color_secondary_text.xml
+		File: res/color/m3_efab_ripple_color_selector.xml
+		File: res/color/m3_elevated_chip_background_color.xml
+		File: res/color/m3_fab_efab_background_color_selector.xml
+		File: res/color/m3_fab_efab_foreground_color_selector.xml
+		File: res/color/m3_fab_ripple_color_selector.xml
+		File: res/color/m3_filled_icon_button_container_color_selector.xml
+		File: res/color/m3_floating_toolbar_vibrant_icon_button_container_color_selector.xml
+		File: res/color/m3_floating_toolbar_vibrant_icon_button_text_color_selector.xml
+		File: res/color/m3_highlighted_text.xml
+		File: res/color/m3_hint_foreground.xml
+		File: res/color/m3_icon_button_icon_color_selector.xml
+		File: res/color/m3_navigation_bar_item_with_indicator_icon_tint.xml
+		File: res/color/m3_navigation_bar_item_with_indicator_label_tint.xml
+		File: res/color/m3_navigation_bar_ripple_color_selector.xml
+		File: res/color/m3_navigation_item_background_color.xml
+		File: res/color/m3_navigation_item_icon_tint.xml
+		File: res/color/m3_navigation_item_ripple_color.xml
+		File: res/color/m3_navigation_item_text_color.xml
+		File: res/color/m3_navigation_rail_item_with_indicator_icon_tint.xml
+		File: res/color/m3_navigation_rail_item_with_indicator_label_tint.xml
+		File: res/color/m3_navigation_rail_ripple_color_selector.xml
+		File: res/color/m3_popupmenu_overlay_color.xml
+		File: res/color/m3_primary_text_disable_only.xml
+		File: res/color/m3_radiobutton_button_tint.xml
+		File: res/color/m3_radiobutton_ripple_tint.xml
+		File: res/color/m3_selection_control_ripple_color_selector.xml
+		File: res/color/m3_simple_item_ripple_color.xml
+		File: res/color/m3_slider_active_tick_marks_color.xml
+		File: res/color/m3_slider_active_track_color.xml
+		File: res/color/m3_slider_active_track_color_legacy.xml
+		File: res/color/m3_slider_halo_color_legacy.xml
+		File: res/color/m3_slider_inactive_tick_marks_color.xml
+		File: res/color/m3_slider_inactive_track_color.xml
+		File: res/color/m3_slider_inactive_track_color_legacy.xml
+		File: res/color/m3_slider_thumb_color.xml
+		File: res/color/m3_slider_thumb_color_legacy.xml
+		File: res/color/m3_standard_toolbar_button_text_color_selector.xml
+		File: res/color/m3_standard_toolbar_icon_button_container_color_selector.xml
+		File: res/color/m3_standard_toolbar_icon_button_icon_color_selector.xml
+		File: res/color/m3_standard_toolbar_icon_button_ripple_color_selector.xml
+		File: res/color/m3_switch_thumb_tint.xml
+		File: res/color/m3_switch_track_tint.xml
+		File: res/color/m3_tabs_icon_color.xml
+		File: res/color/m3_tabs_icon_color_secondary.xml
+		File: res/color/m3_tabs_ripple_color.xml
+		File: res/color/m3_tabs_ripple_color_secondary.xml
+		File: res/color/m3_tabs_text_color.xml
+		File: res/color/m3_tabs_text_color_secondary.xml
+		File: res/color/m3_text_button_background_color_selector.xml
+		File: res/color/m3_text_button_foreground_color_selector.xml
+		File: res/color/m3_text_button_ripple_color_selector.xml
+		File: res/color/m3_textfield_filled_background_color.xml
+		File: res/color/m3_textfield_indicator_text_color.xml
+		File: res/color/m3_textfield_input_text_color.xml
+		File: res/color/m3_textfield_label_color.xml
+		File: res/color/m3_textfield_stroke_color.xml
+		File: res/color/m3_timepicker_button_background_color.xml
+		File: res/color/m3_timepicker_button_ripple_color.xml
+		File: res/color/m3_timepicker_button_text_color.xml
+		File: res/color/m3_timepicker_clock_text_color.xml
+		File: res/color/m3_timepicker_display_background_color.xml
+		File: res/color/m3_timepicker_display_ripple_color.xml
+		File: res/color/m3_timepicker_display_text_color.xml
+		File: res/color/m3_timepicker_secondary_text_button_ripple_color.xml
+		File: res/color/m3_timepicker_secondary_text_button_text_color.xml
+		File: res/color/m3_timepicker_time_input_stroke_color.xml
+		File: res/color/m3_tonal_button_ripple_color_selector.xml
+		File: res/color/m3_vibrant_toolbar_button_text_color_selector.xml
+		File: res/color/m3_vibrant_toolbar_icon_button_container_color_selector.xml
+		File: res/color/m3_vibrant_toolbar_icon_button_icon_color_selector.xml
+		File: res/color/m3_vibrant_toolbar_icon_button_ripple_color_selector.xml
+		File: res/color/m3expressive_bottom_nav_item_icon_tint.xml
+		File: res/color/m3expressive_bottom_nav_item_label_tint.xml
+		File: res/color/m3expressive_bottom_nav_item_ripple_tint.xml
+		File: res/color/m3expressive_button_outline_color_selector.xml
+		File: res/color/m3expressive_button_outlined_background_color_selector.xml
+		File: res/color/m3expressive_nav_rail_item_icon_tint.xml
+		File: res/color/m3expressive_nav_rail_item_label_tint.xml
+		File: res/color/m3expressive_nav_rail_item_ripple_tint.xml
+		File: res/color/material_cursor_color.xml
+		File: res/color/material_divider_color.xml
+		File: res/color/material_on_background_disabled.xml
+		File: res/color/material_on_background_emphasis_high_type.xml
+		File: res/color/material_on_background_emphasis_medium.xml
+		File: res/color/material_on_primary_disabled.xml
+		File: res/color/material_on_primary_emphasis_high_type.xml
+		File: res/color/material_on_primary_emphasis_medium.xml
+		File: res/color/material_on_surface_disabled.xml
+		File: res/color/material_on_surface_emphasis_high_type.xml
+		File: res/color/material_on_surface_emphasis_medium.xml
+		File: res/color/material_on_surface_stroke.xml
+		File: res/color/material_personalized__highlighted_text.xml
+		File: res/color/material_personalized__highlighted_text_inverse.xml
+		File: res/color/material_personalized_color_primary_text.xml
+		File: res/color/material_personalized_color_primary_text_inverse.xml
+		File: res/color/material_personalized_color_secondary_text.xml
+		File: res/color/material_personalized_color_secondary_text_inverse.xml
+		File: res/color/material_personalized_hint_foreground.xml
+		File: res/color/material_personalized_hint_foreground_inverse.xml
+		File: res/color/material_personalized_primary_inverse_text_disable_only.xml
+		File: res/color/material_personalized_primary_text_disable_only.xml
+		File: res/color/material_slider_active_tick_marks_color.xml
+		File: res/color/material_slider_active_track_color.xml
+		File: res/color/material_slider_halo_color.xml
+		File: res/color/material_slider_inactive_tick_marks_color.xml
+		File: res/color/material_slider_inactive_track_color.xml
+		File: res/color/material_slider_thumb_color.xml
+		File: res/color/material_timepicker_button_background.xml
+		File: res/color/material_timepicker_button_stroke.xml
+		File: res/color/material_timepicker_clock_text_color.xml
+		File: res/color/material_timepicker_clockface.xml
+		File: res/color/material_timepicker_modebutton_tint.xml
+		File: res/color/mtrl_btn_bg_color_selector.xml
+		File: res/color/mtrl_btn_ripple_color.xml
+		File: res/color/mtrl_btn_stroke_color_selector.xml
+		File: res/color/mtrl_btn_text_btn_bg_color_selector.xml
+		File: res/color/mtrl_btn_text_btn_ripple_color.xml
+		File: res/color/mtrl_btn_text_color_selector.xml
+		File: res/color/mtrl_calendar_item_stroke_color.xml
+		File: res/color/mtrl_calendar_selected_range.xml
+		File: res/color/mtrl_card_view_foreground.xml
+		File: res/color/mtrl_card_view_ripple.xml
+		File: res/color/mtrl_chip_background_color.xml
+		File: res/color/mtrl_chip_close_icon_tint.xml
+		File: res/color/mtrl_chip_surface_color.xml
+		File: res/color/mtrl_chip_text_color.xml
+		File: res/color/mtrl_choice_chip_background_color.xml
+		File: res/color/mtrl_choice_chip_ripple_color.xml
+		File: res/color/mtrl_choice_chip_text_color.xml
+		File: res/color/mtrl_error.xml
+		File: res/color/mtrl_fab_bg_color_selector.xml
+		File: res/color/mtrl_fab_icon_text_color_selector.xml
+		File: res/color/mtrl_fab_ripple_color.xml
+		File: res/color/mtrl_filled_background_color.xml
+		File: res/color/mtrl_filled_icon_tint.xml
+		File: res/color/mtrl_filled_stroke_color.xml
+		File: res/color/mtrl_indicator_text_color.xml
+		File: res/color/mtrl_navigation_bar_colored_item_tint.xml
+		File: res/color/mtrl_navigation_bar_colored_ripple_color.xml
+		File: res/color/mtrl_navigation_bar_item_tint.xml
+		File: res/color/mtrl_navigation_bar_ripple_color.xml
+		File: res/color/mtrl_navigation_item_background_color.xml
+		File: res/color/mtrl_navigation_item_icon_tint.xml
+		File: res/color/mtrl_navigation_item_text_color.xml
+		File: res/color/mtrl_on_primary_text_btn_text_color_selector.xml
+		File: res/color/mtrl_on_surface_ripple_color.xml
+		File: res/color/mtrl_outlined_icon_tint.xml
+		File: res/color/mtrl_outlined_stroke_color.xml
+		File: res/color/mtrl_popupmenu_overlay_color.xml
+		File: res/color/mtrl_switch_thumb_icon_tint.xml
+		File: res/color/mtrl_switch_thumb_tint.xml
+		File: res/color/mtrl_switch_track_decoration_tint.xml
+		File: res/color/mtrl_switch_track_tint.xml
+		File: res/color/mtrl_tabs_colored_ripple_color.xml
+		File: res/color/mtrl_tabs_icon_color_selector.xml
+		File: res/color/mtrl_tabs_icon_color_selector_colored.xml
+		File: res/color/mtrl_tabs_legacy_text_color_selector.xml
+		File: res/color/mtrl_tabs_ripple_color.xml
+		File: res/color/mtrl_text_btn_text_color_selector.xml
+		File: res/color/switch_thumb_material_dark.xml
+		File: res/color/switch_thumb_material_light.xml
+		File: res/color-night-v8/material_timepicker_button_stroke.xml
+		File: res/color-night-v8/material_timepicker_clockface.xml
+		File: res/color-night-v8/material_timepicker_modebutton_tint.xml
+		File: res/color-v26/biometric_error_color.xml
+		File: res/color-v31/m3_dynamic_dark_default_color_primary_text.xml
+		File: res/color-v31/m3_dynamic_dark_default_color_secondary_text.xml
+		File: res/color-v31/m3_dynamic_dark_highlighted_text.xml
+		File: res/color-v31/m3_dynamic_dark_hint_foreground.xml
+		File: res/color-v31/m3_dynamic_dark_primary_text_disable_only.xml
+		File: res/color-v31/m3_dynamic_default_color_primary_text.xml
+		File: res/color-v31/m3_dynamic_default_color_secondary_text.xml
+		File: res/color-v31/m3_dynamic_highlighted_text.xml
+		File: res/color-v31/m3_dynamic_hint_foreground.xml
+		File: res/color-v31/m3_dynamic_primary_text_disable_only.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral12.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral17.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral22.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral24.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral4.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral6.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral87.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral92.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral94.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral96.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral98.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant12.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant17.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant22.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant24.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant4.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant6.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant87.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant92.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant94.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant96.xml
+		File: res/color-v31/m3_ref_palette_dynamic_neutral_variant98.xml
+		File: res/color-v31/m3_ref_palette_dynamic_primary98.xml
+		File: res/color-v31/m3_ref_palette_dynamic_secondary98.xml
+		File: res/color-v31/m3_ref_palette_dynamic_tertiary98.xml
+		File: res/drawable/$avd_hide_password__0.xml
+		File: res/drawable/$avd_hide_password__1.xml
+		File: res/drawable/$avd_hide_password__2.xml
+		File: res/drawable/$avd_show_password__0.xml
+		File: res/drawable/$avd_show_password__1.xml
+		File: res/drawable/$avd_show_password__2.xml
+		File: res/drawable-v24/$ic_launcher_foreground__0.xml
+		File: res/drawable/$m3_avd_hide_password__0.xml
+		File: res/drawable/$m3_avd_hide_password__1.xml
+		File: res/drawable/$m3_avd_hide_password__2.xml
+		File: res/drawable/$m3_avd_show_password__0.xml
+		File: res/drawable/$m3_avd_show_password__1.xml
+		File: res/drawable/$m3_avd_show_password__2.xml
+		File: res/drawable/$mtrl_checkbox_button_checked_unchecked__0.xml
+		File: res/drawable/$mtrl_checkbox_button_checked_unchecked__1.xml
+		File: res/drawable/$mtrl_checkbox_button_checked_unchecked__2.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_checked_indeterminate__0.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_checked_unchecked__0.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_checked_unchecked__1.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_checked_unchecked__2.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_indeterminate_checked__0.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_indeterminate_unchecked__0.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_indeterminate_unchecked__1.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_indeterminate_unchecked__2.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_unchecked_checked__0.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_unchecked_checked__1.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_unchecked_checked__2.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_unchecked_indeterminate__0.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_unchecked_indeterminate__1.xml
+		File: res/drawable/$mtrl_checkbox_button_icon_unchecked_indeterminate__2.xml
+		File: res/drawable/$mtrl_checkbox_button_unchecked_checked__0.xml
+		File: res/drawable/$mtrl_checkbox_button_unchecked_checked__1.xml
+		File: res/drawable/$mtrl_checkbox_button_unchecked_checked__2.xml
+		File: res/drawable/$mtrl_switch_thumb_checked_pressed__0.xml
+		File: res/drawable/$mtrl_switch_thumb_checked_unchecked__0.xml
+		File: res/drawable/$mtrl_switch_thumb_checked_unchecked__1.xml
+		File: res/drawable/$mtrl_switch_thumb_pressed_checked__0.xml
+		File: res/drawable/$mtrl_switch_thumb_pressed_unchecked__0.xml
+		File: res/drawable/$mtrl_switch_thumb_unchecked_checked__0.xml
+		File: res/drawable/$mtrl_switch_thumb_unchecked_checked__1.xml
+		File: res/drawable/$mtrl_switch_thumb_unchecked_pressed__0.xml
+		File: res/drawable-v21/abc_action_bar_item_background_material.xml
+		File: res/drawable/abc_btn_borderless_material.xml
+		File: res/drawable/abc_btn_check_material.xml
+		File: res/drawable/abc_btn_check_material_anim.xml
+		File: res/drawable-v21/abc_btn_colored_material.xml
+		File: res/drawable/abc_btn_default_mtrl_shape.xml
+		File: res/drawable/abc_btn_radio_material.xml
+		File: res/drawable/abc_btn_radio_material_anim.xml
+		File: res/drawable/abc_cab_background_internal_bg.xml
+		File: res/drawable/abc_cab_background_top_material.xml
+		File: res/drawable-v23/abc_control_background_material.xml
+		File: res/drawable-v21/abc_dialog_material_background.xml
+		File: res/drawable-v21/abc_edit_text_material.xml
+		File: res/drawable/abc_ic_ab_back_material.xml
+		File: res/drawable/abc_ic_arrow_drop_right_black_24dp.xml
+		File: res/drawable/abc_ic_clear_material.xml
+		File: res/drawable/abc_ic_go_search_api_material.xml
+		File: res/drawable/abc_ic_menu_copy_mtrl_am_alpha.xml
+		File: res/drawable/abc_ic_menu_cut_mtrl_alpha.xml
+		File: res/drawable/abc_ic_menu_overflow_material.xml
+		File: res/drawable/abc_ic_menu_paste_mtrl_am_alpha.xml
+		File: res/drawable/abc_ic_menu_selectall_mtrl_alpha.xml
+		File: res/drawable/abc_ic_menu_share_mtrl_alpha.xml
+		File: res/drawable/abc_ic_search_api_material.xml
+		File: res/drawable/abc_ic_voice_search_api_material.xml
+		File: res/drawable/abc_item_background_holo_dark.xml
+		File: res/drawable/abc_item_background_holo_light.xml
+		File: res/drawable-v21/abc_list_divider_material.xml
+		File: res/drawable/abc_list_selector_background_transition_holo_dark.xml
+		File: res/drawable/abc_list_selector_background_transition_holo_light.xml
+		File: res/drawable/abc_list_selector_holo_dark.xml
+		File: res/drawable/abc_list_selector_holo_light.xml
+		File: res/drawable/abc_ratingbar_indicator_material.xml
+		File: res/drawable/abc_ratingbar_material.xml
+		File: res/drawable/abc_ratingbar_small_material.xml
+		File: res/drawable/abc_seekbar_thumb_material.xml
+		File: res/drawable/abc_seekbar_tick_mark_material.xml
+		File: res/drawable/abc_seekbar_track_material.xml
+		File: res/drawable/abc_spinner_textfield_background_material.xml
+		File: res/drawable/abc_star_black_48dp.xml
+		File: res/drawable/abc_star_half_black_48dp.xml
+		File: res/drawable/abc_switch_thumb_material.xml
+		File: res/drawable/abc_tab_indicator_material.xml
+		File: res/drawable/abc_text_cursor_material.xml
+		File: res/drawable/abc_textfield_search_material.xml
+		File: res/drawable/abc_vector_test.xml
+		File: res/drawable/avd_hide_password.xml
+		File: res/drawable/avd_show_password.xml
+		File: res/drawable/btn_checkbox_checked_mtrl.xml
+		File: res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml
+		File: res/drawable/btn_checkbox_unchecked_mtrl.xml
+		File: res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml
+		File: res/drawable/btn_radio_off_mtrl.xml
+		File: res/drawable/btn_radio_off_to_on_mtrl_animation.xml
+		File: res/drawable/btn_radio_on_mtrl.xml
+		File: res/drawable/btn_radio_on_to_off_mtrl_animation.xml
+		File: res/drawable/common_google_signin_btn_icon_dark.xml
+		File: res/drawable/common_google_signin_btn_icon_dark_focused.xml
+		File: res/drawable/common_google_signin_btn_icon_dark_normal.xml
+		File: res/drawable/common_google_signin_btn_icon_disabled.xml
+		File: res/drawable/common_google_signin_btn_icon_light.xml
+		File: res/drawable/common_google_signin_btn_icon_light_focused.xml
+		File: res/drawable/common_google_signin_btn_icon_light_normal.xml
+		File: res/drawable/common_google_signin_btn_text_dark.xml
+		File: res/drawable/common_google_signin_btn_text_dark_focused.xml
+		File: res/drawable/common_google_signin_btn_text_dark_normal.xml
+		File: res/drawable/common_google_signin_btn_text_disabled.xml
+		File: res/drawable/common_google_signin_btn_text_light.xml
+		File: res/drawable/common_google_signin_btn_text_light_focused.xml
+		File: res/drawable/common_google_signin_btn_text_light_normal.xml
+		File: res/drawable-v23/compat_splash_screen.xml
+		File: res/drawable-v23/compat_splash_screen_no_icon_background.xml
+		File: res/drawable/design_fab_background.xml
+		File: res/drawable/design_ic_visibility.xml
+		File: res/drawable/design_ic_visibility_off.xml
+		File: res/drawable/design_password_eye.xml
+		File: res/drawable/design_snackbar_background.xml
+		File: res/drawable/ic_arrow_back_black_24.xml
+		File: res/drawable/ic_call_answer.xml
+		File: res/drawable/ic_call_answer_low.xml
+		File: res/drawable/ic_call_answer_video.xml
+		File: res/drawable/ic_call_answer_video_low.xml
+		File: res/drawable/ic_call_decline.xml
+		File: res/drawable/ic_call_decline_low.xml
+		File: res/drawable/ic_clear_black_24.xml
+		File: res/drawable/ic_clock_black_24dp.xml
+		File: res/drawable/ic_expand_less_22px.xml
+		File: res/drawable/ic_expand_more_22px.xml
+		File: res/drawable/ic_keyboard_black_24dp.xml
+		File: res/drawable/ic_launcher_background.xml
+		File: res/drawable-v24/ic_launcher_foreground.xml
+		File: res/drawable/ic_m3_chip_check.xml
+		File: res/drawable/ic_m3_chip_checked_circle.xml
+		File: res/drawable/ic_m3_chip_close.xml
+		File: res/drawable/ic_mtrl_arrow_circle.xml
+		File: res/drawable/ic_mtrl_checked_circle.xml
+		File: res/drawable/ic_mtrl_chip_checked_black.xml
+		File: res/drawable/ic_mtrl_chip_checked_circle.xml
+		File: res/drawable/ic_mtrl_chip_close_circle.xml
+		File: res/drawable/ic_search_black_24.xml
+		File: res/drawable/icon_background.xml
+		File: res/drawable/m3_avd_hide_password.xml
+		File: res/drawable/m3_avd_show_password.xml
+		File: res/drawable/m3_bottom_sheet_drag_handle.xml
+		File: res/drawable/m3_password_eye.xml
+		File: res/drawable/m3_popupmenu_background_overlay.xml
+		File: res/drawable-v23/m3_radiobutton_ripple.xml
+		File: res/drawable-v23/m3_selection_control_ripple.xml
+		File: res/drawable/m3_split_button_chevron_avd.xml
+		File: res/drawable-v23/m3_tabs_background.xml
+		File: res/drawable/m3_tabs_line_indicator.xml
+		File: res/drawable/m3_tabs_rounded_line_indicator.xml
+		File: res/drawable-v23/m3_tabs_transparent_background.xml
+		File: res/drawable/material_cursor_drawable.xml
+		File: res/drawable/material_ic_calendar_black_24dp.xml
+		File: res/drawable/material_ic_clear_black_24dp.xml
+		File: res/drawable/material_ic_edit_black_24dp.xml
+		File: res/drawable/material_ic_keyboard_arrow_left_black_24dp.xml
+		File: res/drawable/material_ic_keyboard_arrow_right_black_24dp.xml
+		File: res/drawable/material_ic_menu_arrow_down_black_24dp.xml
+		File: res/drawable/material_ic_menu_arrow_up_black_24dp.xml
+		File: res/drawable/mtrl_bottomsheet_drag_handle.xml
+		File: res/drawable/mtrl_checkbox_button.xml
+		File: res/drawable/mtrl_checkbox_button_checked_unchecked.xml
+		File: res/drawable/mtrl_checkbox_button_icon.xml
+		File: res/drawable/mtrl_checkbox_button_icon_checked_indeterminate.xml
+		File: res/drawable/mtrl_checkbox_button_icon_checked_unchecked.xml
+		File: res/drawable/mtrl_checkbox_button_icon_indeterminate_checked.xml
+		File: res/drawable/mtrl_checkbox_button_icon_indeterminate_unchecked.xml
+		File: res/drawable/mtrl_checkbox_button_icon_unchecked_checked.xml
+		File: res/drawable/mtrl_checkbox_button_icon_unchecked_indeterminate.xml
+		File: res/drawable/mtrl_checkbox_button_unchecked_checked.xml
+		File: res/drawable/mtrl_dialog_background.xml
+		File: res/drawable/mtrl_dropdown_arrow.xml
+		File: res/drawable/mtrl_ic_arrow_drop_down.xml
+		File: res/drawable/mtrl_ic_arrow_drop_up.xml
+		File: res/drawable/mtrl_ic_cancel.xml
+		File: res/drawable/mtrl_ic_check_mark.xml
+		File: res/drawable/mtrl_ic_checkbox_checked.xml
+		File: res/drawable/mtrl_ic_checkbox_unchecked.xml
+		File: res/drawable/mtrl_ic_error.xml
+		File: res/drawable/mtrl_ic_indeterminate.xml
+		File: res/drawable/mtrl_navigation_bar_item_background.xml
+		File: res/drawable/mtrl_popupmenu_background.xml
+		File: res/drawable-v23/mtrl_popupmenu_background_overlay.xml
+		File: res/drawable/mtrl_switch_thumb.xml
+		File: res/drawable/mtrl_switch_thumb_checked.xml
+		File: res/drawable/mtrl_switch_thumb_checked_pressed.xml
+		File: res/drawable/mtrl_switch_thumb_checked_unchecked.xml
+		File: res/drawable/mtrl_switch_thumb_pressed.xml
+		File: res/drawable/mtrl_switch_thumb_pressed_checked.xml
+		File: res/drawable/mtrl_switch_thumb_pressed_unchecked.xml
+		File: res/drawable/mtrl_switch_thumb_unchecked.xml
+		File: res/drawable/mtrl_switch_thumb_unchecked_checked.xml
+		File: res/drawable/mtrl_switch_thumb_unchecked_pressed.xml
+		File: res/drawable/mtrl_switch_track.xml
+		File: res/drawable/mtrl_switch_track_decoration.xml
+		File: res/drawable/mtrl_tabs_default_indicator.xml
+		File: res/drawable/navigation_empty_icon.xml
+		File: res/drawable-v21/notification_action_background.xml
+		File: res/drawable/notification_bg.xml
+		File: res/drawable/notification_bg_low.xml
+		File: res/drawable/notification_icon_background.xml
+		File: res/drawable/notification_tile_bg.xml
+		File: res/drawable/splash.png
+		File: res/drawable/test_level_drawable.xml
+		File: res/drawable/tooltip_frame_dark.xml
+		File: res/drawable/tooltip_frame_light.xml
+		File: res/drawable-watch-v20/abc_dialog_material_background.xml
+		File: res/drawable-ldpi-v23/fingerprint_dialog_error.png
+		File: res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png
+		File: res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png
+		File: res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+		File: res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+		File: res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+		File: res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+		File: res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+		File: res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_list_focused_holo.9.png
+		File: res/drawable-mdpi-v4/abc_list_longpressed_holo.9.png
+		File: res/drawable-mdpi-v4/abc_list_pressed_holo_dark.9.png
+		File: res/drawable-mdpi-v4/abc_list_pressed_holo_light.9.png
+		File: res/drawable-mdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+		File: res/drawable-mdpi-v4/abc_list_selector_disabled_holo_light.9.png
+		File: res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+		File: res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png
+		File: res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+		File: res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+		File: res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+		File: res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl.png
+		File: res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl.png
+		File: res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl.png
+		File: res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+		File: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_normal_background.9.png
+		File: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_normal_background.9.png
+		File: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_normal_background.9.png
+		File: res/drawable-mdpi-v4/common_google_signin_btn_text_light_normal_background.9.png
+		File: res/drawable-mdpi-v23/fingerprint_dialog_error.png
+		File: res/drawable-mdpi-v4/googleg_disabled_color_18.png
+		File: res/drawable-mdpi-v4/googleg_standard_color_18.png
+		File: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+		File: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+		File: res/drawable-mdpi-v4/notification_bg_normal.9.png
+		File: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+		File: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+		File: res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-port-mdpi-v4/splash.png
+		File: res/drawable-land-mdpi-v4/splash.png
+		File: res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png
+		File: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png
+		File: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+		File: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+		File: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+		File: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+		File: res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+		File: res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_list_focused_holo.9.png
+		File: res/drawable-hdpi-v4/abc_list_longpressed_holo.9.png
+		File: res/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png
+		File: res/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png
+		File: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+		File: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png
+		File: res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+		File: res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png
+		File: res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+		File: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+		File: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+		File: res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl.png
+		File: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl.png
+		File: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl.png
+		File: res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+		File: res/drawable-hdpi-v4/common_full_open_on_phone.png
+		File: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal_background.9.png
+		File: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal_background.9.png
+		File: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal_background.9.png
+		File: res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal_background.9.png
+		File: res/drawable-hdpi-v23/fingerprint_dialog_error.png
+		File: res/drawable-hdpi-v4/googleg_disabled_color_18.png
+		File: res/drawable-hdpi-v4/googleg_standard_color_18.png
+		File: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+		File: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+		File: res/drawable-hdpi-v4/notification_bg_normal.9.png
+		File: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+		File: res/drawable-hdpi-v4/notification_oversize_large_icon_bg.png
+		File: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+		File: res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-port-hdpi-v4/splash.png
+		File: res/drawable-land-hdpi-v4/splash.png
+		File: res/drawable-xhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+		File: res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+		File: res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+		File: res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+		File: res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+		File: res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+		File: res/drawable-xhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+		File: res/drawable-xhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_list_focused_holo.9.png
+		File: res/drawable-xhdpi-v4/abc_list_longpressed_holo.9.png
+		File: res/drawable-xhdpi-v4/abc_list_pressed_holo_dark.9.png
+		File: res/drawable-xhdpi-v4/abc_list_pressed_holo_light.9.png
+		File: res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+		File: res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_light.9.png
+		File: res/drawable-xhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+		File: res/drawable-xhdpi-v4/abc_popup_background_mtrl_mult.9.png
+		File: res/drawable-xhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+		File: res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+		File: res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+		File: res/drawable-xhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl.png
+		File: res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl.png
+		File: res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl.png
+		File: res/drawable-xhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+		File: res/drawable-xhdpi-v4/common_full_open_on_phone.png
+		File: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_normal_background.9.png
+		File: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_normal_background.9.png
+		File: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_normal_background.9.png
+		File: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_normal_background.9.png
+		File: res/drawable-xhdpi-v23/fingerprint_dialog_error.png
+		File: res/drawable-xhdpi-v4/googleg_disabled_color_18.png
+		File: res/drawable-xhdpi-v4/googleg_standard_color_18.png
+		File: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+		File: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+		File: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+		File: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+		File: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+		File: res/drawable-ldrtl-xhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-port-xhdpi-v4/splash.png
+		File: res/drawable-land-xhdpi-v4/splash.png
+		File: res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+		File: res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+		File: res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+		File: res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+		File: res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+		File: res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+		File: res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+		File: res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_list_focused_holo.9.png
+		File: res/drawable-xxhdpi-v4/abc_list_longpressed_holo.9.png
+		File: res/drawable-xxhdpi-v4/abc_list_pressed_holo_dark.9.png
+		File: res/drawable-xxhdpi-v4/abc_list_pressed_holo_light.9.png
+		File: res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+		File: res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_light.9.png
+		File: res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+		File: res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png
+		File: res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+		File: res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+		File: res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+		File: res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl.png
+		File: res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl.png
+		File: res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl.png
+		File: res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+		File: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal_background.9.png
+		File: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_normal_background.9.png
+		File: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal_background.9.png
+		File: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_normal_background.9.png
+		File: res/drawable-xxhdpi-v23/fingerprint_dialog_error.png
+		File: res/drawable-xxhdpi-v4/googleg_disabled_color_18.png
+		File: res/drawable-xxhdpi-v4/googleg_standard_color_18.png
+		File: res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-port-xxhdpi-v4/splash.png
+		File: res/drawable-land-xxhdpi-v4/splash.png
+		File: res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+		File: res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+		File: res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+		File: res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+		File: res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+		File: res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+		File: res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+		File: res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+		File: res/drawable-xxxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-xxxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+		File: res/drawable-xxxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+		File: res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl.png
+		File: res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl.png
+		File: res/drawable-xxxhdpi-v23/fingerprint_dialog_error.png
+		File: res/drawable-ldrtl-xxxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+		File: res/drawable-port-xxxhdpi-v4/splash.png
+		File: res/drawable-land-xxxhdpi-v4/splash.png
+		File: res/drawable-anydpi-v24/fingerprint_dialog_error.xml
+		File: res/drawable-anydpi-v23/fingerprint_dialog_fp_icon.xml
+		File: res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml
+		File: res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml
+		File: res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml
+		File: res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml
+		File: res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml
+		File: res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml
+		File: res/interpolator/fast_out_slow_in.xml
+		File: res/interpolator/m3_sys_motion_easing_emphasized.xml
+		File: res/interpolator/m3_sys_motion_easing_emphasized_accelerate.xml
+		File: res/interpolator/m3_sys_motion_easing_emphasized_decelerate.xml
+		File: res/interpolator/m3_sys_motion_easing_linear.xml
+		File: res/interpolator/m3_sys_motion_easing_standard.xml
+		File: res/interpolator/m3_sys_motion_easing_standard_accelerate.xml
+		File: res/interpolator/m3_sys_motion_easing_standard_decelerate.xml
+		File: res/interpolator/mtrl_fast_out_linear_in.xml
+		File: res/interpolator/mtrl_fast_out_slow_in.xml
+		File: res/interpolator/mtrl_linear.xml
+		File: res/interpolator/mtrl_linear_out_slow_in.xml
+		File: res/layout/abc_action_bar_title_item.xml
+		File: res/layout/abc_action_bar_up_container.xml
+		File: res/layout/abc_action_menu_item_layout.xml
+		File: res/layout/abc_action_menu_layout.xml
+		File: res/layout/abc_action_mode_bar.xml
+		File: res/layout/abc_action_mode_close_item_material.xml
+		File: res/layout/abc_activity_chooser_view.xml
+		File: res/layout/abc_activity_chooser_view_list_item.xml
+		File: res/layout/abc_alert_dialog_button_bar_material.xml
+		File: res/layout/abc_alert_dialog_material.xml
+		File: res/layout/abc_alert_dialog_title_material.xml
+		File: res/layout/abc_cascading_menu_item_layout.xml
+		File: res/layout/abc_dialog_title_material.xml
+		File: res/layout/abc_expanded_menu_layout.xml
+		File: res/layout/abc_list_menu_item_checkbox.xml
+		File: res/layout/abc_list_menu_item_icon.xml
+		File: res/layout/abc_list_menu_item_layout.xml
+		File: res/layout/abc_list_menu_item_radio.xml
+		File: res/layout/abc_popup_menu_header_item_layout.xml
+		File: res/layout/abc_popup_menu_item_layout.xml
+		File: res/layout/abc_screen_content_include.xml
+		File: res/layout/abc_screen_simple.xml
+		File: res/layout/abc_screen_simple_overlay_action_mode.xml
+		File: res/layout/abc_screen_toolbar.xml
+		File: res/layout/abc_search_dropdown_item_icons_2line.xml
+		File: res/layout/abc_search_view.xml
+		File: res/layout/abc_select_dialog_material.xml
+		File: res/layout/abc_tooltip.xml
+		File: res/layout/activity_image_editor.xml
+		File: res/layout/activity_loading.xml
+		File: res/layout/activity_main.xml
+		File: res/layout/capacitor_bridge_layout_main.xml
+		File: res/layout/custom_dialog.xml
+		File: res/layout/design_bottom_navigation_item.xml
+		File: res/layout/design_bottom_sheet_dialog.xml
+		File: res/layout/design_layout_snackbar.xml
+		File: res/layout/design_layout_snackbar_include.xml
+		File: res/layout/design_layout_tab_icon.xml
+		File: res/layout/design_layout_tab_text.xml
+		File: res/layout/design_menu_item_action_area.xml
+		File: res/layout/design_navigation_item.xml
+		File: res/layout/design_navigation_item_header.xml
+		File: res/layout/design_navigation_item_separator.xml
+		File: res/layout/design_navigation_item_subheader.xml
+		File: res/layout/design_navigation_menu.xml
+		File: res/layout/design_navigation_menu_item.xml
+		File: res/layout/design_text_input_end_icon.xml
+		File: res/layout/design_text_input_start_icon.xml
+		File: res/layout/fingerprint_dialog_layout.xml
+		File: res/layout/image_editor_view.xml
+		File: res/layout/ime_base_split_test_activity.xml
+		File: res/layout/ime_secondary_split_test_activity.xml
+		File: res/layout/m3_alert_dialog.xml
+		File: res/layout/m3_alert_dialog_actions.xml
+		File: res/layout/m3_alert_dialog_title.xml
+		File: res/layout/m3_auto_complete_simple_item.xml
+		File: res/layout/m3_navigation_menu_divider.xml
+		File: res/layout/m3_navigation_menu_subheader.xml
+		File: res/layout/m3_side_sheet_dialog.xml
+		File: res/layout/material_chip_input_combo.xml
+		File: res/layout/material_clock_display.xml
+		File: res/layout/material_clock_display_divider.xml
+		File: res/layout/material_clock_period_toggle.xml
+		File: res/layout/material_clockface_textview.xml
+		File: res/layout/material_clockface_view.xml
+		File: res/layout/material_radial_view_group.xml
+		File: res/layout/material_textinput_timepicker.xml
+		File: res/layout/material_time_chip.xml
+		File: res/layout/material_time_input.xml
+		File: res/layout/material_timepicker.xml
+		File: res/layout/material_timepicker_dialog.xml
+		File: res/layout/material_timepicker_textinput_display.xml
+		File: res/layout/mtrl_alert_dialog.xml
+		File: res/layout/mtrl_alert_dialog_actions.xml
+		File: res/layout/mtrl_alert_dialog_title.xml
+		File: res/layout/mtrl_alert_select_dialog_item.xml
+		File: res/layout/mtrl_alert_select_dialog_multichoice.xml
+		File: res/layout/mtrl_alert_select_dialog_singlechoice.xml
+		File: res/layout/mtrl_auto_complete_simple_item.xml
+		File: res/layout/mtrl_calendar_day.xml
+		File: res/layout/mtrl_calendar_day_of_week.xml
+		File: res/layout/mtrl_calendar_days_of_week.xml
+		File: res/layout/mtrl_calendar_horizontal.xml
+		File: res/layout/mtrl_calendar_month.xml
+		File: res/layout/mtrl_calendar_month_labeled.xml
+		File: res/layout/mtrl_calendar_month_navigation.xml
+		File: res/layout/mtrl_calendar_months.xml
+		File: res/layout/mtrl_calendar_vertical.xml
+		File: res/layout/mtrl_calendar_year.xml
+		File: res/layout/mtrl_layout_snackbar.xml
+		File: res/layout/mtrl_layout_snackbar_include.xml
+		File: res/layout/mtrl_navigation_rail_item.xml
+		File: res/layout/mtrl_picker_actions.xml
+		File: res/layout/mtrl_picker_dialog.xml
+		File: res/layout/mtrl_picker_fullscreen.xml
+		File: res/layout/mtrl_picker_header_dialog.xml
+		File: res/layout/mtrl_picker_header_fullscreen.xml
+		File: res/layout/mtrl_picker_header_selection_text.xml
+		File: res/layout/mtrl_picker_header_title_text.xml
+		File: res/layout/mtrl_picker_header_toggle.xml
+		File: res/layout/mtrl_picker_text_input_date.xml
+		File: res/layout/mtrl_picker_text_input_date_range.xml
+		File: res/layout/mtrl_search_bar.xml
+		File: res/layout/mtrl_search_view.xml
+		File: res/layout/no_webview.xml
+		File: res/layout-v21/notification_action.xml
+		File: res/layout-v21/notification_action_tombstone.xml
+		File: res/layout-v21/notification_template_custom_big.xml
+		File: res/layout-v21/notification_template_icon_group.xml
+		File: res/layout/notification_template_part_chronometer.xml
+		File: res/layout/notification_template_part_time.xml
+		File: res/layout/select_dialog_item_material.xml
+		File: res/layout/select_dialog_multichoice_material.xml
+		File: res/layout/select_dialog_singlechoice_material.xml
+		File: res/layout/splash_screen_view.xml
+		File: res/layout/support_simple_spinner_dropdown_item.xml
+		File: res/layout-sw600dp-v13/design_layout_snackbar.xml
+		File: res/layout-sw600dp-v13/mtrl_layout_snackbar.xml
+		File: res/layout-watch-v20/abc_alert_dialog_button_bar_material.xml
+		File: res/layout-watch-v20/abc_alert_dialog_title_material.xml
+		File: res/layout-v26/abc_screen_toolbar.xml
+		File: res/layout-v26/mtrl_calendar_month.xml
+		File: res/layout-land/image_editor_view.xml
+		File: res/layout-land/material_clock_period_toggle_land.xml
+		File: res/layout-land/material_timepicker.xml
+		File: res/layout-land/mtrl_picker_header_dialog.xml
+		File: res/mipmap-mdpi-v4/flip.png
+		File: res/mipmap-mdpi-v4/ic_launcher.png
+		File: res/mipmap-mdpi-v4/ic_launcher_foreground.png
+		File: res/mipmap-mdpi-v4/ic_launcher_round.png
+		File: res/mipmap-mdpi-v4/rotate_left.png
+		File: res/mipmap-hdpi-v4/flip.png
+		File: res/mipmap-hdpi-v4/ic_launcher.png
+		File: res/mipmap-hdpi-v4/ic_launcher_foreground.png
+		File: res/mipmap-hdpi-v4/ic_launcher_round.png
+		File: res/mipmap-hdpi-v4/rotate_left.png
+		File: res/mipmap-xhdpi-v4/flip.png
+		File: res/mipmap-xhdpi-v4/ic_launcher.png
+		File: res/mipmap-xhdpi-v4/ic_launcher_foreground.png
+		File: res/mipmap-xhdpi-v4/ic_launcher_round.png
+		File: res/mipmap-xhdpi-v4/rotate_left.png
+		File: res/mipmap-xxhdpi-v4/flip.png
+		File: res/mipmap-xxhdpi-v4/ic_launcher.png
+		File: res/mipmap-xxhdpi-v4/ic_launcher_foreground.png
+		File: res/mipmap-xxhdpi-v4/ic_launcher_round.png
+		File: res/mipmap-xxhdpi-v4/rotate_left.png
+		File: res/mipmap-xxxhdpi-v4/flip.png
+		File: res/mipmap-xxxhdpi-v4/ic_launcher.png
+		File: res/mipmap-xxxhdpi-v4/ic_launcher_foreground.png
+		File: res/mipmap-xxxhdpi-v4/ic_launcher_round.png
+		File: res/mipmap-xxxhdpi-v4/rotate_left.png
+		File: res/mipmap-anydpi-v26/ic_launcher.xml
+		File: res/mipmap-anydpi-v26/ic_launcher_round.xml
+		File: res/xml/config.xml
+		File: res/xml/file_paths.xml
+		File: res/xml/ioncamera_paths.xml
+		File: res/xml/m3_button_group_child_size_change.xml
+		File: res/xml/m3_split_button_inner_corner_size_state_list.xml
+		File: res/xml/m3expressive_button_shape_state_list.xml
+		File: res/xml/m3expressive_connected_buttons_inner_corner_size_state_list.xml
+		File: root/META-INF/com/android/build/gradle/app-metadata.properties
+		File: root/META-INF/version-control-info.textproto
+		File: lib/arm64-v8a/libimage_processing_util_jni.so
+		File: lib/arm64-v8a/libsqlcipher.so
+		File: lib/arm64-v8a/libsurface_util_jni.so
+		File: lib/armeabi-v7a/libimage_processing_util_jni.so
+		File: lib/armeabi-v7a/libsqlcipher.so
+		File: lib/armeabi-v7a/libsurface_util_jni.so
+		File: lib/x86/libimage_processing_util_jni.so
+		File: lib/x86/libsqlcipher.so
+		File: lib/x86/libsurface_util_jni.so
+		File: lib/x86_64/libimage_processing_util_jni.so
+		File: lib/x86_64/libsqlcipher.so
+		File: lib/x86_64/libsurface_util_jni.so
+RELEASE CORRECTO: APK y AAB sin firmar y firmados. La clave privada y sus credenciales permanecen en .signing, excluidas de Git y de la entrega.
+

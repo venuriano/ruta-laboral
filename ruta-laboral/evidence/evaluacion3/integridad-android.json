@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "version": "2.0.0",
+  "appId": "cl.vicente.rutalaboral",
+  "versionCode": 2,
+  "wwwAssetsMatchedInApkAndAab": 1473,
+  "releaseFiles": {
+    "RutaLaboral-2.0.0-signed.apk": "698ed5d93f79f2411eb1b49cd38960874f198992af89f033cf6750415fb2c1d6",
+    "RutaLaboral-2.0.0-unsigned.apk": "d07782bf25783c1ac5d9f78cbdb86ab922fcda8998705b09f0b77a28bc327b63",
+    "RutaLaboral-2.0.0-signed.aab": "b9d52118cf87d7777a22458d29e5e0b4547ad6cb52ba84b1641bf36f2fd424c6",
+    "RutaLaboral-2.0.0-unsigned.aab": "7189208f69efee73a979f40e6fbbe2e5fc9257d722c4d2e433c6e2be3edeae91"
+  },
+  "hardwareAndroidTested": false,
+  "iosNativeBuildTested": false
+}

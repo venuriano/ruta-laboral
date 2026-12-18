@@ -1,0 +1,9 @@
+
+> ruta-laboral@2.0.0 lint
+> ng lint
+
+
+Linting "app"...
+
+All files pass linting.
+

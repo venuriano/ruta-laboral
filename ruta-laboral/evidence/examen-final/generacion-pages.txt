@@ -1,0 +1,55 @@
+GENERACIÓN REAL DE CINCO PAGES CON ANGULAR CLI Y EL SCHEMATIC OFICIAL DE IONIC
+18/12/2026. Se genera en una carpeta aislada para conservar la lógica y los datos existentes.
+Los módulos de las cinco Pages se integran después con SharedModule. No se atribuye esta ejecución al historial de noviembre.
+
+> ng generate @ionic/angular-toolkit:page pages/login --standalone=false --spec=false --styleext=scss --project=app
+CREATE src/app/pages/login/login-routing.module.ts (360 bytes)
+CREATE src/app/pages/login/login.module.ts (490 bytes)
+CREATE src/app/pages/login/login.page.html (313 bytes)
+CREATE src/app/pages/login/login.page.ts (289 bytes)
+CREATE src/app/pages/login/login.page.scss (0 bytes)
+UPDATE src/app/app-routing.module.ts (363 bytes)
+
+
+INTEGRADO: pages/login. Se mantienen la lógica, las plantillas y los estilos funcionales existentes.
+> ng generate @ionic/angular-toolkit:page pages/register --standalone=false --spec=false --styleext=scss --project=app
+CREATE src/app/pages/register/register-routing.module.ts (372 bytes)
+CREATE src/app/pages/register/register.module.ts (511 bytes)
+CREATE src/app/pages/register/register.page.html (319 bytes)
+CREATE src/app/pages/register/register.page.ts (301 bytes)
+CREATE src/app/pages/register/register.page.scss (0 bytes)
+UPDATE src/app/app-routing.module.ts (497 bytes)
+
+
+INTEGRADO: pages/register. Se mantienen la lógica, las plantillas y los estilos funcionales existentes.
+> ng generate @ionic/angular-toolkit:page pages/opportunities --standalone=false --spec=false --styleext=scss --project=app
+CREATE src/app/pages/opportunities/opportunities-routing.module.ts (392 bytes)
+CREATE src/app/pages/opportunities/opportunities.module.ts (546 bytes)
+CREATE src/app/pages/opportunities/opportunities.page.html (329 bytes)
+CREATE src/app/pages/opportunities/opportunities.page.ts (321 bytes)
+CREATE src/app/pages/opportunities/opportunities.page.scss (0 bytes)
+UPDATE src/app/app-routing.module.ts (673 bytes)
+
+
+INTEGRADO: pages/opportunities. Se mantienen la lógica, las plantillas y los estilos funcionales existentes.
+> ng generate @ionic/angular-toolkit:page pages/opportunity-detail --standalone=false --spec=false --styleext=scss --project=app
+CREATE src/app/pages/opportunity-detail/opportunity-detail-routing.module.ts (409 bytes)
+CREATE src/app/pages/opportunity-detail/opportunity-detail.module.ts (576 bytes)
+CREATE src/app/pages/opportunity-detail/opportunity-detail.page.html (339 bytes)
+CREATE src/app/pages/opportunity-detail/opportunity-detail.page.ts (340 bytes)
+CREATE src/app/pages/opportunity-detail/opportunity-detail.page.scss (0 bytes)
+UPDATE src/app/app-routing.module.ts (868 bytes)
+
+
+INTEGRADO: pages/opportunity-detail. Se mantienen la lógica, las plantillas y los estilos funcionales existentes.
+> ng generate @ionic/angular-toolkit:page pages/map --standalone=false --spec=false --styleext=scss --project=app
+CREATE src/app/pages/map/map-routing.module.ts (352 bytes)
+CREATE src/app/pages/map/map.module.ts (476 bytes)
+CREATE src/app/pages/map/map.page.html (309 bytes)
+CREATE src/app/pages/map/map.page.ts (281 bytes)
+CREATE src/app/pages/map/map.page.scss (0 bytes)
+UPDATE src/app/app-routing.module.ts (1004 bytes)
+
+
+INTEGRADO: pages/map. Se mantienen la lógica, las plantillas y los estilos funcionales existentes.
+RESULTADO: cinco Pages generadas con standalone: false y módulos integrados en el proyecto final.

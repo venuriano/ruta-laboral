@@ -1,3 +1,18 @@
+# Examen final — semana 9
+
+Versión actual: **2.1.0**, código Android **3**. Proyecto de Vicente Sanhueza Mella, PGY4221, profesor Miguel Puebla Cuero.
+
+La [guía de entrega S9](docs/GUIA_ENTREGA_FINAL_S9.md) relaciona los requisitos con sus archivos y explica cómo ejecutar y verificar el proyecto. Los registros actuales están en `evidence/examen-final`; los de S8 se conservan como antecedentes.
+
+Inicio: `npm ci`, `npm run api` y, en otra terminal, `npm start`. Crear una cuenta desde Registro. Para el teléfono, `npm run api:telefono` muestra la dirección de la API que debe configurarse en Ajustes.
+
+Verificaciones: `npm run lint`, `npm run test:unit`, `npm run build`, `npm run test:e2e`, `npm run verify:distribution`. Distribución: `npm run android:release`. Empaquetado: `npm run package:final`; sin video crea un paquete de preparación. El PPT y los binarios se guardan en `../entregables/examen-final`.
+
+La comprobación en Android físico y el video se realizan después. Las capturas E2E corresponden a Edge con vista móvil, geolocalización simulada y selección de archivo; no equivalen a pruebas de hardware. La ficha de tienda es una simulación académica y no una publicación en Google Play.
+
+---
+
+
 # Ruta Laboral — SkeletonAPP
 
 Proyecto académico Ionic Angular para PGY4221, desarrollado desde cero a partir de la guía de semanas 1 a 6. Ruta Laboral ayuda a una persona que inicia su trayectoria profesional a reunir sus datos, experiencia y certificaciones, y organizar oportunidades en un tablero. El nombre técnico de Ionic es `SkeletonAPP`; la carpeta y el producto se llaman Ruta Laboral.
@@ -73,7 +88,9 @@ npm test
 npm run lint
 ```
 
-Las pruebas Playwright usan Microsoft Edge instalado y arrancan la app de producción y la API. En otro equipo puede cambiarse `channel: 'msedge'` en `playwright.config.ts` o instalar el navegador correspondiente. Ejecutar antes `npm run build`. Capturas verificables en `evidence/`; reporte de ejecución en `playwright-report/` (no versionado).
+`npm test` ejecuta las unitarias de Angular/Vitest y después los recorridos E2E de Playwright. Por separado: `npm run test:unit` y `npm run test:e2e`. Los specs unitarios están junto a los servicios en `src/app/core`; los E2E están en `e2e/src`, como solicita la evaluación 3.
+
+Playwright usa Microsoft Edge instalado y arranca la app de producción y la API. En otro equipo puede cambiarse `channel: 'msedge'` en `playwright.config.ts` o instalar el navegador correspondiente. Ejecutar antes `npm run build`. Capturas verificables en `evidence/`; reporte de ejecución en `playwright-report/` (no versionado).
 
 `src/app/core`: modelos, DBTask, sesión, Guard, HTTP, Storage y plugins. `home`: componentes internos y sus rutas. `pages`: Pages cargados bajo demanda. `shared`: cabecera y contactos. `api`: datos ficticios del servidor. `scripts`: preparación, servidor de prueba, iconos y empaquetado.
 
@@ -83,7 +100,25 @@ Este diseño conserva NgModules, formularios clásicos e inyección por construc
 
 El esquema `sesion_data(user_name TEXT(8), password INTEGER, active INTEGER)` reproduce la práctica docente. La contraseña se valida como texto de cuatro dígitos antes de convertirla para comparar; así `0123` funciona tras reiniciar. Es una autenticación local de demostración: el PIN no está cifrado y un Guard no autoriza operaciones del servidor. `json-server` no tiene autenticación. Usar exclusivamente datos ficticios. El HTTP de red local se habilita en Android para esta API de práctica.
 
-No se incluyeron presentaciones ni video: se prepararán después de terminar y revisar la app, según el encargo. La publicación en GitHub queda para cuando exista el repositorio. La guía no aporta el `db.json` del docente; el archivo incluido es una propuesta propia de demostración y puede sustituirse cuando se entregue el oficial.
+La evaluación 2 cuenta con código, APK de depuración, presentación, guion y video de 6:47 en la carpeta `entregables` del workspace. El repositorio es https://github.com/venuriano/ruta-laboral. La guía no aporta el `db.json` del docente; el archivo incluido es una propuesta propia de demostración y puede sustituirse cuando se entregue el oficial.
+
+## Evaluación 3 / Semana 8
+
+Versión Android 2.0.0, código 2, manteniendo `cl.vicente.rutalaboral`. La rama de trabajo es `evaluacion-3`. La fecha mostrada en AVA al revisar la pauta es 14 de diciembre de 2026, 23:59 de Chile.
+
+- `npm run verify:distribution`: comprueba identidad, versión y SDK entre `config.xml`, Capacitor, Gradle, package.json y manifest web.
+- `npm run android:release`: sincroniza Android, genera APK y AAB sin firmar, crea una clave si aún no existe, firma ambos formatos y verifica sus resultados. Requiere JDK 21 y SDK 36. Con las herramientas locales preparadas, usa `.tools` del workspace. `-Offline` solo sirve cuando todas las dependencias están en caché.
+- `publicacion/ficha-play-store.html`: abrir en Edge para demostrar el borrador de ficha y sus validaciones. No envía datos a Google ni publica la app.
+- `publicacion/PRIVACIDAD_BORRADOR.txt`: explica el tratamiento local y los servicios externos. Aún requiere alojamiento público y revisión antes de publicar.
+- `docs/AVANCE_EVALUACION_3.txt`: comparación de entregas, matriz de requisitos y límites de las evidencias.
+
+Capacitor no utiliza `config.xml` como motor nativo. Ese archivo reproduce el contrato exigido por la pauta y un script comprueba los valores efectivos. El módulo raíz adapta el modo de Ionic para iOS, Android y web. La configuración iOS está declarada; no se ha compilado ni probado iOS desde Windows.
+
+Los binarios de release se guardan en `entregables/evaluacion3/android`, fuera del proyecto. La clave de firma y su contraseña están en `.signing`, excluidas de Git y del ZIP. Respaldar ambos archivos en un lugar privado. El APK firmado de release usa una clave distinta de la APK de debug anterior: Android no permite actualizar directamente entre firmas distintas. Para conservar datos de una prueba previa, mantener la app anterior hasta haberlos respaldado; una desinstalación borra los datos locales.
+
+La pauta pide excluir `e2e` y `node_modules` del ZIP. El repositorio conserva `e2e/src`; el empaquetado incluye una referencia de texto de ese spec en `docs/PRUEBAS_E2E_S8.txt`. Al ejecutar `npm run test:e2e` en una copia extraída del ZIP, el script restaura la carpeta desde esa referencia. No sobreescribe pruebas existentes.
+
+Las guías S7/S8 describen herramientas históricas. La implementación usa Vitest y Playwright compatibles con el proyecto existente, conserva la estructura de specs solicitada y documenta los comandos actuales. Keytool crea la clave, `zipalign` alinea el APK antes de firmarlo, `apksigner` firma/verifica el APK y `jarsigner` firma/verifica el AAB. No se usa SHA-1 para las nuevas firmas.
 
 ## Referencias de implementación
 

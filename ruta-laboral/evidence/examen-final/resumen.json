@@ -1,0 +1,16 @@
+{
+  "version": "2.1.0",
+  "fecha": "2026-12-18",
+  "unitarias": "40/40 aprobadas",
+  "e2e": "4/4 aprobadas en Edge",
+  "lint": "aprobado",
+  "web": "compilación aprobada",
+  "android": "APK/AAB generados, firmados y verificados; pendiente prueba física",
+  "ppt": "15 diapositivas editables en plantilla oficial",
+  "pendiente": [
+    "Prueba en teléfono Android",
+    "Video y carga Kaltura",
+    "Revisión final y envío en AVA"
+  ],
+  "github": "Preparación local; comprobar sincronización antes de enviar"
+}

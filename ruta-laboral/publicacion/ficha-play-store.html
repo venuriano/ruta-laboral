@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ficha de Play Store — Ruta Laboral</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#193b32;font:16px/1.5 Arial,sans-serif}main{max-width:1120px;margin:40px auto;padding:0 32px}header{display:flex;gap:24px;align-items:center;border-bottom:1px solid #c7d2c4;padding-bottom:24px}header img{width:90px;height:90px;border-radius:18px}h1{font-size:36px;line-height:1.2;margin:8px 0}h2{margin:0 0 20px;font-size:23px}p{margin:10px 0}.eyebrow{font-size:13px;letter-spacing:1px;text-transform:uppercase}.notice{background:#e5eddc;padding:16px 20px;margin:24px 0;border-left:4px solid #165a49}.layout{display:grid;grid-template-columns:2fr 1fr;gap:30px}section{padding:24px 0}label{display:block;font-weight:bold;margin-top:16px}input,textarea,select{font:inherit;width:100%;padding:10px;border:1px solid #9cae9f;border-radius:5px;background:white;color:#193b32}textarea{min-height:145px}.meta{display:grid;grid-template-columns:1fr 1fr;gap:15px}.help{font-size:13px;color:#50685c;margin-top:4px}button{border:0;background:#165a49;color:white;padding:12px 18px;border-radius:5px;font:inherit;cursor:pointer;margin:10px 10px 10px 0}button.secondary{background:#dce7d5;color:#193b32}aside{padding:24px 0}aside ul{padding-left:20px}aside li{margin-bottom:12px}a{color:#165a49}footer{border-top:1px solid #c7d2c4;padding:24px 0;font-size:13px}.validated :invalid{border:2px solid #aa2b25}#status{padding:16px;background:#e5eddc;min-height:60px}@media(max-width:800px){.layout{display:block}.meta{display:block}main{padding:0 20px}h1{font-size:28px}}@media print{button{display:none}main{margin:0}body{background:white}.layout{grid-template-columns:2fr 1fr}}
+</style></head>
+<body><main>
+<header><img src="../src/assets/icon/app-icon.png" alt="Icono de Ruta Laboral"><div><div class="eyebrow">Evaluación 3 · PGY4221 · Semana 8</div><h1>Ficha de Play Store</h1><p>Ruta Laboral 2.1.0 — Vicente Sanhueza Mella</p></div></header>
+<div class="notice"><strong>Borrador académico local.</strong> Esta ficha permite demostrar y validar los datos. Su validación no envía ni publica la aplicación en Google Play Console.</div>
+<div class="layout"><form id="listing" novalidate>
+<section><h2>Datos de la aplicación</h2>
+<div class="meta"><div><label for="appId">Identificador</label><input id="appId" name="appId" value="cl.vicente.rutalaboral" readonly></div><div><label for="version">Versión</label><input id="version" name="version" value="2.1.0 (código 3)" readonly></div></div>
+<label for="title">Nombre de la app</label><input id="title" name="title" required maxlength="30" value="Ruta Laboral"><div class="help" data-count="title">Máximo 30 caracteres</div>
+<label for="short">Descripción breve</label><input id="short" name="short" required maxlength="80" value="Organiza tu perfil laboral y explora oportunidades de práctica."><div class="help" data-count="short">Máximo 80 caracteres</div>
+<label for="description">Descripción completa</label><textarea id="description" name="description" required maxlength="4000">Ruta Laboral es un prototipo académico para organizar tu perfil profesional y explorar oportunidades ficticias de empleo y práctica.
+
+Guarda tus datos personales, experiencia laboral y certificaciones en el dispositivo. Consulta y administra un tablero de oportunidades mediante una API de demostración. Después de una consulta exitosa, puedes recuperar la última copia disponible sin conexión.
+
+Agrega una foto a tu perfil y consulta tu ubicación en el mapa con tu autorización. El seguimiento se detiene al salir de esa pantalla.
+
+Las cuentas son locales. Las oportunidades no corresponden a ofertas reales y la app no envía postulaciones. El tablero necesita un servidor de práctica configurado y disponible. La comunidad usa JSONPlaceholder, que simula las escrituras.</textarea><div class="help" data-count="description">Máximo 4000 caracteres</div>
+<div class="meta"><div><label for="category">Categoría propuesta</label><select id="category" name="category" required><option>Productividad</option><option>Educación</option></select></div><div><label for="language">Idioma</label><input id="language" name="language" value="Español (es-419)" required></div></div>
+<label for="email">Correo de soporte del desarrollador</label><input id="email" name="email" type="email" required value="vic.sanhuezam@duocuc.cl">
+<label for="privacy">URL pública de privacidad (pendiente de alojar)</label><input id="privacy" name="privacy" type="url" placeholder="https://…"><div class="help">El borrador de privacidad está junto a esta ficha. Para publicar hay que alojarlo y revisar su correspondencia con la versión final.</div>
+</section><button type="submit">Validar ficha</button><button class="secondary" type="button" id="download">Descargar datos JSON</button><button class="secondary" type="button" id="print">Imprimir</button>
+<p id="status" role="status" aria-live="polite">Revisa los datos y pulsa Validar ficha.</p>
+</form><aside><h2>Validaciones y distribución</h2><ul>
+<li>Nombre: entre 1 y 30 caracteres.</li><li>Descripción breve: entre 1 y 80.</li><li>Descripción completa: entre 1 y 4000.</li><li>Correo con formato válido. URL con formato válido cuando se informa.</li><li>Icono preparado de 512 × 512. Gráfico de funciones de 1024 × 500 y capturas de la app.</li><li>APK firmado para instalación directa. AAB firmado para una eventual carga en Play Console.</li>
+</ul><h2>Datos y permisos</h2><p>El perfil y la foto quedan en SQLite local. La API recibe oportunidades, contactos y publicaciones de práctica. Al abrir el mapa, OpenStreetMap recibe las coordenadas usadas en su URL y los datos de conexión.</p><p>Ubicación opcional en primer plano. Cámara o selector de fotos a solicitud del usuario. Sin anuncios ni pagos.</p><h2>Antes de una publicación real</h2><p>Revisar seguridad de los datos, clasificación de contenido, público objetivo y acceso para revisión. Completar los formularios de Play Console y usar un servicio autenticado HTTPS.</p></aside></div>
+<footer>Referencia de campos: <a href="https://support.google.com/googleplay/android-developer/answer/9859152?hl=es">Crear y configurar una aplicación</a>. Recursos gráficos: <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=es">Recursos de vista previa</a>. Datos: <a href="https://support.google.com/googleplay/android-developer/answer/10787469?hl=es">Seguridad de los datos</a>. Consulta: 13 de diciembre de 2026.</footer>
+</main><script>
+const form=document.querySelector('#listing');
+const status=document.querySelector('#status');
+function counts(){for(const target of document.querySelectorAll('[data-count]')){const field=document.getElementById(target.dataset.count);target.textContent=field.value.length+' / '+field.maxLength+' caracteres';}}
+form.addEventListener('input',counts);counts();
+form.addEventListener('submit',event=>{event.preventDefault();form.classList.add('validated');if(!form.checkValidity()){status.textContent='Corrige los campos señalados antes de continuar.';form.reportValidity();return;}status.textContent='Ficha académica validada. '+(form.privacy.value?'Revisa la URL de privacidad y los formularios reales de Play Console.':'Pendiente para publicación real: alojar la política de privacidad y completar Play Console.');});
+document.querySelector('#print').addEventListener('click',()=>window.print());
+document.querySelector('#download').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(Object.fromEntries(new FormData(form)),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='ficha-ruta-laboral.json';link.click();URL.revokeObjectURL(url);});
+</script></body></html>
